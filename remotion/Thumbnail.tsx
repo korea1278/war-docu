@@ -1502,10 +1502,10 @@ export interface ThumbV2Props {
 }
 export type ThumbNote = { text: string; x: number; y: number; to: [number, number]; size?: number };
 export const PAROHO_V2: Record<string, ThumbV2Props> = {
-  // EP38 백석산 전투 — 배경: 재연 그림(Cloudflare 무료) summit_charge(바위 정상으로 돌격하는 국군) 흑백 · v5 TV 우선 (episodes/ep38-baekseok/thumb_plan.md)
+  // EP38 백석산 전투 — 배경: 재연 그림(Cloudflare 무료) fog_climb(안개 속 바위 능선을 오르는 국군) 흑백 · v5 TV 우선 (episodes/ep38-baekseok/thumb_plan.md)
   //   숫자 출처: 1,142m·9. 24~10. 1 정상 쟁탈·두 봉우리(한국민족문화대백과) · 노관수 이등중사 22세·2018 정상 유해(서울신문 2023. 7. 6)
   "ep38-baekseok": {
-    bg: "ep/ep38-baekseok/ai/summit_charge.jpg",
+    bg: "ep/ep38-baekseok/ai/fog_climb.jpg",
     bgPos: "50% 45%",
     tv: true,
     tag: "양구 백석산 | 1951.10",

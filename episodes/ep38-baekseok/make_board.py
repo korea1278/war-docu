@@ -417,11 +417,11 @@ sc(1, AI("bunker_crest", title="정상의 북한군 진지", sub="재연"), labe
 sc(1, SU(*PK(0), blue_a(B1, 0), dash_b([[127.945, 38.302], [127.94, 38.293]], 0.3)), date="1951. 9. 30", src=SRC["namu"])
 sc(1, SU(*PK(0), ring("peakL", 0.35, "수류탄이 닿지 않는 거리", RED, 0.3)), src=SRC["namu"])
 sc(1, SU(mark("peakL", "blue", 0.1), mark("peakR", "red", 0), dash_r(NK_C1, 0.4)), date="1951. 9. 25", src=SRC["ency"])
-sc(1, AI("dusk_rocks", title="바위 뒤의 병사들", sub="재연"), label=DRAMA)
+sc(1, AI("night_wait", title="바위 뒤의 병사들", sub="재연"), label=DRAMA)
 sc(1, AI("summit_charge", title="정상을 향해", sub="재연"), label=DRAMA)
 sc(1, SU(*PK(0), clash("peakL", 0.2)), hook={"hud": [HUD("약 3시간", "정상 혈전", "10. 1 오전", on="세 시간")]}, src=SRC["namu"])
 sc(1, SU(*PK(0), plane([[127.85, 38.25], [127.946, 38.306], [128.05, 38.36]], 4, 3.0, 0.1)), sfx=SW(0.1))
-sc(1, AI("jet_strike", title="정상에 쏟아진 폭탄", sub="재연"), label=DRAMA, src=SRC["ency"])
+sc(1, phl("f4u_napalm", "1952. 10", "목표에 네이팜을 떨어뜨리는 전투기 (참고 사진)"), src=SRC["ency"])
 sc(1, SU(mark("peakL", "blue", 0.3), mark("peakR", "red", 0), blue_a(B1, 0.1, 1.2)))
 sc(1, BK(*PK(0), LOCK("baekseok", 0.2, "백석산 1,142m")), stamp={"text": "白石山", "on": "백석산", "x": 0.5, "y": 0.4})
 sc(1, punch("흰 돌의 산"))
@@ -523,7 +523,7 @@ sc(1, SE(blue_a(HB_A1, 0.2), blue_a(HB_A2, 0.3), mark("heartbreak", "red", 0)), 
 sc(1, SE(mark("bloody", "blue", 0), line([[128.017, 38.275], [128.022, 38.3], [128.019, 38.33]], 0.2, "#ff6a5a")), src=SRC["wiki"])
 sc(1, SE(line([[128.017, 38.275], [128.022, 38.3], [128.019, 38.33]], 0, "#ff6a5a")), hook={"hud": [HUD("약 11km", "능선의 길이", on="십일")]}, src=SRC["wiki"])
 sc(1, SE(mark("bloody", "blue", 0), dash_r([[128.031, 38.256], [128.022, 38.29]], 0.2)), src=SRC["wiki"])
-sc(1, AI("hq_tent", title="피의 능선 다음이니", sub="재연"), label=DRAMA)
+sc(1, SE(blue_a(HB_A1, 0.1), mark("heartbreak", "red", 0), badge("heartbreak", "이번엔 금방?", "#111", 0.3, -60)))
 sc(1, SE(blue_a(HB_A1, 0), badge("heartbreak", "며칠이면?", "#111", 0.3, -60)))
 sc(1, phl("bunker2", "1951", "능선에 파인 북한군 벙커"))
 sc(1, SE(blue_a(HB_A1, 0.1), dash_b([[128.024, 38.29], [128.03, 38.265]], 0.4), clash("heartbreak", 0.2)))
@@ -579,7 +579,7 @@ sc(1, SU(*PK(0), blue_a(A_R, 0), dash_b([[127.96, 38.302], [127.966, 38.292]], 0
 sc(1, checklist("정상의 주인", [{"text": "9. 25 왼쪽 봉우리 · 국군", "at": 0.1}, {"text": "9. 26 왼쪽 봉우리 · 북한군", "at": 0.3, "bad": True}, {"text": "9. 27 오른쪽 봉우리 공격 실패", "at": 0.5, "bad": True}]), src=SRC["ency"])
 sc(1, SE(*PK(0), mark("heartbreak", "red", 0.2)), date="1951. 9. 27")
 sc(1, SE(*PK(0), blue_a(HB_A1, 0), dash_b([[128.024, 38.29], [128.03, 38.268]], 0.2), badge("heartbreak", "정면 공격 중지", RED, 0.4, -60)), src=SRC["tws"])
-sc(1, AI("hq_tent", kb="out", title="작전을 다시 짜다", sub="재연"), label=DRAMA)
+sc(1, SE(mark("heartbreak", "red", 0), dash_b([[128.024, 38.29], [128.03, 38.265]], 0), badge("us2", "작전 재검토", "#111", 0.3, -60)), src=SRC["tws"])
 sc(1, SE(blue_a(HB_A1, 0), badge("heartbreak", "다시 짜는 작전", "#111", 0.3, -60)), src=SRC["tws"])
 sc(1, SE(*PK(0), mark("heartbreak", "red", 0), badge("baekseok", "벽", RED, 0.2, -60), badge("heartbreak", "벽", RED, 0.4, -60)))
 sc(1, phl("rok_lunch", "1951. 7. 17", "잠시 숨을 돌리는 국군 병사"))
@@ -589,13 +589,13 @@ sc(1, SE(*PK(0), unit("rok7", "제7사단", "blue", 0)), clock="12:00", date="19
 sc(1, SE(*PK(0), blue_a(R8_IN, 0.2), unit([127.962, 38.23], "국군 제8사단", "blue", 0.3, True)), src=SRC["ency"])
 sc(1, SE(*PK(0), dash_b(R7_OUT, 0.2), LOCK("kansas", 0.4)), src=SRC["ency"])
 sc(1, text("육군본부 직할", "dark", "1951. 9. 30 · 제7사단"), src=SRC["ency"])
-sc(1, AI("relay", title="바통을 넘기다", sub="재연"), label=DRAMA)
+sc(1, AI("day_retake", kb="out", title="바통을 넘기다", sub="재연"), label=DRAMA)
 sc(1, phl("mortar_8div", "1951. 8. 14", "81mm 박격포를 조립하는 국군 제8사단 장병"))
 sc(1, HS(mark("hoengsong", "red", 0.2), LOCK("hoengsong", 0.3, "횡성")), date="1951. 2", src=SRC["hoeng"])
 sc(1, HS(mark("hoengsong", "red", 0), red_a(HOENG_CN, 0.2, 1.4), swarm(HOENG_CN, 0.1, 120, 0.15)), src=SRC["hoeng"])
 sc(1, HS(mark("hoengsong", "red", 0), red_a(HOENG_CN, 0), badge("hoengsong", "몇 시간 만에", RED, 0.3, -60)), src=SRC["hoeng"])
 sc(1, phl("rok5_feb", "1951. 2. 5", "횡성 북쪽 전선의 국군"), src=SRC["hoeng"])
-sc(1, AI("dusk_rocks", kb="out", title="지워지지 않는 기억", sub="재연"), label=DRAMA)
+sc(1, AI("hill342_peak", kb="out", title="지워지지 않는 기억", sub="재연"), label=DRAMA)
 sc(1, punch("이번에는 물러서지 않는다"))
 sc(1, SE(*PK(0), unit([127.962, 38.25], "국군 제8사단", "blue", 0, True)))
 sc(1, SE(*PK(0), unit([127.95, 38.32], "북한군", "red", 0.1)))
@@ -629,7 +629,7 @@ sc(1, SU(*PK(0), blue_a(B2, 0), shock([[127.966, 38.292], [127.964, 38.296]], 0.
 sc(1, SU(*PK(0), blue_a(RECON, 0.2), unit([127.985, 38.29], "수색중대", "blue", 0.1)), src=SRC["namu"])
 sc(1, SU(*PK(0), blue_a(RECON, 0), badge([127.968, 38.303], "옆구리로", "#111", 0.3, -60)))
 sc(1, SU(*PK(0), blue_a(RECON, 0), mark([127.968, 38.303], "red", 0.2), badge([127.968, 38.303], "막힘", RED, 0.3, -60)), src=SRC["namu"])
-sc(1, AI("dusk_rocks", title="해가 기울다", sub="재연"), label=DRAMA, clock="저녁")
+sc(1, AI("hill342_peak", title="해가 기울다", sub="재연"), label=DRAMA, clock="저녁")
 sc(1, SU(*PK(0), mark([127.944, 38.294], "blue", 0.1), mark([127.966, 38.292], "blue", 0.1)), src=SRC["ency"])
 sc(1, SU(*PK(0), mark([127.944, 38.294], "blue", 0), mark([127.966, 38.292], "blue", 0), badge("baekseok", "돌격 준비", "#111", 0.3, -70)), src=SRC["ency"])
 sc(1, SU(*PK(0), mark([127.944, 38.294], "blue", 0), mark([127.966, 38.292], "blue", 0)), tone="night")
@@ -652,7 +652,7 @@ sc(1, SU(*PK(0), blue_a(B1, 0), radar("peakL", 0.2, 0.8, "red"), badge("peakL", 
 sc(1, SU(*PK(0), clash("peakL", 0.2)))
 sc(1, SU(*PK(0), clash("peakL", 0), clash([127.944, 38.3], 0.3)), hook={"hud": [HUD("약 3시간", "정상 혈전", on="세 시간")]}, src=SRC["namu"])
 sc(1, SU(*PK(0), plane([[127.85, 38.22], [127.946, 38.306], [128.06, 38.37]], 4, 3.2, 0.1)), sfx=SW(0.1), src=SRC["ency"])
-sc(1, AI("jet_strike", kb="out", title="정상에 내리꽂힌 폭격", sub="재연"), label=DRAMA, src=SRC["ency"])
+sc(1, phl("napalm_burst", None, "산 위에서 터지는 네이팜탄 (참고 사진)"), src=SRC["ency"])
 sc(1, {"type": "weapon", "bg": "blueprint", "units": [{"kind": "jet", "x": 0.5, "y": 0.42, "w": 640, "label": "근접항공지원", "sub": "아군 바로 앞의 적을 하늘에서"}], "title": "하늘의 지원"}, src=SRC["ency"])
 sc(1, SU(*PK(0), mark([127.944, 38.298], "blue", 0), shock([[127.946, 38.306], [127.948, 38.304]], 0.1)))
 sc(1, punch("지금이다"))
@@ -707,7 +707,7 @@ sc(1, RS(1, "네"), src=SRC["ency"])
 sc(1, RS(1, "바통"), src=SRC["ency"])
 sc(1, SO(*[mark(p, "blue", 0.1 + i * 0.1) for i, p in enumerate(["h554", "h901", "h743", "h892", "h883"])], *PK(0)))
 sc(1, SU(*PK_B(0.2), blue_a(B1, 0), blue_a(B2, 0)))
-sc(1, AI("relay", kb="out", title="이어 달린 두 사단", sub="재연"), label=DRAMA)
+sc(1, AI("summit_view", kb="in", title="이어 달린 두 사단", sub="재연"), label=DRAMA)
 sc(1, RS(2, "양쪽"))
 sc(1, SU(*PK(0), red_a([[127.959, 38.304], [127.948, 38.3]], 0), red_a([[127.946, 38.306], [127.957, 38.3]], 0.1)))
 sc(1, SU(*PK(0), blue_a(B1, 0.1), blue_a(B2, 0.2)))
@@ -727,7 +727,7 @@ sc(1, KR(line(FRONT51, 0.1, YEL), mark("baekseok", "blue", 0.3)))
 sc(1, phl("armistice", "1953. 7. 27", "정전협정 서명"), src=SRC["mpva"])
 sc(1, KR(line(FRONT51, 0, YEL), badge([127.95, 38.28], "군사분계선", "#111", 0.3, -70)), src=SRC["mpva"])
 sc(1, EA(line(FRONT51, 0, YEL), mark("baekseok", "blue", 0), LOCK("baekseok", 0.3, "양구 북쪽 휴전선")), src=SRC["mpva"])
-sc(1, phl("napalm_burst", None, "산 위에서 터지는 네이팜탄 (참고 사진)"))
+sc(1, EA(line(FRONT51, 0, YEL), *PK_B(0), badge("baekseok", "고지전", "#111", 0.3, -60)))
 sc(1, black("“의미 없는 고지전”"), hook={"neg": {"text": "의미 없는 고지전", "at": 0.1}})
 sc(1, EA(line(FRONT51, 0, YEL), *PK_B(0)), stamp={"text": "병사들이 그은 선", "on": "그어졌던", "x": 0.5, "y": 0.42})
 sc(1, AI("yuhak_dawn", title="육십칠 년 뒤", sub="재연"), label=DRAMA, date="2018. 5", src=SRC["seoul"])
@@ -757,18 +757,14 @@ NKS = "North Korean soldiers in plain khaki 1951 uniforms and soft field caps, n
 NEW = {
     "fog_climb": "Early dawn in October 1951, thick white fog over a steep rocky granite mountain ridge in Korea with autumn brown grass and a few bare trees, a line of " + ROK + " climbing slowly in single file up the rocks with rifles, seen from below and behind, small figures disappearing into the fog",
     "bunker_crest": "A rocky granite mountain summit in Korea in autumn 1951, log-and-earth bunkers with dark machine gun slits dug between big white boulders, sandbags, shell craters, thin smoke, grey morning sky, no people visible",
-    "dusk_rocks": "Dusk in autumn 1951, a few " + ROK + " pressed flat behind large white granite boulders on a steep Korean mountainside just below a rocky summit, holding rifles and hand grenades, orange sky behind the ridge, seen from behind",
     "summit_charge": "Autumn 1951, " + ROK + " charging up the last rocky slope toward a white granite summit through drifting smoke after a bombing, rifles with bayonets, seen from behind and below, small figures, debris and dust in the air",
-    "jet_strike": "Autumn 1951 over a rocky Korean mountain summit, two plain silver straight-winged jet fighter-bombers with absolutely no markings, no stars, no numbers and no roundels diving low and pulling up after dropping bombs, huge explosions and black smoke erupting on the summit rocks, seen from a lower ridge",
     "twin_peaks": "A massive rocky Korean mountain with two white granite peaks side by side on its summit in autumn 1951, brown autumn forest on its slopes, scars of shell craters on the bare rock, layers of misty mountain ridges behind, seen from a lower ridge far away, no people",
     "watchtowers": "A medieval stone fortress wall on a high mountain far in the distance, several small stone watchtowers standing one after another on the lower hills in front of it, misty morning, painterly but realistic, no people, no flags",
     "nk_observer": "Autumn 1951, a " + NKS + " lying on a white granite rock at the top of a high Korean mountain looking down through old binoculars at a wide misty valley far below, seen from behind his shoulder, sandbags beside him",
     "porters_aframe": "Autumn 1951, a long line of Korean civilian porters in plain white and grey cotton clothes carrying heavy wooden ammunition boxes and rice sacks on traditional wooden A-frame carriers on their backs, climbing a very steep narrow mountain trail between rocks and autumn trees, seen from behind, no soldiers",
     "stairs": "A very steep old stone staircase climbing a mountainside, a small figure of a man at the top looking down, another small figure struggling up at the bottom with a heavy wooden box on his back, misty, painterly but realistic, faces not visible",
-    "hq_tent": "Inside a 1951 army command tent at night, a large paper operations map of mountains pinned on a wooden board, a field telephone and a kerosene lamp on a folding table, an officer's hand in an olive drab sleeve pointing at a long ridge on the map, no faces",
     "stadium": "An old 1950s football stadium with wooden stands, a goal on a muddy pitch in the foreground, a few small stones lying on the grass near the goal thrown from the side stands, gloomy overcast day, no people visible, painterly but realistic",
     "grenade_rocks": "Autumn 1951, close fighting among large white granite boulders on a Korean mountain summit, hand grenades exploding in bursts of smoke and dirt between the rocks, a few dark silhouettes of soldiers ducking behind boulders, seen from far away",
-    "relay": "Autumn 1951 on a narrow mountain trail in Korea, a column of tired " + ROK + " walking down the trail passing another fresh column of " + ROK + " walking up with heavy packs, autumn trees, seen from the side and far away, small figures",
     "night_wait": "Night in autumn 1951, a few " + ROK + " resting silently behind white granite boulders on a steep Korean mountainside, a dark rocky summit silhouetted against the starry sky above them, a faint flare in the distance, seen from behind",
     "summit_view": "Autumn 1951, a few small silhouettes of " + ROK + " standing on a white granite mountain summit looking out over endless layers of misty mountain ridges and a long deep valley below, golden morning light, seen from behind and far away",
     "excavation": "Today, on a forested Korean mountain summit among white granite rocks, a small team of modern South Korean soldiers in camouflage uniforms kneeling and carefully excavating the soil with small trowels and brushes inside a shallow square pit marked with string, an old rusted 1950s steel helmet partly unearthed, seen from behind, faces not visible",
