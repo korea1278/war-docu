@@ -127,3 +127,4 @@
 2026-11-28 01:25:31 ep37-tomahawk s255: 글자 카드 3장면 연속 — 사이에 지도·사진을 넣을 것
 2026-11-30 02:37:37 ep38-baekseok: 새 그림 17장 (cloudflare) · 약 986뉴런 사용 (하루 무료 1만, 두 저장소 공용)
 2026-11-30 02:58:21 ep38-baekseok: 목소리↔대본 대조 — 빠짐·덧붙음 21곳 (logs/asr_check_ep38-baekseok.txt 확인)
+2026-11-30 03:45:51 ep38-baekseok: 목소리↔대본 대조 — 빠짐·덧붙음 21곳 (logs/asr_check_ep38-baekseok.txt 확인)
