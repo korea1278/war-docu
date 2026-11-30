@@ -129,6 +129,14 @@ def main(ep):
         print("⚠️", w)
     if len(warn) > 60:
         print(f"... 외 {len(warn) - 60}개")
+    # 2026-11-30 말투 표준 (docs/NARRATION_STYLE.md): ~습니다 행진 검사 결과도 같이 보여 준다
+    try:
+        import style_check
+
+        print()
+        style_check.main([ep])
+    except Exception as e:
+        print(f"[style] 말투 검사 건너뜀: {e}")
 
 
 if __name__ == "__main__":
