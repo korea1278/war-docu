@@ -90,8 +90,10 @@ jobs:
               out += [f'new/part_{2*k-1}.mp4', f'new/part_{2*k}.mp4'] if k in redo else [f'old/part_{k}.mp4']
           print(' '.join(out))")
           : > out/list.txt; : > out/alist.txt; i=0
-          for f in $FILES; do
-            test -f "$f" || { echo "없음: $f"; exit 1; }
+          # 아티팩트 안에서 out/part_k.mp4처럼 하위 폴더에 들어 있으므로 폴더 안에서 파일 이름으로 찾음 (EP38 merge 실패 원인)
+          for g in $FILES; do
+            f=$(find "${g%%/*}" -name "${g##*/}" | head -1)
+            test -n "$f" || { echo "없음: $g"; exit 1; }
             echo "file '$PWD/$f'" >> out/list.txt
             i=$((i+1)); ffmpeg -y -v error -i "$f" -vn -ac 2 -ar 48000 -c:a pcm_s16le out/a_$i.wav; echo "file '$PWD/out/a_$i.wav'" >> out/alist.txt
           done

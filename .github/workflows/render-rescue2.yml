@@ -24,6 +24,7 @@ concurrency:
 
 jobs:
   part:
+    if: github.event.inputs.subs != '[]'
     strategy:
       fail-fast: false
       matrix:
@@ -37,6 +38,8 @@ jobs:
 
   merge:
     needs: part
+    # subs가 []면 다시 렌더 없이 이전 실행 조각만 이어 붙임
+    if: ${{ !failure() && !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
@@ -51,6 +54,7 @@ jobs:
             previews
             logs
       - name: 이번에 다시 렌더한 조각 받기
+        if: github.event.inputs.subs != '[]'
         uses: actions/download-artifact@v4
         with:
           pattern: ${{ github.event.inputs.episode }}-part-*
@@ -65,10 +69,12 @@ jobs:
               gh api "repos/${{ github.repository }}/actions/artifacts/$ID/zip" > a.zip && unzip -o -q a.zip -d old_$R && rm a.zip
             done
           done
-          find old_* new -type f | sort
+          find old_* new -type f 2>/dev/null | sort
           mkdir -p out; : > out/list.txt; : > out/alist.txt; i=0
-          for f in $ORDER; do
-            test -f "$f" || { echo "없음: $f"; exit 1; }
+          # 아티팩트 안에서 out/part_k.mp4처럼 하위 폴더에 들어 있으므로 폴더 안에서 파일 이름으로 찾음 (EP38 이어받기 merge 실패 원인)
+          for g in $ORDER; do
+            f=$(find "${g%%/*}" -name "${g##*/}" 2>/dev/null | head -1)
+            test -n "$f" || { echo "없음: $g"; exit 1; }
             echo "file '$PWD/$f'" >> out/list.txt
             i=$((i+1)); ffmpeg -y -v error -i "$f" -vn -ac 2 -ar 48000 -c:a pcm_s16le out/a_$i.wav; echo "file '$PWD/out/a_$i.wav'" >> out/alist.txt
           done
@@ -85,7 +91,7 @@ jobs:
             ffmpeg -y -v error -i out/$EP.mp4 -c:v libx264 -preset veryfast -b:v ${VB}k -maxrate $((VB*3/2))k -bufsize $((VB*2))k -c:a copy -movflags +faststart out/small.mp4
             mv out/small.mp4 out/$EP.mp4
           fi
-          cp "$(find new old_* -name "$EP.srt" | head -1)" out/$EP.srt
+          cp "$(find old_* new -name "$EP.srt" 2>/dev/null | head -1)" out/$EP.srt
       - name: 결과물 올리기 (Releases)
         continue-on-error: true
         run: |
