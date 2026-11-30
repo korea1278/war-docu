@@ -28,8 +28,15 @@ def main(ep, bundle):
     def still(job):
         sid, f = job
         p = tmp / f"{sid}.jpg"
-        subprocess.run(["npx", "remotion", "still", bundle, "Documentary", str(p), f"--frame={f}", "--image-format=jpeg",
-                        "--scale=0.5", "--log=error", f'--props={{"ep":"{ep}"}}'], cwd=ROOT, check=False)
+        cmd = ["npx", "remotion", "still", bundle, "Documentary", str(p), f"--frame={f}", "--image-format=jpeg",
+               "--scale=0.5", "--log=error", f'--props={{"ep":"{ep}"}}']
+        # 2026-11-30: EP38 재렌더에서 스틸 한 장이 1시간 넘게 멈춰 미리보기 단계가 끝나지 않음 → 5분 제한 + 1번 다시 시도
+        for _ in range(2):
+            try:
+                subprocess.run(cmd, cwd=ROOT, check=False, timeout=300)
+                break
+            except subprocess.TimeoutExpired:
+                print(f"[preview] {sid} 스틸 5분 초과 — 다시 시도", flush=True)
         return sid, p
 
     with ThreadPoolExecutor(2) as ex:
