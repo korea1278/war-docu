@@ -1,0 +1,131 @@
+name: 나눠 렌더 이어받기 (실패한 토막만)
+
+# 2026-11-30 EP38: 나눠 렌더(make-video-split.yml)에서 일부 토막만 340분 제한에 걸려 실패했을 때,
+# 이미 끝난 토막(이전 실행의 아티팩트)은 그대로 쓰고 실패한 토막만 반씩 쪼개(k/3 → (2k-1)/6, 2k/6) 다시 렌더해 이어 붙인다.
+# 프레임 경계는 make-video-split과 같다 ((k-1)·T/3 = (2k-2)·T/6). 이전 실행 아티팩트는 2일 보관이라 그 안에 실행할 것.
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "에피소드 폴더 이름"
+        required: true
+      prev_run:
+        description: "끝난 토막 아티팩트가 있는 이전 나눠 렌더 실행 id"
+        required: true
+      redo:
+        description: "다시 렌더할 토막 번호 (3등분 기준, JSON 배열 예: [1,2])"
+        required: true
+        default: "[1,2]"
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: make-video-${{ github.event.inputs.episode }}
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      subs: ${{ steps.p.outputs.subs }}
+    steps:
+      - id: p
+        run: |
+          python3 - <<'E' >> $GITHUB_OUTPUT
+          import json
+          redo = json.loads('${{ github.event.inputs.redo }}')
+          print("subs=" + json.dumps([f"{j}/6" for k in redo for j in (2 * k - 1, 2 * k)]))
+          E
+
+  part:
+    needs: plan
+    strategy:
+      fail-fast: false
+      matrix:
+        p: ${{ fromJSON(needs.plan.outputs.subs) }}
+    uses: ./.github/workflows/render-episode.yml
+    with:
+      episode: ${{ github.event.inputs.episode }}
+      mode: full
+      part: ${{ matrix.p }}
+    secrets: inherit
+
+  merge:
+    needs: part
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      EP: ${{ github.event.inputs.episode }}
+      REDO: ${{ github.event.inputs.redo }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            previews
+            logs
+      - name: 이전 실행의 끝난 토막 받기
+        uses: actions/download-artifact@v4
+        with:
+          pattern: ${{ github.event.inputs.episode }}-part-*
+          path: old
+          merge-multiple: true
+          run-id: ${{ github.event.inputs.prev_run }}
+          github-token: ${{ github.token }}
+      - name: 이번에 다시 렌더한 토막 받기
+        uses: actions/download-artifact@v4
+        with:
+          pattern: ${{ github.event.inputs.episode }}-part-*
+          path: new
+          merge-multiple: true
+      - name: 이어 붙이기 + 음량
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          find old new -type f | sort
+          mkdir -p out
+          FILES=$(python3 -c "
+          import json; redo=json.loads('$REDO'); out=[]
+          for k in (1,2,3):
+              out += [f'new/part_{2*k-1}.mp4', f'new/part_{2*k}.mp4'] if k in redo else [f'old/part_{k}.mp4']
+          print(' '.join(out))")
+          : > out/list.txt; : > out/alist.txt; i=0
+          for f in $FILES; do
+            test -f "$f" || { echo "없음: $f"; exit 1; }
+            echo "file '$PWD/$f'" >> out/list.txt
+            i=$((i+1)); ffmpeg -y -v error -i "$f" -vn -ac 2 -ar 48000 -c:a pcm_s16le out/a_$i.wav; echo "file '$PWD/out/a_$i.wav'" >> out/alist.txt
+          done
+          cat out/list.txt
+          ffmpeg -y -v error -f concat -safe 0 -i out/list.txt -c copy out/video.mp4
+          ffmpeg -y -v error -f concat -safe 0 -i out/alist.txt -c copy out/audio.wav
+          ffmpeg -y -v error -i out/video.mp4 -i out/audio.wav -map 0:v:0 -map 1:a:0 -c:v copy \
+            -af loudnorm=I=-15:TP=-1.5:LRA=11 -c:a aac -b:a 192k -shortest -movflags +faststart out/$EP.mp4
+          ffprobe -v error -show_entries format=duration,size -of default=nw=1 out/$EP.mp4
+          SIZE=$(stat -c %s out/$EP.mp4)
+          if [ "$SIZE" -gt 1900000000 ]; then
+            DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out/$EP.mp4)
+            VB=$(python3 -c "print(int(1500*8*1024/float('$DUR') - 200))")
+            ffmpeg -y -v error -i out/$EP.mp4 -c:v libx264 -preset veryfast -b:v ${VB}k -maxrate $((VB*3/2))k -bufsize $((VB*2))k -c:a copy -movflags +faststart out/small.mp4
+            mv out/small.mp4 out/$EP.mp4
+          fi
+          cp "$(find new old -name "$EP.srt" | head -1)" out/$EP.srt
+      - name: 결과물 올리기 (Releases)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="$EP-$(date +%Y%m%d-%H%M)"
+          git fetch -q --depth 1 origin main && git checkout origin/main -- "previews/$EP" 2>/dev/null || true
+          shopt -s nullglob; SHEETS=(previews/$EP/*.jpg)
+          gh release create "$TAG" "out/$EP.mp4" "out/$EP.srt" "${SHEETS[@]}" \
+            --title "$EP 완성 영상 ($(date +%m/%d\ %H:%M))" --notes "Actions에서 자동 생성된 영상입니다. (나눠 렌더 이어받기 — 실패 토막 $REDO 다시 렌더)"
+      - name: 결과물 올리기 (Artifacts 백업)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ github.event.inputs.episode }}-video
+          path: |
+            out/${{ github.event.inputs.episode }}.mp4
+            out/${{ github.event.inputs.episode }}.srt
+          if-no-files-found: warn
+          retention-days: 3
