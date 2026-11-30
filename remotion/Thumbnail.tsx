@@ -1502,6 +1502,23 @@ export interface ThumbV2Props {
 }
 export type ThumbNote = { text: string; x: number; y: number; to: [number, number]; size?: number };
 export const PAROHO_V2: Record<string, ThumbV2Props> = {
+  // EP38 백석산 전투 — 배경: 재연 그림(Cloudflare 무료) summit_charge(바위 정상으로 돌격하는 국군) 흑백 · v5 TV 우선 (episodes/ep38-baekseok/thumb_plan.md)
+  //   숫자 출처: 1,142m·9. 24~10. 1 정상 쟁탈·두 봉우리(한국민족문화대백과) · 노관수 이등중사 22세·2018 정상 유해(서울신문 2023. 7. 6)
+  "ep38-baekseok": {
+    bg: "ep/ep38-baekseok/ai/summit_charge.jpg",
+    bgPos: "50% 45%",
+    tv: true,
+    tag: "양구 백석산 | 1951.10",
+    tagStyle: "red",
+    line1: "온 전선이 내려다보이는",
+    line2: "[바위산]을 어떻게 뺏었나",
+    why: { q: "국군은 1,142m 바위산을 어떻게 되찾았나?", e: "긴장 · 궁금증" },
+    alts: [
+      { bg: "ep/ep38-baekseok/ai/twin_peaks.jpg", bgPos: "50% 50%", tag: "백석산 | 1,142m", tagStyle: "black", line1: "미군이 막힌 {단장의 능선}", line2: "[열쇠]는 옆 산에 있었다", box2: true },
+      { bg: "ep/ep38-baekseok/photos/s169_photo_0.jpg", bgPos: "50% 50%", tag: "두 봉우리 | 8일", tagStyle: "yellow", line1: "주인이 [두 번] 바뀐", line2: "{1,142m} 정상의 8일" },
+      { bg: "ep/ep38-baekseok/ai/yuhak_dawn.jpg", bgPos: "50% 60%", tag: "노관수 이등중사 | 22세", tagStyle: "cream", line1: "67년 만에 정상에서", line2: "[돌아온] 병사" },
+    ],
+  }, // ALTS:ep38-baekseok n=3
   // EP37 토마호크 작전 — 배경: 재연 그림(Cloudflare 무료) 사료 사진 s059(C-119에서 뛰어내리는 제187공수연대, 1950 순천 지역 — 2026-11-30 사용자 '핵심이 안 보임' 지적으로 재연 그림에서 교체) 흑백 · v5 TV 우선 (episodes/ep37-tomahawk/thumb_plan.md)
   //   숫자 출처: 3,437명·약 120대(위키 Operation Tomahawk) · 1951. 3. 23 09:00 강하(USARPAC) · 지뢰 150여 개·가짜 깡통·약 24km 남쪽 정지(모스먼 요약)
   "ep37-tomahawk": {
