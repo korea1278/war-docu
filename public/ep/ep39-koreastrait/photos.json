@@ -284,5 +284,27 @@
   "h": 979,
   "pin": "File:2012년 3월 해군 조천형 지덕칠함 사격(1) (7219731444).jpg",
   "cands": []
+ },
+ "s040-photo#0": {
+  "file": "photos/s040_photo_0.jpg",
+  "title": "File:Hyun Moo Sup on duty at Chinhae.jpg",
+  "credit": "출처: 미 해병대 / Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Hyun_Moo_Sup_on_duty_at_Chinhae.jpg",
+  "w": 590,
+  "h": 737,
+  "pin": "File:Hyun Moo Sup on duty at Chinhae.jpg",
+  "cands": []
+ },
+ "s078-photo#0": {
+  "file": "photos/s078_photo_0.jpg",
+  "title": "File:6.25전쟁관련자료38.jpg",
+  "credit": "출처: Wikimedia Commons",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:6.25%EC%A0%84%EC%9F%81%EA%B4%80%EB%A0%A8%EC%9E%90%EB%A3%8C38.jpg",
+  "w": 800,
+  "h": 527,
+  "pin": "File:6.25전쟁관련자료38.jpg",
+  "cands": []
  }
 }
