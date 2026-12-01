@@ -602,6 +602,68 @@ export const MapView: React.FC<{ tl: Timeline }> = ({ tl }) => {
           </g>
         );
       }
+    } else if (it.k === "ship") {
+      // EP39: 배 한 척이 path를 따라 항해 (위에서 본 선체 실루엣 + 흰 물결 자국). 끝점에 머문다.
+      // dur(초)·size·color·smoke(true면 검은 연기 꼬리 — 증기선)·sink(초: 등장 뒤 그 시각부터 기울며 가라앉고 물결 고리)·label(배 옆 이름표)·heading(점 하나일 때 뱃머리 방향, 도 · 0=동쪽 90=남쪽)
+      const raw = (it.path as LonLat[]).map(P);
+      const pts = raw.length < 2 ? raw : smooth(raw, 16);
+      const L: number[] = [0];
+      for (let j = 1; j < pts.length; j++) L.push(L[j - 1] + Math.hypot(pts[j][0] - pts[j - 1][0], pts[j][1] - pts[j - 1][1]));
+      const total = L[L.length - 1] || 1;
+      const posAt = (dist: number) => {
+        if (pts.length < 2) return { x: pts[0][0], y: pts[0][1], ang: (it.heading || 0) * (Math.PI / 180) };
+        dist = Math.max(0, Math.min(total, dist));
+        let j = 1;
+        while (j < L.length - 1 && L[j] < dist) j++;
+        const r = (dist - L[j - 1]) / (L[j] - L[j - 1] || 1);
+        const a = pts[j - 1],
+          b = pts[j];
+        return { x: a[0] + (b[0] - a[0]) * r, y: a[1] + (b[1] - a[1]) * r, ang: Math.atan2(b[1] - a[1], b[0] - a[0]) };
+      };
+      const dur = it.dur || 3;
+      const k = pts.length > 1 ? easeInOut(clamp(since / dur)) : 1;
+      const p = posAt(k * total);
+      const sz = 54 * (it.size || 1);
+      const c = colorOf(it.color || "#dfe6ee");
+      const sinkK = it.sink != null ? clamp((since - it.sink) / 3.2) : 0;
+      if (pts.length > 1 && sinkK < 1)
+        svgItems.push(
+          <path key={"wk" + i} d={d(partial(pts, k))} stroke="rgba(255,255,255,.75)" strokeWidth={4} strokeDasharray="2 12" fill="none" strokeLinecap="round" opacity={1 - sinkK} />
+        );
+      const puffs: React.ReactNode[] = [];
+      if (it.smoke && sinkK < 1)
+        for (let q = 0; q < 7; q++) {
+          const ph = (t * 0.55 + q / 7) % 1;
+          const back = sz * (0.2 + ph * 2.2);
+          puffs.push(
+            <circle key={q} cx={p.x - Math.cos(p.ang) * back + Math.sin(t + q) * 4} cy={p.y - Math.sin(p.ang) * back - ph * 10} r={sz * (0.14 + ph * 0.32)} fill="#1a1a1a" opacity={(0.55 * (1 - ph)) * (1 - sinkK)} />
+          );
+        }
+      const rings: React.ReactNode[] = [];
+      if (sinkK > 0)
+        for (let q = 0; q < 3; q++) {
+          const rk = clamp(sinkK * 1.3 - q * 0.22);
+          if (rk > 0) rings.push(<circle key={q} cx={p.x} cy={p.y} r={sz * (0.4 + rk * 1.6)} fill="none" stroke="#e8eef4" strokeWidth={3} opacity={0.8 * (1 - rk)} />);
+        }
+      svgItems.push(
+        <g key={i} filter="url(#tacticalShadow)">
+          {puffs}
+          {rings}
+          <g transform={`translate(${p.x},${p.y}) rotate(${(p.ang * 180) / Math.PI + sinkK * 25}) scale(${(sz / 40) * (1 - sinkK * 0.55)})`} opacity={1 - sinkK}>
+            {/* 위에서 본 선체 (뱃머리 +x) */}
+            <path d="M30 0 L18 -7 L-26 -7 L-30 -4 L-30 4 L-26 7 L18 7 Z" fill={c} stroke="#111" strokeWidth={1.8} strokeLinejoin="round" />
+            <rect x={-8} y={-4} width={12} height={8} fill="#111" opacity={0.55} />
+            <circle cx={14} cy={0} r={2.6} fill="#111" />
+            {it.smoke && <circle cx={-4} cy={0} r={3.2} fill="#333" />}
+          </g>
+        </g>
+      );
+      if (it.label && sinkK < 0.5)
+        html.push(
+          <div key={"sl" + i} style={{ position: "absolute", left: p.x, top: p.y - sz * 1.05, transform: "translate(-50%,-100%)", opacity: clamp(since / 0.4) * (1 - sinkK * 2) }}>
+            <div style={{ background: colorOf(it.lc || "blue"), color: "#fff", fontFamily: F.head, fontSize: 34, padding: "6px 18px 2px", border: "3px solid #fff", whiteSpace: "nowrap", boxShadow: "0 6px 20px rgba(0,0,0,.6)" }}>{it.label}</div>
+          </div>
+        );
     } else if (it.k === "badge") {
       const [x, y] = P(resolveP(tl, it.p));
       const s = popIn(since / 0.35);

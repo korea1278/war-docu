@@ -1502,6 +1502,25 @@ export interface ThumbV2Props {
 }
 export type ThumbNote = { text: string; x: number; y: number; to: [number, number]; size?: number };
 export const PAROHO_V2: Record<string, ThumbV2Props> = {
+  // EP39 대한해협 해전 — 배경: 재연 그림(Cloudflare 무료) searchlight_deck(탐조등에 드러난 병력 가득한 수송선) 컬러 · v5 TV 우선 (episodes/ep39-koreastrait/thumb_plan.md)
+  //   숫자 출처: 포탄 100발·실탄 사격 경험 없음(서울신문 2013 최영섭 회고 · 2015) · 약 600명(한국민족문화대백과 · 미 해군 H-Gram 050) · 김창학 1929년생(백과 「김창학」)
+  "ep39-koreastrait": {
+    bg: "ep/ep39-koreastrait/ai/searchlight_deck.jpg",
+    bgPos: "50% 55%",
+    gray: false,
+    bgFilter: "contrast(1.15) saturate(1.3) brightness(1.12)",
+    tv: true,
+    tag: "부산 앞바다 | 1950.6.25",
+    tagStyle: "red",
+    line1: "포탄 [100발]짜리 배 한 척",
+    line2: "{600명}을 어떻게 막았나",
+    why: { q: "포탄 100발뿐인 작은 군함이 600명 특수부대를 어떻게 막았나?", e: "긴장 · 궁금증" },
+    alts: [
+      { bg: "ep/ep39-koreastrait/ai/gun_fire_night.jpg", bgPos: "50% 50%", tag: "대한해협 해전 | 첫 승전", tagStyle: "black", line1: "실탄 [한 번] 못 쏴 본 포", line2: "{첫 발}이 부산을 지켰다", box2: true },
+      { bg: "ep/ep39-koreastrait/ai/steamer_burning.jpg", bgPos: "50% 50%", tag: "개전 첫날 밤 | 부산", tagStyle: "yellow", line1: "모두가 서울을 볼 때", line2: "[부산 뒷문]이 열렸다" },
+      { bg: "ep/ep39-koreastrait/ai/helm_hands.jpg", bgPos: "50% 50%", tag: "조타수 김창학 | 21세", tagStyle: "cream", line1: "피를 흘리면서도", line2: "[키]를 놓지 않은 조타수" },
+    ],
+  }, // ALTS:ep39-koreastrait n=3
   // EP38 백석산 전투 — 배경: 재연 그림(Cloudflare 무료) fog_climb(안개 속 바위 능선을 오르는 국군) 흑백 · v5 TV 우선 (episodes/ep38-baekseok/thumb_plan.md)
   //   숫자 출처: 1,142m·9. 24~10. 1 정상 쟁탈·두 봉우리(한국민족문화대백과) · 노관수 이등중사 22세·2018 정상 유해(서울신문 2023. 7. 6)
   "ep38-baekseok": {

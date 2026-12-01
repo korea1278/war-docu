@@ -1,7 +1,7 @@
 name: 영상 만들기 (나눠 렌더)
 
 # 2026-11-26 EP35: 한 job 340분 제한 안에 MP4 렌더가 끝나지 않는 긴 편용.
-# 전체 프레임을 3등분해 3개 러너가 동시에 (소리 포함) 렌더 → merge가 영상은 그대로, 소리는 PCM으로 풀어 이어 붙이고 음량(-15 LUFS)·Releases 업로드.
+# 전체 프레임을 6등분해 6개 러너가 (2026-12-01 EP39부터 — EP38 3등분 1번 토막 340분 초과) 동시에 (소리 포함) 렌더 → merge가 영상은 그대로, 소리는 PCM으로 풀어 이어 붙이고 음량(-15 LUFS)·Releases 업로드.
 # 재료(TTS·그림·사진·지형)는 이미 커밋돼 있어야 함 (preview 먼저). 영상 내용은 한 번에 렌더한 것과 같다.
 on:
   workflow_dispatch:
@@ -37,12 +37,12 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        k: [1, 2, 3]
+        k: [1, 2, 3, 4, 5, 6]
     uses: ./.github/workflows/render-episode.yml
     with:
       episode: ${{ github.event.inputs.episode }}
       mode: full
-      part: "${{ matrix.k }}/3"
+      part: "${{ matrix.k }}/6"
     secrets: inherit
 
   merge:
@@ -68,14 +68,14 @@ jobs:
           find parts -type f | sort
           mkdir -p out
           : > out/list.txt
-          for k in 1 2 3; do f=$(find parts -name "part_$k.mp4" | head -1); echo "file '$PWD/$f'" >> out/list.txt; done
+          for k in 1 2 3 4 5 6; do f=$(find parts -name "part_$k.mp4" | head -1); echo "file '$PWD/$f'" >> out/list.txt; done
           cat out/list.txt
           ffmpeg -y -v error -f concat -safe 0 -i out/list.txt -c copy out/video.mp4
           WAV=$(find parts -name audio.wav | head -1)
           if [ -z "$WAV" ]; then
             # 토막마다 소리가 들어 있으면 PCM으로 풀어 이어 붙임 (AAC 그대로 이으면 이음매에서 끊김)
             : > out/alist.txt
-            for k in 1 2 3; do f=$(find parts -name "part_$k.mp4" | head -1); ffmpeg -y -v error -i "$f" -vn -ac 2 -ar 48000 -c:a pcm_s16le out/a_$k.wav; echo "file '$PWD/out/a_$k.wav'" >> out/alist.txt; done
+            for k in 1 2 3 4 5 6; do f=$(find parts -name "part_$k.mp4" | head -1); ffmpeg -y -v error -i "$f" -vn -ac 2 -ar 48000 -c:a pcm_s16le out/a_$k.wav; echo "file '$PWD/out/a_$k.wav'" >> out/alist.txt; done
             ffmpeg -y -v error -f concat -safe 0 -i out/alist.txt -c copy out/audio.wav
             WAV=out/audio.wav
           fi
@@ -100,7 +100,7 @@ jobs:
           git fetch -q --depth 1 origin main && git checkout origin/main -- "previews/$EP" 2>/dev/null || true
           shopt -s nullglob; SHEETS=(previews/$EP/*.jpg)
           gh release create "$TAG" "out/$EP.mp4" "out/$EP.srt" "${SHEETS[@]}" \
-            --title "$EP 완성 영상 ($(date +%m/%d\ %H:%M))" --notes "Actions에서 자동 생성된 영상입니다. (나눠 렌더 3등분)"
+            --title "$EP 완성 영상 ($(date +%m/%d\ %H:%M))" --notes "Actions에서 자동 생성된 영상입니다. (나눠 렌더 6등분)"
       - name: 결과물 올리기 (Artifacts 백업)
         if: always()
         uses: actions/upload-artifact@v4
