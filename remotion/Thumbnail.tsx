@@ -1507,6 +1507,8 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
   "ep38-baekseok": {
     bg: "ep/ep38-baekseok/ai/fog_climb.jpg",
     bgPos: "50% 45%",
+    gray: false, // 2026-12-01 사용자 요청: 썸네일 사진 컬러로
+    bgFilter: "contrast(1.12) saturate(1.35) brightness(1.06)", // 재연 그림이 채도 낮은 톤이라 색을 살짝 살림
     tv: true,
     tag: "양구 백석산 | 1951.10",
     tagStyle: "red",
@@ -1515,7 +1517,7 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
     why: { q: "국군은 1,142m 바위산을 어떻게 되찾았나?", e: "긴장 · 궁금증" },
     alts: [
       { bg: "ep/ep38-baekseok/ai/twin_peaks.jpg", bgPos: "50% 50%", tag: "백석산 | 1,142m", tagStyle: "black", line1: "미군이 막힌 {단장의 능선}", line2: "[열쇠]는 옆 산에 있었다", box2: true },
-      { bg: "ep/ep38-baekseok/photos/s169_photo_0.jpg", bgPos: "50% 50%", tag: "두 봉우리 | 8일", tagStyle: "yellow", line1: "주인이 [두 번] 바뀐", line2: "{1,142m} 정상의 8일" },
+      { bg: "ep/ep38-baekseok/ai/grenade_rocks.jpg", bgPos: "50% 55%", tag: "두 봉우리 | 8일", tagStyle: "yellow", line1: "주인이 [두 번] 바뀐", line2: "{1,142m} 정상의 8일" },
       { bg: "ep/ep38-baekseok/ai/yuhak_dawn.jpg", bgPos: "50% 60%", tag: "노관수 이등중사 | 22세", tagStyle: "cream", line1: "67년 만에 정상에서", line2: "[돌아온] 병사" },
     ],
   }, // ALTS:ep38-baekseok n=3
