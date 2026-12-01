@@ -1506,9 +1506,9 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
   //   숫자 출처: 포탄 100발·실탄 사격 경험 없음(서울신문 2013 최영섭 회고 · 2015) · 약 600명(한국민족문화대백과 · 미 해군 H-Gram 050) · 김창학 1929년생(백과 「김창학」)
   "ep39-koreastrait": {
     bg: "ep/ep39-koreastrait/ai/searchlight_deck.jpg",
-    bgPos: "50% 55%",
+    bgPos: "50% 70%",
     gray: false,
-    bgFilter: "contrast(1.15) saturate(1.3) brightness(1.12)",
+    bgFilter: "contrast(1.2) saturate(1.35) brightness(1.4)",
     tv: true,
     tag: "부산 앞바다 | 1950.6.25",
     tagStyle: "red",
