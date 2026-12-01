@@ -246,7 +246,7 @@ P = {
     "fukuoka": [130.4, 33.59, "후쿠오카"], "pyeongtaek": [127.0, 36.99, "평택"], "pyongyang": [125.75, 39.03, "평양"],
 }
 V = {
-    "pen": {"center": [128.3, 36.3], "span": 9.5}, "ne": {"center": [129.0, 37.45], "span": 3.0}, "se2": {"center": [129.1, 35.6], "span": 3.0},
+    "pen": {"center": [128.3, 35.95], "span": 9.5}, "ne": {"center": [129.0, 37.45], "span": 3.0}, "se2": {"center": [129.1, 35.6], "span": 3.0},
     "se": {"center": [129.15, 35.25], "span": 1.8}, "sea": {"center": [129.5, 35.42], "span": 1.3}, "chase": {"center": [129.45, 35.28], "span": 0.9},
     "fight": {"center": [129.395, 35.125], "span": 0.45}, "cl": {"center": [129.39, 35.131], "span": 0.06}, "strait": {"center": [129.3, 34.85], "span": 2.6}, "jh": {"center": [128.85, 35.12], "span": 1.0},
     "bs": {"center": [129.06, 35.1], "span": 0.5}, "jp": {"center": [129.8, 34.6], "span": 5.0},
@@ -459,7 +459,7 @@ sc(1, AI("steamer_dusk", title="국기도 이름도 없는 배", sub="재연"), 
 sc(1, CHS(B(B_CHASE[:2], at=0, dur=3), E(E_FLEE[:2], at=0, dur=3), LOCK([129.53, 35.34], 0.5, "정체불명 선박")), src=SRC["choi"])
 sc(1, AI("searchlight_deck", title="갑판을 뒤덮은 병사들", sub="재연"), label=DRAMA)
 sc(1, CHS(B(B_CHASE[1]), E(E_FLEE[1]), badge(E_FLEE[1], "갑판 위 500명 이상", RED, 0.2, -80)), hook={"hud": [HUD("500명+", "갑판 위 무장 병력", "장교들의 눈대중", on="오백")]}, src=SRC["choi"])
-sc(1, troops(60, side="nk", cols=12, title="북한군 특수부대 약 600명", labels=[{"x": 0.5, "y": 0.86, "text": "한국·미국 기록 · 아이콘 1개 = 10명", "on": "육백", "color": "red"}]),
+sc(1, troops(60, side="nk", cols=12, title="북한군 특수부대 약 600명", labels=[{"x": 0.5, "y": 0.76, "text": "한국·미국 기록 · 아이콘 1개 = 10명", "on": "육백", "color": "red"}]),
    hook={"hud": [HUD("약 600명", "무장수송선 병력", "한국·미국 기록", on="육백", color=RED)]}, src=SRC["ency_nhhc"])
 sc(1, SE(E(E_FLEE, at=0, dur=3), dash_r(TO_BUSAN, 0.3), LOCK("busan", 0.6, "목표: 부산")), src=SRC["ency"])
 sc(1, PEN(line(P38, 0, "#ff6a5a"), *[red_a(a, 0.1 + 0.1 * i) for i, a in enumerate(INV)], mark("seoul", "red", 0.5)), date="1950. 6. 25", src=SRC["nhhc"])
@@ -493,10 +493,10 @@ sc(1, phl("sohn_helm", None, "어뢰정 키를 잡은 손원일 제독 (일본 �
 sc(1, JH(mark("jinhae", "blue", 0)), clip=clip("손원일 총장의 생각 (재구성)", "배가 없으면\n[[해군도 없다]]", at=0.1))
 sc(1, JH(mark("jinhae", "blue", 0), badge("jinhae", "대장 진급 사양", "#111", 0.3, -80)), clip=clip("뉴데일리 2015 (요지)", "함선도 없는 해군 수장이 대장이라면\n[[외국 사람이 웃는다]]", at=0.3), src=SRC["nd"])
 sc(1, JH(mark("jinhae", "blue", 0.1), LOCK("jinhae", 0.2, "함정건조기금 모금 시작")), date="1949. 6", src=SRC["nd"])
-sc(1, AI("pay_envelopes", title="월급을 떼어 모은 돈", date="1949", sub="재연"), label=DRAMA, src=SRC["nd"])
+sc(1, JH(mark("jinhae", "blue", 0), badge("jinhae", "월급을 떼어 모은 돈", "#2e66d8", 0.2, -80)), src=SRC["nd"])
 sc(3, bars("월급에서 떼어 낸 몫", [{"label": "장교", "value": 10, "display": "10%", "color": "blue", "on": "십 퍼센트"}, {"label": "병조장", "value": 7, "display": "7%", "color": "blue", "on": "칠 퍼센트"},
                                 {"label": "하사관·수병", "value": 5, "display": "5%", "color": "blue", "on": "오 퍼센트"}]), src=SRC["nd"])
-sc(1, AI("pay_envelopes", kb="out", title="넉넉할 리 없던 월급", sub="재연"), label=DRAMA)
+sc(1, phl("chinhae_sailor", "1951", "진해의 한국 해군 수병"))
 sc(1, AI("sewing_wives", title="해군 부인회", date="1949", sub="재연"), label=DRAMA, src=SRC["nd"])
 sc(1, JH(mark("jinhae", "blue", 0), badge("jinhae", "삯바느질 · 빨래 · 뜨개질", "#2e66d8", 0.2, -80)), src=SRC["choi"])
 sc(1, AI("sewing_wives", kb="out", title="한 땀 한 땀", sub="재연"), label=DRAMA)
@@ -543,7 +543,7 @@ sc(1, JH(B([128.98, 34.92]), badge([128.98, 34.92], "실은 포탄 100발", RED,
 sc(2, JH(B([128.98, 34.92]), badge([128.98, 34.92], "포격전이라면 금세 바닥", "#111", 0.5, -80)))
 sc(1, JH(B([[128.98, 34.92], [128.8, 34.98], [128.7, 35.1]], at=0.1, dur=4)), date="1950. 4. 10", src=SRC["choi"])
 sc(1, TL([{"date": "1949. 12", "text": "뉴욕", "at": 0.0}, {"date": "1950. 1~3", "text": "하와이", "at": 0.25}, {"date": "1950. 4. 10", "text": "진해", "at": 0.5}]), src=SRC["choi"])
-sc(2, AI("rust_hammer", title="시뻘겋게 녹슨 배", date="1950. 4", sub="재연"), label=DRAMA, src=SRC["choi"])
+sc(2, phl("navy_deck", None, "6·25전쟁 당시 한국 해군 함정 갑판 (참고 사진)"), src=SRC["choi"])
 sc(1, JH(B([128.7, 35.1]), badge("jinhae", "녹 털기 · 방부 페인트", "#2e66d8", 0.2, -80)), src=SRC["choi"])
 sc(1, JH(B([128.7, 35.1]), badge("jinhae", "칠하고 또 칠한 페인트", "#2e66d8", 0.2, -80)))
 sc(1, phl("pc701_sea", None, "백두산함"), src=SRC["choi"])
@@ -591,7 +591,7 @@ sc(1, PEN(line(P38, 0, "#ff6a5a"), *[red_a(a, 0) for a in INV], dash_r([[129.62,
 sc(1, JH(mark("jinhae", "blue", 0.1), LOCK("jinhae", 0.2, "해군본부 · 급한 첩보")), clock="06:00", src=SRC["jang"])
 sc(1, NE(mark("okgye", "red", 0.1), LOCK("okgye", 0.3, "옥계 상륙 첩보")), src=SRC["jang"])
 sc(1, JH(B([128.7, 35.1], at=0), LOCK([128.7, 35.1], 0.2, "백두산함 · 긴급 출동")), src=SRC["ency"])
-sc(1, AI("sailors_run", title="배로 달려온 장병들", date="1950. 6. 25", sub="재연"), label=DRAMA, src=SRC["choi"])
+sc(1, JH(B([128.7, 35.1]), badge("jinhae", "외출 장병들 급히 귀함", "#2e66d8", 0.2, -80)), src=SRC["choi"])
 sc(1, SE2(B(R_OUT, at=0.1, dur=5), ship([[p[0] - 0.05, p[1] - 0.03] for p in R_OUT], "소해정 2척", "blue", 0.3, 5, size=0.6, color=BC)), clock="오후", src=SRC["ency_choi"])
 sc(1, PEN(B(R_OUT[-1]), dash_b(R_MUKHO, 0.1), mark("mukho", "blue", 0.3), LOCK("mukho", 0.4, "목표: 묵호 앞바다")), src=SRC["ency"])
 sc(1, PEN(B(R_OUT[-1]), dash_b(R_MUKHO, 0), E(NK_SOUTH, at=0.2, dur=4), badge([129.75, 36.6], "아무도 몰랐던 배", RED, 0.5, -40)))
@@ -749,7 +749,7 @@ sc(1, SE(B(BF), mark("busan", "blue", 0), badge(BF, "포탄 100발짜리 배 한
 sc(1, punch("그렇습니다"))
 sc(1, SE(B(B0), mark("busan", "blue", 0), badge(B0, "전쟁 내내 바다를 지키다", "#2e66d8", 0.2, -80)))
 sc(1, JH(B([128.7, 35.1]), badge("jinhae", "1960 퇴역", "#111", 0.2, -80)), src=SRC["wiki"])
-sc(2, AI("mast", title="남은 돛대 하나", sub="재연"), label=DRAMA, src=SRC["wiki"])
+sc(2, JH(mark("jinhae", "blue", 0.1), LOCK("jinhae", 0.2, "해군사관학교 · 남은 돛대")), src=SRC["wiki"])
 sc(1, phl("pkg", "2010년대", "김창학함과 같은 급 유도탄고속함 (윤영하함)"), date="2014", src=SRC["segye"])
 sc(2, bars("같은 무게 (톤)", [{"label": "백두산함 (1950)", "value": 450, "display": "450톤급", "color": "blue", "at": 0.1}, {"label": "김창학함 (2014)", "value": 450, "display": "450톤급", "color": "blue", "at": 0.4}]), src=SRC["segye"])
 sc(1, phl("pkg_sea", "2012", "바다를 달리는 유도탄고속함"), stamp={"text": "김창학함", "on": "김창학함", "x": 0.5, "y": 0.36}, src=SRC["segye"])
@@ -779,12 +779,9 @@ NEW = {
     "sewing_wives": "Evening in 1949 Korea, inside a small room with a warm oil lamp, several Korean women in plain 1940s hanbok sewing clothes by hand, piles of cloth and knitting yarn on the floor, seen from behind and the side, faces not visible",
     "wheelhouse": "Night in June 1950, inside the small cramped wheelhouse of " + PCB + ", a young " + SAIL.replace("sailors", "sailor") + " gripping the ship's wooden steering wheel, seen from behind, dim red light, sea spray on cracked windows",
     "helm_hands": "Close-up of two young hands gripping a worn wooden ship's steering wheel in a dim wheelhouse at night in 1950, sea spray on the window behind, dramatic low light, no blood",
-    "pay_envelopes": "1949 Korea, a wooden table with many small brown paper pay envelopes, a few old paper banknotes and coins being collected into a wooden donation box, a navy cap beside it, warm light, no people",
     "rusty_ship": "Winter 1949 at a grey New York harbor pier, " + PCB + " heavily rusted with peeling paint, empty decks, no gun mounted, cold misty morning, old warehouses behind",
     "ammo_crates": "A few old wooden ammunition crates for naval gun shells stacked on the steel deck of a small warship, one crate open showing brass 3-inch shells, harsh light, close-up",
-    "rust_hammer": "Spring 1950 at a Korean naval pier in Jinhae, " + SAIL + " hammering rust off the grey steel hull of " + PCB + ", flakes of red rust, paint buckets, cherry blossoms on the hills behind",
     "commandos_ship": "Dusk in June 1950, " + NKS + " packed tightly on the open deck of " + STM + " at sea, rifles and ammunition boxes, seen from behind and above, no faces visible",
-    "sailors_run": "Midday in June 1950 at a Korean naval pier, " + SAIL + " running up a narrow gangway onto " + PCB + ", carrying small bags, urgent mood, seen from behind",
     "smoke_horizon": "A thin line of black coal smoke rising from a tiny ship far away on the horizon of a dark grey sea at late dusk, wide calm water, seen from a small warship's deck rail",
     "signal_lamp": "Night at sea in June 1950, a " + SAIL.replace("sailors", "sailor") + " operating a signal lamp with shutters on the bridge wing of a small warship, a bright flash of light toward a dark ship on the horizon, seen from behind",
     "gun_crew_night": "Night at sea in June 1950, " + SAIL + " in steel helmets crowding around the single small deck gun on the bow of " + PCB + ", loading a shell, dark sea and spray, seen from behind",
@@ -797,7 +794,6 @@ NEW = {
     "sinking_dawn": "Before dawn on a dark calm sea, the stern of a sinking old steamer disappearing under the water, steam and smoke, floating debris and wooden planks, faint blue light on the horizon, wide shot, no people visible",
     "debris_search": "Before dawn on a grey sea in June 1950, " + PCB + " slowly moving among floating wreckage and wooden debris, a searchlight sweeping the water, wide shot",
     "dawn_return": "Early morning in June 1950, " + PCB + " sailing alone along a misty Korean east coast toward the sunrise, calm sea, soft golden light, wide shot",
-    "mast": "An old grey steel ship's mast standing alone as a memorial on a green lawn in front of low buildings by a calm harbor, quiet morning, painterly but realistic, no people",
     "sea_flowers": "White chrysanthemum flowers floating on a calm deep blue sea in bright daylight, gentle waves, a far horizon, peaceful memorial mood, no people, no ships",
     "pacific_voyage": "1950, " + PCB + " sailing alone across the vast open Pacific Ocean at sunset, long swells, golden light, a small island far away, wide shot",
 }
@@ -849,9 +845,9 @@ for s_ in S:
     v_ = s_["visual"]
     if v_.get("type") != "map":
         continue
-    pts_ = [tuple(it["p"]) for it in v_["items"] if it.get("k") in ("badge", "lock") and isinstance(it.get("p"), list)]
+    pts_ = [tuple(it["p"]) if isinstance(it.get("p"), list) else tuple(P[it["p"]][:2]) for it in v_["items"] if it.get("k") in ("badge", "lock") and it.get("p") is not None]
     for it in v_["items"]:
-        if it.get("k") == "ship" and it.get("label") and tuple(it["path"][-1]) in pts_:
+        if it.get("k") == "ship" and it.get("label") and any(abs(it["path"][-1][0] - q[0]) < 0.06 and abs(it["path"][-1][1] - q[1]) < 0.06 for q in pts_):
             del it["label"]
 
 # 막 단위 통파일 TTS(tts_mode act): 콜드 오프닝 = 0, chapter가 달린 장면마다 1씩 증가
