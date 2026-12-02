@@ -1516,7 +1516,7 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
     line2: "왜 {섬}부터 쳤을까",
     why: { q: "낙동강까지 밀리던 때 해군은 왜 인천 앞 섬을 먼저 빼앗았나?", e: "의아함 · 궁금증" },
     alts: [
-      { bg: "ep/ep40-deokjeok/photos/s044_photo_0.jpg", bgPos: "50% 55%", tag: "인천 상륙 | 한 달 전", tagStyle: "black", line1: "인천 상륙 [한 달] 전", line2: "{섬 두 개}가 먼저였다", box2: true },
+      { bg: "ep/ep40-deokjeok/photos/s044_photo_0.jpg", bgPos: "50% 15%", tag: "인천 상륙 | 한 달 전", tagStyle: "black", line1: "인천 상륙 [한 달] 전", line2: "{섬 두 개}가 먼저였다", box2: true },
       { bg: "ep/ep40-deokjeok/ai/gun_fire_night.jpg", bgPos: "50% 50%", tag: "해군 육전대 | 약 120명", tagStyle: "yellow", line1: "총을 든 [수병] 120명", line2: "인천의 문을 {먼저} 열다" },
       { bg: "ep/ep40-deokjeok/ai/grenade_rocks.jpg", bgPos: "50% 50%", tag: "영흥도 | 1950.8.20", tagStyle: "cream", line1: "수류탄 두 발", line2: "[스무 살] 분대장의 돌격" },
     ],
