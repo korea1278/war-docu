@@ -1502,10 +1502,10 @@ export interface ThumbV2Props {
 }
 export type ThumbNote = { text: string; x: number; y: number; to: [number, number]; size?: number };
 export const PAROHO_V2: Record<string, ThumbV2Props> = {
-  // EP40 덕적도·영흥도 선제 작전 — 배경: 재연 그림(Cloudflare 무료) boats_dawn(새벽 섬으로 향하는 수병 보트) 컬러 · v5 TV 우선 (episodes/ep40-deokjeok/thumb_plan.md)
+  // EP40 덕적도·영흥도 선제 작전 — 배경: 재연 그림(Cloudflare 무료) naval_feint_dusk(섬 마을을 포격하는 군함들 · EP27 재사용) 컬러 · v5 TV 우선 (episodes/ep40-deokjeok/thumb_plan.md)
   //   숫자 출처: 약 120명·8. 18 상륙(캐나다 공식사 1965) · 9. 15 상륙까지 약 한 달(작전계획 8. 12 하달 · 주간경향 2021) · 17명 첩보대(엑스레이 작전 기사)
   "ep40-deokjeok": {
-    bg: "ep/ep40-deokjeok/ai/boats_dawn.jpg",
+    bg: "ep/ep40-deokjeok/ai/naval_feint_dusk.jpg",
     bgPos: "50% 65%",
     gray: false,
     bgFilter: "contrast(1.15) saturate(1.3) brightness(1.3)",
@@ -1517,8 +1517,8 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
     why: { q: "낙동강까지 밀리던 때 해군은 왜 인천 앞 섬을 먼저 빼앗았나?", e: "의아함 · 궁금증" },
     alts: [
       { bg: "ep/ep40-deokjeok/photos/s044_photo_0.jpg", bgPos: "50% 55%", tag: "인천 상륙 | 한 달 전", tagStyle: "black", line1: "인천 상륙 [한 달] 전", line2: "{섬 두 개}가 먼저였다", box2: true },
-      { bg: "ep/ep40-deokjeok/ai/destroyer_fire.jpg", bgPos: "50% 50%", tag: "해군 육전대 | 약 120명", tagStyle: "yellow", line1: "총을 든 [수병] 120명", line2: "인천의 문을 {먼저} 열다" },
-      { bg: "ep/ep40-deokjeok/ai/grenade_run.jpg", bgPos: "50% 50%", tag: "영흥도 | 1950.8.20", tagStyle: "cream", line1: "수류탄 두 발", line2: "[스무 살] 분대장의 돌격" },
+      { bg: "ep/ep40-deokjeok/ai/gun_fire_night.jpg", bgPos: "50% 50%", tag: "해군 육전대 | 약 120명", tagStyle: "yellow", line1: "총을 든 [수병] 120명", line2: "인천의 문을 {먼저} 열다" },
+      { bg: "ep/ep40-deokjeok/ai/grenade_rocks.jpg", bgPos: "50% 50%", tag: "영흥도 | 1950.8.20", tagStyle: "cream", line1: "수류탄 두 발", line2: "[스무 살] 분대장의 돌격" },
     ],
   }, // ALTS:ep40-deokjeok n=3
   // EP39 대한해협 해전 — 배경: 재연 그림(Cloudflare 무료) searchlight_deck(탐조등에 드러난 병력 가득한 수송선) 컬러 · v5 TV 우선 (episodes/ep39-koreastrait/thumb_plan.md)

@@ -748,25 +748,5 @@
   "south": 34.81380331711314,
   "w": 2560,
   "h": 2816
- },
- {
-  "name": "deokjeok_zoom_sea",
-  "file": "geo/deokjeok_zoom_sea.webp",
-  "west": 126.01318359375,
-  "east": 126.32080078125,
-  "north": 37.30027528134432,
-  "south": 37.16031654673676,
-  "w": 3584,
-  "h": 2048
- },
- {
-  "name": "yeongheung_zoom_sea",
-  "file": "geo/yeongheung_zoom_sea.webp",
-  "west": 126.32080078125,
-  "east": 126.650390625,
-  "north": 37.352692803672745,
-  "south": 37.17782559332976,
-  "w": 3840,
-  "h": 2560
  }
 ]

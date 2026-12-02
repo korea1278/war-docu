@@ -237,7 +237,7 @@ DRAMA = "재연 일러스트"
 # 좌표는 개략 (섬 안 마을·산·물길은 지도 위 위치를 바탕으로 한 근사 — research.md '확인 못 한 것')
 P = {
     "incheon": [126.62, 37.47, "인천"], "wolmi": [126.597, 37.475, "월미도"], "deokjeok": [126.12, 37.235, "덕적도"], "jinri": [126.148, 37.232, "진리"],
-    "seopo": [126.095, 37.215, "서포리"], "djpeak": [126.115, 37.245, "덕적도 산마루"], "yeongheung": [126.465, 37.255, "영흥도"], "simnipo": [126.49, 37.278, "십리포"],
+    "seopo": [126.1, 37.224, "서포리"], "djpeak": [126.115, 37.245, "덕적도 산마루"], "yeongheung": [126.465, 37.255, "영흥도"], "simnipo": [126.49, 37.278, "십리포"],
     "naeri": [126.452, 37.248, "내리"], "yhpeak": [126.46, 37.238, "영흥도 산마루"], "daebu": [126.585, 37.255, "대부도"], "palmi": [126.512, 37.357, "팔미도"],
     "jawol": [126.31, 37.26, "자월도"], "seoul": [126.978, 37.566, "서울"], "suwon": [127.01, 37.27, "수원"], "busan": [129.04, 35.1, "부산"], "jinhae": [128.68, 35.135, "진해"],
     "daegu": [128.6, 35.87, "대구"], "daejeon": [127.38, 36.35, "대전"], "mokpo": [126.39, 34.79, "목포"], "gunsan": [126.71, 35.98, "군산"], "tokyo": [139.69, 35.69, "도쿄"],
@@ -245,7 +245,7 @@ P = {
 }
 V = {
     "pen": {"center": [127.7, 36.6], "span": 9.5}, "front": {"center": [128.55, 35.72], "span": 4.0}, "ws": {"center": [126.3, 36.0], "span": 4.5},
-    "gy": {"center": [126.38, 37.32], "span": 1.15}, "gy2": {"center": [126.42, 37.3], "span": 0.75}, "dj": {"center": [126.16, 37.236], "span": 0.2},
+    "gy": {"center": [126.38, 37.32], "span": 1.15}, "gy2": {"center": [126.36, 37.3], "span": 0.75}, "dj": {"center": [126.16, 37.236], "span": 0.2},
     "yh": {"center": [126.49, 37.262], "span": 0.24}, "ic": {"center": [126.56, 37.43], "span": 0.45}, "sc": {"center": [127.4, 36.0], "span": 7.5},
     "jh": {"center": [128.68, 35.13], "span": 1.0},
 }
@@ -442,12 +442,11 @@ SRC = {"ca": [1], "clark": [2], "nd": [3], "ic": [4], "novel": [5], "xray": [6],
 # ===== 콜드 오프닝 =====
 sc(1, DJ(*[BO(p, at=0.1 * i, dur=4) for i, p in enumerate(DJ_BOATS)], CA(at=0)), date="1950. 8. 18", clock="06:00", legend=LEG, src=SRC["ca"],
    hook={"hud": [HUD("1950. 8. 18", "인천 앞바다", "새벽 6시", count=False)]}, sfx=WATER(0))
-sc(1, AI("boats_dawn", title="새벽 바다를 가르는 보트들", date="1950. 8. 18"), label=DRAMA, src=SRC["ca"])
+sc(1, AI("strait_night", title="새벽 바다를 가르는 보트들", date="1950. 8. 18"), label=DRAMA, src=SRC["ca"])
 sc(1, DJ(*[BO(p) for p in DJ_BOATS], badge(DJ_BOATS[0][1], "보병이 아니다", "#111", 0.2, -70)))
 sc(1, phl("navy_sailor49", "1949. 8", "인천항의 한국 해군 수병 (전쟁 전)"), src=SRC["novel"])
-sc(1, troops(12, side="kr", cols=6, title="해군 육전대 약 120명", labels=[{"x": 0.5, "y": 0.8, "text": "캐나다 공식사 · 아이콘 1개 = 10명", "on": "백이십", "color": "blue"}]),
-   hook={"hud": [HUD("약 120명", "상륙에 나선 수병", "캐나다 기록", on="백이십")]}, src=SRC["ca"])
-sc(1, AI("destroyer_fire", title="섬 마을을 향한 캐나다 구축함의 포격", sub="재연"), label=DRAMA, src=SRC["ca"])
+sc(1, troops(12, side="kr", cols=6, title="해군 육전대 약 120명", labels=[{"x": 0.5, "y": 0.8, "text": "캐나다 공식사 · 아이콘 1개 = 10명", "on": "백이십", "color": "blue"}]), src=SRC["ca"])
+sc(1, AI("naval_feint_dusk", title="섬 마을을 향한 함포 사격", sub="재연"), label=DRAMA, src=SRC["ca"])
 sc(1, DJ(LOCK("deokjeok", 0.2, "덕적도"), *[BO(p[1]) for p in DJ_BOATS], CA()), src=SRC["ca"])
 sc(1, GY(*[BO(p) for p in DJ_BOATS], mark("deokjeok", "red", 0), badge("deokjeok", "그런데 이상하다", "#111", 0.3, -80)))
 sc(1, FR(line(NAK, 0, CYA), line(NAK_E, 0, CYA), *[red_a(a, 0.2 + 0.1 * i) for i, a in enumerate(NKP)]), date="1950. 8", src=SRC["nhhc"])
@@ -458,9 +457,9 @@ sc(2, stage([C("kr_shrug", 0.38, 500, at=0.05, face="worried", anim="tilt")], [p
 sc(1, GY(mark("deokjeok", "red", 0), mark("yeongheung", "red", 0), LOCK("incheon", 0.2, "그 너머의 인천")), src=SRC["plan"])
 sc(1, phl("inchon_transport", "1950. 9", "인천 남서쪽 바다에 모인 수송선단"), hook={"hud": [HUD("260척+", "인천 상륙 함대", "1950. 9. 15", on="이백육십", color=YEL)]}, src=SRC["plan"])
 sc(1, GY(CHL(0.1), mark("deokjeok", "blue", 0.3), mark("yeongheung", "blue", 0.4), LOCK("incheon", 0.6, "인천으로 가는 문")))
-sc(1, AI("dark_beach", title="그 대가", sub="재연"), label=DRAMA)
-sc(1, AI("lonely_island", title="두 섬에서 쓰러진 사람들", sub="재연"), label=DRAMA, src=SRC["xray_lim"])
-sc(1, AI("burned_village", title="피를 흘린 섬 사람들", sub="재연"), label=DRAMA, src=SRC["truth"])
+sc(1, AI("beach_dawn", title="그 대가", sub="재연"), label=DRAMA)
+sc(1, AI("night_sea", title="두 섬에서 쓰러진 사람들", sub="재연"), label=DRAMA, src=SRC["xray_lim"])
+sc(1, AI("burnt_village", title="피를 흘린 섬 사람들", sub="재연"), label=DRAMA, src=SRC["truth"])
 sc(1, black(" "))
 sc(1, black(" "), hook={"question": {"text": QUESTION, "at": 0.05}})
 sc(1, {"type": "titlecard", "title": "덕적도·영흥도", "sub": "한 달 먼저 연 인천의 바닷길 · 1950", "at": 0, "q": pin("inchon_aerial")}, flash=True)
@@ -485,7 +484,7 @@ sc(1, PEN(line(NAK, 0, CYA), line(NAK_E, 0, CYA), blue_a(SEA_IN, 0.1, 1.2)), cli
 sc(1, PEN(line(NAK, 0, CYA), line(NAK_E, 0, CYA), blue_a(SEA_IN, 0), blue_a(TO_SEOUL, 0.1), dash_b(CUT, 0.4)))
 sc(1, phl("macarthur_plan", "1950. 8", "도쿄에서 인천 상륙을 논의하는 맥아더 장군"))
 sc(1, GY(LOCK("incheon", 0.2, "상륙 지점 · 인천"), blue_a([[126.1, 37.2], [126.55, 37.45]], 0.4)), src=SRC["plan"])
-sc(1, doc("작전계획 100-B · 크로마이트", [{"text": "상륙 지점 · 인천", "at": 0.1}, {"text": "상륙 날짜 · 9월 15일", "at": 0.4}], stamp="極 秘", org="유엔군 사령부", note="재구성 · 내용 요약"), date="1950. 8. 12", src=SRC["plan"])
+sc(1, doc("작전계획 100-B · 크로마이트", ["상륙 지점 · 인천", "상륙 날짜 · 9월 15일"], stamp="極 秘", org="유엔군 사령부", note="재구성 · 내용 요약"), date="1950. 8. 12", src=SRC["plan"])
 sc(1, TL([{"date": "8. 12", "text": "작전 명령", "at": 0.0}, {"date": "9. 15", "text": "상륙", "on": "구월 십오일"}]), src=SRC["plan"])
 sc(1, GY(LOCK("incheon", 0.1, "남은 시간 약 한 달")), hook={"hud": [HUD("약 1달", "상륙까지 남은 시간", on="한 달")]})
 sc(1, GY(CHL(0.2), mark("incheon", "red", 0)), clip=clip("문제는 바다", "인천 앞바다 =\n[[세계에서 손꼽히는 큰 조수 차]]", at=0.3))
@@ -497,7 +496,7 @@ sc(1, GY2(CHL(0), mark("deokjeok", "red", 0.2), mark("yeongheung", "red", 0.4), 
 sc(1, GY2(CHL(0), LOCK("deokjeok", 0.1), LOCK("yeongheung", 0.4)))
 sc(1, GY2(CHL(0), unit("deokjeok", "북한군", "red", 0.1), unit("yeongheung", "북한군", "red", 0.3)), src=SRC["nd"])
 sc(1, GY2(CHL(0), WATCH(WATCH_DJ, 0.1), WATCH(WATCH_YH, 0.3)), src=SRC["nd"])
-sc(1, AI("island_lookout", title="섬 꼭대기에서 내려다본 바다", sub="재연"), label=DRAMA)
+sc(1, AI("nk_observer", title="섬 꼭대기에서 내려다본 바다", sub="재연"), label=DRAMA)
 sc(1, GY2(CHL(0), WATCH(WATCH_DJ, 0), WATCH(WATCH_YH, 0), badge("yeongheung", "현관 앞 감시 카메라", "#111", 0.3, -80)))
 sc(1, GY(CHL(0), WATCH(WATCH_DJ, 0), WATCH(WATCH_YH, 0), ship([[125.7, 36.95], [126.1, 37.15]], "상륙 함대", "blue", 0.1, 3, color=KC), dash_r([[126.46, 37.24], [126.2, 37.15]], 0.6)))
 sc(1, GY2(CHL(0), mark([126.52, 37.38], "red", 0.2, "기뢰?"), mark([126.585, 37.465], "red", 0.4, "해안포?")))
@@ -544,7 +543,7 @@ next_act()
 
 # ===== 제3막 케냐함의 회의 =====
 sc(1, GY(K([[126.0, 37.05]], None, 0), ship([[125.9, 37.0]], "케냐함", "blue", 0, color=CC, size=1.4)), chapter={"num": "제3막", "title": "케냐함의 회의"}, date="1950. 8. 17", legend=LEG, src=SRC["ca"])
-sc(1, AI("wardroom_meeting", title="영국 순양함 케냐함의 회의", date="1950. 8. 17", sub="재연"), label=DRAMA, src=SRC["ca"])
+sc(1, GY(ship([[125.95, 37.05]], "케냐함", "blue", 0, color=CC, size=1.4), K([[126.02, 37.08]], "금강산함", 0), badge([125.95, 37.05], "케냐함 회의", "#2e66d8", 0.3, -80)), src=SRC["ca"])
 sc(1, WS(ship([[125.6, 36.6], [125.9, 37.0]], "영국", "blue", 0, 3, color=CC), ship([[125.8, 36.2], [126.0, 36.7]], "캐나다", "blue", 0.2, 3, color=CC), K([[126.1, 36.4], [126.2, 36.9]], "한국", 0.4, 3)), src=SRC["ca"])
 sc(1, text("금강산함 함장 이희정 중령", "dark", "캐나다 공식사 영문 표기 Lee Hi Yung"), src=SRC["ca"])
 sc(1, W([UD(0.5, 760, "애서배스칸", "캐나다 구축함 · 함장 웰랜드 중령")], bg="sea", title="애서배스칸"), src=SRC["ca"])
@@ -559,7 +558,7 @@ sc(2, stage([C("kr_point", 0.38, 520, at=0.05, face="determined", prop="officer"
 sc(1, GY(CHL(0), dash_b([[126.3, 37.15], [126.12, 37.235]], 0.1), dash_b([[126.3, 37.15], [126.465, 37.255]], 0.5)))
 sc(1, W([UD(0.5, 760, "애서배스칸", "함포 지원")], bg="sea", title="캐나다 구축함의 약속"), src=SRC["ca"])
 sc(1, GY(LOCK("deokjeok", 0.2, "이튿날 새벽")), date="1950. 8. 17", clock="밤")
-sc(1, AI("sailors_rifles", title="소총을 받아 든 수병들", sub="재연"), label=DRAMA)
+sc(1, AI("gun_crew_night", title="소총을 받아 든 수병들", sub="재연"), label=DRAMA)
 sc(1, phl("navy_703", "1950. 12", "전투 배치에 선 한국 해군 703함 승조원들 (참고)"))
 sc(1, troops(12, side="kr", cols=6, title="해군 육전대", labels=[{"x": 0.5, "y": 0.8, "text": "약 120명 · 아이콘 1개 = 10명", "on": "백이십", "color": "blue"}]), src=SRC["ca"])
 sc(1, GY(*[K([[126.0 + 0.08 * i, 37.1 + 0.02 * i]], None, 0) for i in range(4)]), clip=clip("월간중앙 연재 (요지)", "함정마다\n[[10명씩]] 차출", at=0.3, recreated=False), src=SRC["novel"])
@@ -569,7 +568,7 @@ sc(1, troops(10, side="kr", cols=10, title="1소대 1분대", labels=[{"x": 0.5,
 sc(1, DJ(*[BO(p) for p in DJ_BOATS], LOCK("jinri", 0.2, "맨 앞에서 섬에 오르는 자리")))
 sc(1, W([{"kind": "cannon", "x": 0.3, "y": 0.6, "w": 420, "label": "배 위의 대포", "sub": "섬에선 없음"}, {"kind": "cannon", "x": 0.74, "y": 0.62, "w": 320, "label": "소총 한 자루", "sub": "섬에 오르면 전부"}], bg="blueprint", title="섬에 오르는 순간"))
 sc(1, stage([C("kr_shrug", 0.6, 500, at=0.05, face="worried+sweat", prop="helmet", flip=True, anim="tilt")], [pop("bubble", 0.3, 0.3, "이걸로 섬을?", at=0.1)]))
-sc(1, AI("night_deck", title="잠 못 드는 밤", sub="재연"), label=DRAMA)
+sc(1, AI("signal_lamp", title="잠 못 드는 밤", sub="재연"), label=DRAMA)
 sc(1, DJ(mark("deokjeok", "red", 0), badge("deokjeok", "적 병력 · 알 수 없음", "#111", 0.2, -90)))
 sc(1, FR(line(NAK, 0, CYA), line(NAK_E, 0, CYA), *[red_a(a, 0.1) for a in NKP], badge("daegu", "하루가 다르게 나빠지는 전황", RED, 0.3, -70)))
 sc(1, FR(line(NAK, 0, CYA), line(NAK_E, 0, CYA), *[red_a(a, 0) for a in NKP]), date="1950. 8")
@@ -580,29 +579,29 @@ next_act()
 sc(1, DJ(CA(), *[BO(p[:1]) for p in DJ_BOATS]), chapter={"num": "제4막", "title": "덕적도의 새벽"}, date="1950. 8. 18", clock="06:00", legend=LEG, src=SRC["ca"])
 sc(1, DJ(CA(), mark("djpeak", "red", 0), LOCK("djpeak", 0.3, "덕적도 산등성이")))
 sc(1, W([UD()], shots=[{"from": 0, "to": [0.95, 0.4], "n": 3, "kind": "shell", "at": 0.2, "dur": 1.4}], bg="sea", title="먼저 입을 연 구축함"), src=SRC["ca"])
-sc(1, DJ(CA(), shock([[126.095, 37.215], [126.1, 37.218]], 0.2), LOCK("seopo", 0.4, "서포리")), sfx=FAR(0.1), src=SRC["ca"])
+sc(1, DJ(CA(), shock([[126.1, 37.224], [126.105, 37.227]], 0.2), LOCK("seopo", 0.4, "서포리")), sfx=FAR(0.1), src=SRC["ca"])
 sc(1, DJ(CA(), mark("seopo", "red", 0), badge("seopo", "북한 쪽 섬 지휘부", RED, 0.2, -80)), src=SRC["ca"])
-sc(1, DJ(CA(), shock([[126.095, 37.215], [126.1, 37.212], [126.092, 37.22]], 0.1, 0.6)), hook={"hud": [HUD("94발", "애서배스칸의 고폭탄", "캐나다 기록", on="아흔네", color=RED)]}, src=SRC["ca"])
-sc(1, AI("destroyer_fire", title="아흔네 발의 포탄", sub="재연"), label=DRAMA)
-sc(1, DJ(CA(), shock([[126.095, 37.215]], 0), *[BO(p, at=0.1, dur=4) for p in DJ_BOATS]), sfx=WATER(0.2))
-sc(1, AI("boats_beach", title="덕적도 해안에 오른 수병들", date="1950. 8. 18", sub="재연"), label=DRAMA, src=SRC["ca"])
+sc(1, DJ(CA(), shock([[126.1, 37.224], [126.105, 37.221], [126.097, 37.229]], 0.1, 0.6)), hook={"hud": [HUD("94발", "애서배스칸의 고폭탄", "캐나다 기록", on="아흔네", color=RED)]}, src=SRC["ca"])
+sc(1, AI("gun_fire_night", title="아흔네 발의 포탄", sub="재연"), label=DRAMA)
+sc(1, DJ(CA(), shock([[126.1, 37.224]], 0), *[BO(p, at=0.1, dur=4) for p in DJ_BOATS]), sfx=WATER(0.2))
+sc(1, AI("ship_leaves", title="덕적도 해안에 오른 수병들", date="1950. 8. 18", sub="재연"), label=DRAMA, src=SRC["ca"])
 sc(1, DJ(*[BO(p[1:]) for p in DJ_BOATS], mark("jinri", "blue", 0.1), blue_a([[126.15, 37.232], [126.13, 37.24], [126.115, 37.245]], 0.3)), src=SRC["ic"])
 sc(1, DJ(mark("jinri", "blue", 0), red_a([[126.12, 37.238], [126.105, 37.25]], 0.1), unit([126.105, 37.25], "적", "red", 0.2)))
 sc(1, DJ(mark("jinri", "blue", 0), blue_a([[126.135, 37.238], [126.11, 37.248]], 0.1, 1.2), badge([126.12, 37.243], "1분대 · 박동진", "#2e66d8", 0.3, -70)), src=SRC["nd"])
-sc(1, AI("ridge_chase", title="산으로 쫓아 올라간 1분대", sub="재연"), label=DRAMA)
+sc(1, AI("marines_dawn_ridge", title="산으로 쫓아 올라간 1분대", sub="재연"), label=DRAMA)
 sc(1, DJ(mark("djpeak", "red", 0), badge("djpeak", "정규군 없음 · 내무서원", "#111", 0.2, -80)), src=SRC["novel"])
 sc(1, DJ(mark("deokjeok", "blue", 0.1), LOCK("deokjeok", 0.3, "해 지기 전 점령")), clock="해 질 무렵", src=SRC["ca"])
 sc(1, DJ(mark("deokjeok", "blue", 0)), hook={"hud": [HUD("0명", "공격한 쪽 사상자", "캐나다 기록", on="한 명도")]}, src=SRC["ca"])
 sc(1, DJ(mark("deokjeok", "blue", 0), badge("deokjeok", "첫 상륙 · 성공", "#2e66d8", 0.2, -80)))
 sc(1, DJ(mark("jinri", "blue", 0), mark("djpeak", "blue", 0.1), badge("djpeak", "수병들의 첫 상륙전", "#2e66d8", 0.2, -80)))
 sc(1, DJ(CA(), BO([[126.15, 37.225], [126.07, 37.2]], None, 0.1, 3)), src=SRC["ca"])
-sc(1, AI("aid_deck", title="구축함 위로 실려 온 섬 주민들", sub="재연"), label=DRAMA, src=SRC["ca"])
+sc(1, DJ(CA(), BO([[126.14, 37.228], [126.075, 37.207]], "다친 주민", 0.1, 3)), src=SRC["ca"])
 sc(1, DJ(CA(), badge(ATH, "주민 치료", "#2e66d8", 0.2, -80)), clip=clip("캐나다 공식사 (요지)", "배 위에서\n[[다친 주민들을 치료]]", at=0.3), src=SRC["ca"])
 sc(1, DJ(mark("jinri", "blue", 0), mark("seopo", "blue", 0)), clip=clip("덕적도", "그 섬에는\n[[사람들이 살고 있었다]]", at=0.2))
 sc(1, DJ(CA(), mark("deokjeok", "blue", 0)), date="1950. 8. 19", src=SRC["ca"])
 sc(1, W([{"kind": "cannon", "x": 0.5, "y": 0.6, "w": 560, "label": "기관단총", "sub": "캐나다 해군이 빌려준 총"}], bg="blueprint", title="빌려준 총",
         counters=[{"to": 20, "unit": "정", "label": "기관단총", "on": "스무 정"}, {"to": 6000, "unit": "발", "label": "실탄", "on": "육천 발"}]), src=SRC["ca"])
-sc(1, AI("smg_training", title="총 쓰는 법을 가르치는 캐나다 하사관", sub="재연"), label=DRAMA, src=SRC["ca"])
+sc(1, AI("ammo_crates", title="빌려준 기관단총과 실탄", sub="재연"), label=DRAMA, src=SRC["ca"])
 sc(1, stage([C("kr_salute", 0.4, 500, at=0.05, face="sparkle", prop="helmet", anim="bounce")], [pop("bubble", 0.66, 0.3, "이거면 된다!", at=0.2)]))
 sc(1, W([{"kind": "cannon", "x": 0.5, "y": 0.6, "w": 560, "label": "기관단총", "sub": "가까운 거리 · 빗발치는 총알"}], shots=[{"from": 0, "to": [0.95, 0.55], "n": 5, "kind": "shell", "at": 0.2, "dur": 0.8}], bg="blueprint", title="기관단총"))
 sc(1, GY2(mark("deokjeok", "blue", 0), LOCK("yeongheung", 0.3, "다음 섬")), src=SRC["ca"])
@@ -629,19 +628,19 @@ sc(1, cmp("캐나다 기록", "저항 없이", "한국 기록", "격렬한 저�
 sc(1, YH(mark("naeri", "blue", 0), mark("yhpeak", "red", 0.2)), clip=clip("두 기록", "해안은 조용 ·\n[[섬 안쪽은 격전]]?", at=0.3))
 sc(1, YH(mark("naeri", "blue", 0), unit("yhpeak", "적 진지", "red", 0.2, True)))
 sc(1, YH(blue_a([[126.452, 37.248], [126.458, 37.242]], 0.1), badge([126.455, 37.245], "1분대", "#2e66d8", 0.3, -70)), src=SRC["nd"])
-sc(1, AI("hillside_dugout", title="산비탈에 숨은 적 진지", sub="재연"), label=DRAMA, src=SRC["nd"])
+sc(1, YH(unit("yhpeak", "적 진지", "red", 0, True), LOCK("yhpeak", 0.2, "산비탈의 적 진지")), src=SRC["nd"])
 sc(1, YH(unit("yhpeak", "적 진지", "red", 0), mark([126.456, 37.244], "blue", 0.1, "멈춰")), src=SRC["nd"])
 sc(2, stage([C("kr_point", 0.4, 520, at=0.05, face="determined", prop="helmet", anim="enter")], [pop("bubble", 0.66, 0.3, "나 혼자 간다", at=0.1), pop("bubble", 0.66, 0.6, "엄호만 해 줘", at=0.55)]))
-sc(1, AI("grenade_hand", title="수류탄을 쥔 손", sub="재연"), label=DRAMA)
+sc(1, YH(unit("yhpeak", "적 진지", "red", 0), mark([126.456, 37.244], "blue", 0.1, "박동진"), badge([126.456, 37.244], "수류탄", "#2e66d8", 0.3, -60)))
 sc(1, YH(unit("yhpeak", "적 진지", "red", 0), blue_a([[126.456, 37.244], [126.459, 37.239]], 0.1, 0.8)), src=SRC["nd"])
-sc(1, AI("grenade_run", title="홀로 뛰어든 분대장", sub="재연"), label=DRAMA, src=SRC["nd"])
+sc(1, YH(unit("yhpeak", "적 진지", "red", 0), blue_a([[126.456, 37.244], [126.459, 37.239]], 0, 0.8), clash([126.459, 37.239], 0.2)), src=SRC["nd"])
 sc(1, YH(unit("yhpeak", "적 진지", "red", 0), clash([126.459, 37.239], 0.1, 0.8)), src=SRC["nd"])
-sc(1, AI("hillside_dugout", kb="out", title="두 번째 수류탄", sub="재연"), label=DRAMA, src=SRC["nd"])
+sc(1, AI("grenade_rocks", title="두 번째 수류탄", sub="재연"), label=DRAMA, src=SRC["nd"])
 sc(1, black("일등병조 박동진", "1950. 8. 20 · 영흥도"), src=SRC["nd"])
 sc(1, text("부분대장 이삼재", "dark", "분대장의 뒤를 이어"), src=SRC["nd"])
 sc(1, YH(unit("yhpeak", "적 진지", "red", 0), shock([[126.458, 37.242]], 0.2, 0.6)), src=SRC["nd"])
 sc(1, YH(unit("yhpeak", "적 진지", "red", 0), blue_a([[126.452, 37.248], [126.459, 37.239]], 0.2, 1.4)), src=SRC["nd"])
-sc(1, AI("squad_charge", title="한꺼번에 돌격한 분대원들", sub="재연"), label=DRAMA, src=SRC["nd"])
+sc(1, AI("summit_charge", title="한꺼번에 돌격한 분대원들", sub="재연"), label=DRAMA, src=SRC["nd"])
 sc(1, YH(mark("yeongheung", "blue", 0.1), LOCK("yeongheung", 0.3, "영흥도 탈환")), src=SRC["nd"])
 sc(1, YH(mark("yeongheung", "blue", 0)), hook={"hud": [HUD("4명", "구출된 국군 포로", "한국 기록", on="네 명")]}, src=SRC["nd"])
 sc(1, GY2(mark("deokjeok", "blue", 0), mark("yeongheung", "blue", 0.2)), hook={"hud": [HUD("3일", "두 섬 탈환", "8. 18 ~ 8. 20", on="사흘")]}, src=SRC["ca_nd"])
@@ -652,7 +651,7 @@ next_act()
 
 # ===== 제6막 섬에 남은 눈 =====
 sc(1, SC(BO(SPY[:3], "고깃배", 0.1, 4), mark("busan", "blue", 0)), chapter={"num": "제6막", "title": "섬에 남은 눈"}, date="1950. 8. 18", clock="새벽", legend=LEG, src=SRC["xray"])
-sc(1, AI("fishing_boat_night", title="고깃배로 꾸민 첩보선", sub="재연"), label=DRAMA, hook={"hud": [HUD("17명", "해군 첩보대", on="열일곱")]}, src=SRC["xray"])
+sc(1, AI("smoke_horizon", title="고깃배로 떠난 첩보대", sub="재연"), label=DRAMA, hook={"hud": [HUD("17명", "해군 첩보대", on="열일곱")]}, src=SRC["xray"])
 sc(1, SC(BO(SPY[2:4], "첩보선", 0, 3), badge(SPY[3], "첩보대장 · 함명수 소령", "#2e66d8", 0.2, -70)), src=SRC["xray2"])
 sc(1, GY(mark("incheon", "red", 0), dash_b(INFIL[0], 0.2)), clip=clip("임무", "인천과 서울의\n[[적 사정]]을 캐낸다", at=0.3), src=SRC["lim"])
 sc(1, checklist("알아내야 할 것", [{"text": "해안포 위치", "on": "해안포"}, {"text": "물길의 기뢰", "on": "기뢰"}, {"text": "적 병력", "on": "병력"}]), src=SRC["xray2"])
@@ -660,13 +659,13 @@ sc(1, phl("macarthur_ship", "1950. 9", "상륙을 지켜보는 맥아더 장군 
 sc(1, GY(mark("yeongheung", "blue", 0), *[dash_b(p, 0.1 * i) for i, p in enumerate(INFIL)], LOCK("incheon", 0.4, "작전명 · 엑스레이")), src=SRC["xray"])
 sc(1, GY(mark("incheon", "red", 0), mark("wolmi", "red", 0.1), LOCK("incheon", 0.2, "적의 속을 들여다본다")))
 sc(1, SC(BO(SPY, "첩보선", 0, 6)), date="1950. 8. 24", hook={"hud": [HUD("6일", "부산 → 영흥도", on="엿새")]}, src=SRC["xray"])
-sc(1, AI("school_hq", title="섬 초등학교 교실의 첩보대 본부", sub="재연"), label=DRAMA, src=SRC["xray"])
+sc(1, AI("classroom_1950", title="섬 초등학교 교실의 첩보대 본부", sub="재연"), label=DRAMA, src=SRC["xray"])
 sc(1, YH(mark("simnipo", "blue", 0), unit("naeri", "섬 청년 30여 명", "blue", 0.2)), src=SRC["xray"])
 sc(1, GY(mark("yeongheung", "blue", 0), *[dash_b(p, 0.1 + 0.2 * i) for i, p in enumerate(INFIL)], mark("seoul", "red", 0.4), mark("suwon", "red", 0.6)), src=SRC["lim"])
 sc(1, GY(mark("yeongheung", "blue", 0), dash_b([[126.98, 37.57], [126.5, 37.27]], 0.1), badge("yeongheung", "모여드는 정보", "#2e66d8", 0.4, -80)))
 sc(1, GY(ship([[125.9, 36.95], [126.12, 37.2], [126.465, 37.255]], "클라크 일행", "blue", 0.1, 4, color=BT, size=0.6)), date="1950. 9. 1", src=SRC["clark"])
 sc(1, YH(mark("simnipo", "blue", 0), badge("simnipo", "미 해군 클라크 대위", "#2e66d8", 0.2, -80)), clip=clip("맥아더 사령부", "상륙 지점을\n[[직접 확인하라]]", at=0.4), src=SRC["clark"])
-sc(1, AI("tide_measure", title="물때와 갯벌을 재는 사람들", sub="재연"), label=DRAMA, src=SRC["clark"])
+sc(1, IC(mark("wolmi", "red", 0), ring("wolmi", 5, "물때·갯벌 측정", YEL, 0.2), BO([[126.5, 37.38], [126.56, 37.43]], "클라크 일행", 0.1, 4)), src=SRC["clark"])
 sc(1, IC(mark("wolmi", "red", 0), ring("wolmi", 5, "갯벌", YEL, 0.1)), clip=clip("클라크의 확인 (요지)", "일본 조석표는\n[[정확하다]]", at=0.3), src=SRC["clark"])
 sc(1, TL([{"date": "물때", "text": "만조 시각", "at": 0.0}, {"date": "9. 15", "text": "상륙 날짜", "at": 0.3}, {"date": "새벽 · 저녁", "text": "상륙 시각", "on": "시각"}]))
 sc(1, YH(unit("naeri", "섬 방위대", "blue", 0.1)), hook={"hud": [HUD("114명", "섬 방위대", "클라크 기록", on="백십사")]}, src=SRC["clark"])
@@ -674,26 +673,26 @@ sc(1, YH(mark("yeongheung", "blue", 0), unit("daebu", "북한군", "red", 0.2, T
 sc(1, YH(unit("daebu", "북한군", "red", 0.1), LOCK("daebu", 0.3, "대부도")), src=SRC["clark"])
 sc(1, YH(*[NJ([[JUNKS[0][0], JUNKS[0][1] - 0.008 * i], [JUNKS[1][0], JUNKS[1][1] - 0.008 * i]], None, 0.1, 4) for i in range(6)], unit("daebu", "북한군", "red", 0)),
    hook={"hud": [HUD("6척", "적 고깃배", "80~90명", on="여섯 척", color=RED)]}, src=SRC["clark"])
-sc(1, AI("junk_fight", title="바다에서 막아 낸 고깃배들", sub="재연"), label=DRAMA, src=SRC["clark"])
+sc(1, YH(NJ(JUNKS, None, 0, 3), BO(CLARK[::-1], "클라크 일행", 0, 3), clash([126.53, 37.272], 0.4), badge([126.53, 37.272], "2척 나포 · 4척 격침", "#2e66d8", 0.6, -70)), src=SRC["clark"])
 sc(1, YH(unit("daebu", "북한군", "red", 0), mark("yeongheung", "blue", 0)), date="1950. 9. 14", clock="새벽", src=SRC["xray"])
 sc(1, TL([{"date": "9. 14", "text": "오늘", "at": 0.0}, {"date": "9. 15", "text": "인천 상륙", "on": "하루"}]))
-sc(1, AI("school_hq", kb="out", title="철수 명령", sub="재연"), label=DRAMA, src=SRC["xray"])
+sc(1, AI("classroom_1950", kb="out", title="철수 명령", sub="재연"), label=DRAMA, src=SRC["xray"])
 sc(1, YH(*[red_a(a, 0.1) for a in NK_ATK], unit("daebu", "북한군", "red", 0)), clock="02:00 무렵", src=SRC["xray"])
 sc(1, YH(*[red_a(a, 0) for a in NK_ATK]), hook={"hud": [HUD("1개 대대", "기습한 북한군", "한국 기록", on="대대", color=RED)]}, src=SRC["lim"])
 sc(1, YH(*[red_a(a, 0) for a in NK_ATK], BO(ESCAPE, "탈출", 0.1, 4)), hook={"hud": [HUD("11명", "배로 탈출", on="열한")]}, src=SRC["xray"])
 sc(1, YH(*[red_a(a, 0) for a in NK_ATK], unit("simnipo", "남은 6명", "blue", 0.1)), src=SRC["xray"])
-sc(1, AI("lonely_island", kb="out", title="적을 끌어들인 두 대원", sub="재연"), label=DRAMA, src=SRC["xray"])
+sc(1, AI("night_sea", kb="out", title="적을 끌어들인 두 대원", sub="재연"), label=DRAMA, src=SRC["xray"])
 sc(1, YH(*[red_a(a, 0) for a in NK_ATK], red_a([[126.5, 37.29], [126.49, 37.28]], 0.2), unit("simnipo", "포위", "blue", 0.1)), src=SRC["lim"])
 sc(1, black(" "))
 sc(1, black("상륙 작전을 지키려고"), src=SRC["lim"])
 sc(1, black("임병래 중위 · 홍시욱 하사", "1950. 9. 14 · 영흥도"), src=SRC["xray2"])
 sc(1, text("임병래 중위 · 홍시욱 하사", "dark", "평양 태생 장교 · 21살 하사"), src=SRC["lim"])
-sc(1, AI("burned_village", kb="out", title="섬에 남은 또 하나의 기록", sub="재연"), label=DRAMA)
+sc(1, AI("burnt_village", kb="out", title="섬에 남은 또 하나의 기록", sub="재연"), label=DRAMA)
 sc(1, YH(mark("yeongheung", "blue", 0)), hook={"hud": [HUD("50여 명", "북한군에게 살해된 주민", "클라크 관련 기록", on="오십여")]}, src=SRC["clark"])
-sc(1, doc("진실화해위원회 조사 보고서", [{"text": "덕적도 · 영흥도 · 1950. 8 ~ 9", "at": 0.1}, {"text": "해군 육전대·첩보대에 의한 민간인 희생", "at": 0.5}], stamp="2010", org="진실·화해를위한과거사정리위원회", note="2010. 6 · 내용 요약"), src=SRC["truth"])
+sc(1, doc("진실화해위원회 조사 보고서", ["덕적도 · 영흥도 · 1950. 8 ~ 9", "해군 육전대·첩보대에 의한 민간인 희생"], stamp="2010", org="진실·화해를위한과거사정리위원회", note="2010. 6 · 내용 요약"), src=SRC["truth"])
 sc(1, YH(mark("yeongheung", "red", 0), mark([126.49, 37.278], "red", 0.1)), hook={"hud": [HUD("41명+", "위원회가 확인한 희생자", "진술은 100~150명", on="마흔한", color=RED)]}, src=SRC["truth"])
 sc(1, GY2(mark("deokjeok", "red", 0), mark("yeongheung", "red", 0)), clip=clip("두 섬", "전쟁의 양쪽 끝에서\n[[모두 상처를 입은 섬]]", at=0.2))
-sc(1, AI("dark_beach", kb="out", title="영웅담 하나로 남길 수 없는 섬", sub="재연"), label=DRAMA)
+sc(1, AI("beach_dawn", kb="out", title="영웅담 하나로 남길 수 없는 섬", sub="재연"), label=DRAMA)
 next_act()
 
 # ===== 제7막 한 달 먼저 연 바닷길 =====
@@ -706,7 +705,7 @@ sc(1, GY(WATCH(WATCH_DJ, 0), WATCH(WATCH_YH, 0), K([[126.25, 37.15]])))
 sc(1, TL([{"date": "8. 12", "text": "상륙 계획", "at": 0.0}, {"date": "8. 18", "text": "첫 섬", "on": "엿새"}]), src=SRC["plan"])
 sc(1, RS(2, "수병들"))
 sc(1, troops(12, side="kr", cols=6, title="군함에서 떼어 낸 수병들", labels=[{"x": 0.5, "y": 0.8, "text": "해군 육전대 약 120명", "at": 0.3, "color": "blue"}]), src=SRC["ca"])
-sc(1, AI("sailors_rifles", kb="out", title="밧줄을 잡던 손", sub="재연"), label=DRAMA)
+sc(1, AI("gun_crew_night", kb="out", title="밧줄을 잡던 손", sub="재연"), label=DRAMA)
 sc(1, YH(mark("yhpeak", "blue", 0), badge("yhpeak", "박동진 · 1950. 8. 20", "#2e66d8", 0.2, -80)), src=SRC["nd"])
 sc(1, RS(3, "함께"))
 sc(1, W([UD(0.3, 560, "캐나다 구축함", "포탄 · 기관단총"), UP(0.75, 420, "한국 구잠함", "육전대")], bg="sea", title="함께 지킨 바다"), src=SRC["ca"])
@@ -726,7 +725,7 @@ sc(1, FR(line(NAK, 0, CYA), line(NAK_E, 0, CYA), *[blue_a([[a[1][0], a[1][1]], [
 sc(1, GY(CHL(0), mark("deokjeok", "blue", 0), mark("yeongheung", "blue", 0), mark("incheon", "blue", 0), badge("incheon", "두 섬만의 승리는 아니다", "#111", 0.3, -80)))
 sc(1, GY(CHL(0), mark("deokjeok", "blue", 0), mark("yeongheung", "blue", 0), LOCK("incheon", 0.3, "문고리를 먼저 잡은 사람들")))
 SOMBER = nid()
-sc(1, AI("lighthouse_dark", title="꺼져 있던 등대", sub="재연"), label=DRAMA)
+sc(1, AI("lighthouse_night", title="팔미도 등대", sub="재연"), label=DRAMA)
 sc(1, GY2(mark("palmi", "blue", 0.2), LOCK("palmi", 0.3, "팔미도")), date="1950. 9. 14 밤")
 sc(1, GY2(mark("palmi", "blue", 0), ring("palmi", 3, "다음 편 · 팔미도의 불빛", YEL, 0.2)))
 sc(1, text("을지무공훈장 추서", "dark", "임병래 중위 · 홍시욱 하사 · 1954"), src=SRC["xray2"])
@@ -740,34 +739,15 @@ sc(1, {"type": "endcard", "title": "덕적도·영흥도에서\n쓰러진 사람
 assert CUR["i"] == len(ACTS[7]), (CUR, len(ACTS[7]))
 
 # ===== 재연 일러스트 =====
-REUSE = {"sea_flowers": "ep39-koreastrait"}
+REUSE = {"sea_flowers": "ep39-koreastrait", "strait_night": "ep27-tongyeong", "naval_feint_dusk": "ep27-tongyeong", "beach_dawn": "ep23-jangsari", "night_sea": "ep39-koreastrait",
+         "burnt_village": "ep33-seobuksan", "nk_observer": "ep38-baekseok", "gun_crew_night": "ep39-koreastrait", "signal_lamp": "ep39-koreastrait", "gun_fire_night": "ep39-koreastrait",
+         "ship_leaves": "ep23-jangsari", "marines_dawn_ridge": "ep34-jindong", "ammo_crates": "ep39-koreastrait", "grenade_rocks": "ep38-baekseok", "summit_charge": "ep38-baekseok",
+         "smoke_horizon": "ep39-koreastrait", "classroom_1950": "ep28-pohang", "lighthouse_night": "incheon"}
+# 2026-12-02 첫 미리보기: Cloudflare 하루 무료 한도 소진 + Pollinations 503으로 새 그림 22장 중 15장 자리 표시·7장 워터마크 저품질 → 새 그림 없이 다른 편 실사풍 그림 재사용·지도로 교체
 TAIL = ", cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats."
 SAIL = "clearly East Asian Korean young sailors in 1950 plain white navy jumpers and plain steel helmets, no insignia, no stars"
 DD = "a grey 1945 British-style destroyer warship with two gun turrets and one funnel"
-NEW = {
-    "boats_dawn": "Dawn over a calm grey sea in August 1950, several small open wooden motor boats packed with " + SAIL + " holding rifles heading toward a dark green hilly island, seen from behind the boats, wide shot",
-    "destroyer_fire": "Early morning at sea, " + DD + " firing its forward guns toward a small hilly island, orange muzzle flashes and smoke, seen from the side at a distance, calm sea",
-    "dark_beach": "A deserted rocky beach of a small Korean island at grey dawn, pine trees on a dark hill, calm sea, empty, somber mood, no people",
-    "lonely_island": "A small hilly Korean island seen from the sea at dusk, dark silhouette of pine trees, thin smoke rising from behind the hill, gloomy cloudy sky, no people",
-    "burned_village": "A small poor 1950 Korean fishing village with thatched-roof houses on an island, a few houses burned with thin smoke, empty dirt paths, grey sky, no people, somber",
-    "island_lookout": "Seen from behind, the silhouette of a soldier in a plain khaki 1950 uniform and soft field cap standing on a rocky hilltop of an island with binoculars, looking down at a wide sea with tiny ships, no red stars, no insignia",
-    "wardroom_meeting": "1950, inside the dim wardroom of a British cruiser, several naval officers in white and khaki uniforms leaning over a large blank sea chart on a table, seen from behind and above, faces not visible, no writing on the chart",
-    "sailors_rifles": "Night on the deck of a small warship in August 1950, " + SAIL + " receiving old rifles from a wooden crate under a dim lamp, seen from behind, tense mood",
-    "night_deck": "Night on the open deck of a small warship anchored off a dark island, a few " + SAIL + " sitting quietly against the rail looking at the island, moonlight on the water, seen from behind",
-    "boats_beach": "Morning in August 1950, " + SAIL + " jumping from small wooden boats and wading ashore onto a pebbly island beach with rifles, smoke rising behind the village, seen from the sea behind them",
-    "ridge_chase": "Morning in August 1950, " + SAIL + " climbing a steep pine-covered island ridge with rifles, crouching low, seen from behind and below",
-    "aid_deck": "1950, on the grey steel deck of a destroyer, sailors in white uniforms tending to injured Korean villagers in plain white clothes lying on blankets, bandages, seen from a distance, faces not visible, no blood",
-    "smg_training": "1950 on a warship deck, a foreign navy petty officer in a dark uniform showing a group of " + SAIL + " how to hold a submachine gun, seen from behind, daylight",
-    "hillside_dugout": "A dark earthen dugout bunker hidden among rocks and low pine trees on a steep island hillside, a rifle barrel faintly visible in the opening, gloomy light, no people visible",
-    "grenade_hand": "Close-up of a young man's hand gripping an old round hand grenade, a navy jumper sleeve, blurred pine hillside behind, dramatic light, no blood",
-    "grenade_run": "August 1950, the dark silhouette of a lone sailor in a plain steel helmet running uphill through low pine trees toward a hillside bunker, smoke and dust around, seen from far behind",
-    "squad_charge": "August 1950, a small group of " + SAIL + " charging uphill together through smoke on a pine-covered island slope, seen from behind, dust and gunsmoke",
-    "fishing_boat_night": "Night in August 1950, an old wooden Korean fishing boat with a small sail motoring quietly along a dark coast, a few men in plain civilian clothes on deck, moonlit sea, seen from a distance",
-    "school_hq": "1950, inside an old empty rural Korean wooden classroom used as a secret headquarters, a dim oil lamp on a desk, a hand-drawn blank map pinned on the wall, a radio set, no people, no writing",
-    "tide_measure": "1950, two men in a small wooden boat on the edge of a vast muddy tidal flat at low tide measuring the water depth with a long pole, wide grey sky, seen from far away",
-    "junk_fight": "Night at sea in September 1950, several old wooden Korean junk sailboats exchanging rifle fire, small muzzle flashes over dark water, seen from a distance",
-    "lighthouse_dark": "Night in September 1950, a small white lighthouse on a rocky islet with its lamp still dark, calm black sea, faint stars, wide shot, no people",
-}
+NEW = {}
 NEW = {k: v + TAIL for k, v in NEW.items()}
 AIMG = {}
 AIDIR = ROOT / "public" / "ep" / EP / "ai"

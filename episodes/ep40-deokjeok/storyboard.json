@@ -47,8 +47,8 @@
    "진리"
   ],
   "seopo": [
-   126.095,
-   37.215,
+   126.1,
+   37.224,
    "서포리"
   ],
   "djpeak": [
@@ -193,7 +193,7 @@
   },
   "gy2": {
    "center": [
-    126.42,
+    126.36,
     37.3
    ],
    "span": 0.75
@@ -274,28 +274,23 @@
  ],
  "ai_images": {
   "sea_flowers": "White chrysanthemum flowers floating on a calm deep blue sea in bright daylight, gentle waves, a far horizon, peaceful memorial mood, no people, no ships, cinematic photorealistic reenactment, June 1950 Korea, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers.",
-  "boats_dawn": "Dawn over a calm grey sea in August 1950, several small open wooden motor boats packed with clearly East Asian Korean young sailors in 1950 plain white navy jumpers and plain steel helmets, no insignia, no stars holding rifles heading toward a dark green hilly island, seen from behind the boats, wide shot, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "destroyer_fire": "Early morning at sea, a grey 1945 British-style destroyer warship with two gun turrets and one funnel firing its forward guns toward a small hilly island, orange muzzle flashes and smoke, seen from the side at a distance, calm sea, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "dark_beach": "A deserted rocky beach of a small Korean island at grey dawn, pine trees on a dark hill, calm sea, empty, somber mood, no people, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "lonely_island": "A small hilly Korean island seen from the sea at dusk, dark silhouette of pine trees, thin smoke rising from behind the hill, gloomy cloudy sky, no people, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "burned_village": "A small poor 1950 Korean fishing village with thatched-roof houses on an island, a few houses burned with thin smoke, empty dirt paths, grey sky, no people, somber, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "island_lookout": "Seen from behind, the silhouette of a soldier in a plain khaki 1950 uniform and soft field cap standing on a rocky hilltop of an island with binoculars, looking down at a wide sea with tiny ships, no red stars, no insignia, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "wardroom_meeting": "1950, inside the dim wardroom of a British cruiser, several naval officers in white and khaki uniforms leaning over a large blank sea chart on a table, seen from behind and above, faces not visible, no writing on the chart, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "sailors_rifles": "Night on the deck of a small warship in August 1950, clearly East Asian Korean young sailors in 1950 plain white navy jumpers and plain steel helmets, no insignia, no stars receiving old rifles from a wooden crate under a dim lamp, seen from behind, tense mood, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "night_deck": "Night on the open deck of a small warship anchored off a dark island, a few clearly East Asian Korean young sailors in 1950 plain white navy jumpers and plain steel helmets, no insignia, no stars sitting quietly against the rail looking at the island, moonlight on the water, seen from behind, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "boats_beach": "Morning in August 1950, clearly East Asian Korean young sailors in 1950 plain white navy jumpers and plain steel helmets, no insignia, no stars jumping from small wooden boats and wading ashore onto a pebbly island beach with rifles, smoke rising behind the village, seen from the sea behind them, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "ridge_chase": "Morning in August 1950, clearly East Asian Korean young sailors in 1950 plain white navy jumpers and plain steel helmets, no insignia, no stars climbing a steep pine-covered island ridge with rifles, crouching low, seen from behind and below, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "aid_deck": "1950, on the grey steel deck of a destroyer, sailors in white uniforms tending to injured Korean villagers in plain white clothes lying on blankets, bandages, seen from a distance, faces not visible, no blood, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "smg_training": "1950 on a warship deck, a foreign navy petty officer in a dark uniform showing a group of clearly East Asian Korean young sailors in 1950 plain white navy jumpers and plain steel helmets, no insignia, no stars how to hold a submachine gun, seen from behind, daylight, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "hillside_dugout": "A dark earthen dugout bunker hidden among rocks and low pine trees on a steep island hillside, a rifle barrel faintly visible in the opening, gloomy light, no people visible, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "grenade_hand": "Close-up of a young man's hand gripping an old round hand grenade, a navy jumper sleeve, blurred pine hillside behind, dramatic light, no blood, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "grenade_run": "August 1950, the dark silhouette of a lone sailor in a plain steel helmet running uphill through low pine trees toward a hillside bunker, smoke and dust around, seen from far behind, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "squad_charge": "August 1950, a small group of clearly East Asian Korean young sailors in 1950 plain white navy jumpers and plain steel helmets, no insignia, no stars charging uphill together through smoke on a pine-covered island slope, seen from behind, dust and gunsmoke, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "fishing_boat_night": "Night in August 1950, an old wooden Korean fishing boat with a small sail motoring quietly along a dark coast, a few men in plain civilian clothes on deck, moonlit sea, seen from a distance, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "school_hq": "1950, inside an old empty rural Korean wooden classroom used as a secret headquarters, a dim oil lamp on a desk, a hand-drawn blank map pinned on the wall, a radio set, no people, no writing, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "tide_measure": "1950, two men in a small wooden boat on the edge of a vast muddy tidal flat at low tide measuring the water depth with a long pole, wide grey sky, seen from far away, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "junk_fight": "Night at sea in September 1950, several old wooden Korean junk sailboats exchanging rifle fire, small muzzle flashes over dark water, seen from a distance, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats.",
-  "lighthouse_dark": "Night in September 1950, a small white lighthouse on a rocky islet with its lamp still dark, calm black sea, faint stars, wide shot, no people, cinematic photorealistic reenactment, August 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers, no modern buildings, no modern boats."
+  "strait_night": "Two small 1950 South Korean navy ships moving silently through a narrow dark strait between rocky islands at night, no lights, faint moonlight on calm water, soldiers' helmets silhouetted on deck, painterly realistic digital illustration, cinematic, desaturated summer palette, film grain, no text, no letters.",
+  "naval_feint_dusk": "Three small grey 1950 South Korean navy patrol boats and minesweepers firing their deck guns toward a small 1950 Korean harbor town of dark tile-roofed and thatched houses on a hillside around a narrow harbor full of wooden fishing boats, green hills behind, southern coast at dusk, orange muzzle flashes over dark water, smoke over the harbor, August 1950, painterly realistic digital illustration, cinematic, desaturated summer palette, film grain, no text, no letters.",
+  "beach_dawn": "An empty Korean east coast beach at quiet dawn, calm waves, soft pink light, a coastal road in the distance, painterly realistic digital illustration, cinematic wide shot, dark desaturated palette, film grain, no people visible, no text, no letters.",
+  "night_sea": "Night on a dark calm sea in June 1950, a small slim grey 1944 American-built submarine chaser warship of about 450 tons with a single tall mast, a small bridge and one small deck gun on the bow floating alone under a cloudy sky, faint last light on the horizon, tiny figures on deck, wide shot, cinematic photorealistic reenactment, June 1950 Korea, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers.",
+  "burnt_village": "A burnt-out small rural Korean village of thatched houses at the foot of a mountain in August 1950, smoke rising, charred wooden beams, an empty dirt lane, no people visible, painterly realistic digital illustration, cinematic wide shot, dark desaturated palette, film grain, absolutely no flags, no banners, no text, no letters.",
+  "nk_observer": "Autumn 1951, a North Korean soldiers in plain khaki 1951 uniforms and soft field caps, no insignia, no red stars lying on a white granite rock at the top of a high Korean mountain looking down through old binoculars at a wide misty valley far below, seen from behind his shoulder, sandbags beside him, cinematic photorealistic reenactment, autumn 1951 Korean War, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers.",
+  "gun_crew_night": "Night at sea in June 1950, clearly East Asian Korean young sailors in 1950 plain white navy jumpers and dark caps, no insignia in steel helmets crowding around the single small deck gun on the bow of a small slim grey 1944 American-built submarine chaser warship of about 450 tons with a single tall mast, a small bridge and one small deck gun on the bow, loading a shell, dark sea and spray, seen from behind, cinematic photorealistic reenactment, June 1950 Korea, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers.",
+  "signal_lamp": "Night at sea in June 1950, a clearly East Asian Korean young sailor in 1950 plain white navy jumpers and dark caps, no insignia operating a signal lamp with shutters on the bridge wing of a small warship, a bright flash of light toward a dark ship on the horizon, seen from behind, cinematic photorealistic reenactment, June 1950 Korea, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers.",
+  "gun_fire_night": "Night at sea in June 1950, a small slim grey 1944 American-built submarine chaser warship of about 450 tons with a single tall mast, a small bridge and one small deck gun on the bow firing its single small bow deck gun, bright orange muzzle flash lighting the sea spray, seen from the side at a distance, cinematic photorealistic reenactment, June 1950 Korea, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers.",
+  "ship_leaves": "A landing ship backing away from a Korean beach in the early afternoon, ropes trailing in the water, small figures left on the sand, smoke, wide shot, painterly realistic digital illustration, dark desaturated palette, film grain, no text, no letters.",
+  "marines_dawn_ridge": "Tired South Korean marines in 1950 olive drab US-style fatigues and M1 steel helmets resting on a rocky hillside at sunrise after a battle in August 1950, seen from behind looking down at a quiet valley road with a thin column of smoke, small figures, cinematic photorealistic reenactment, 1950 Korean War, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers.",
+  "ammo_crates": "A few old wooden ammunition crates for naval gun shells stacked on the steel deck of a small warship, one crate open showing brass 3-inch shells, harsh light, close-up, cinematic photorealistic reenactment, June 1950 Korea, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers.",
+  "grenade_rocks": "Autumn 1951, close fighting among large white granite boulders on a Korean mountain summit, hand grenades exploding in bursts of smoke and dirt between the rocks, a few dark silhouettes of soldiers ducking behind boulders, seen from far away, cinematic photorealistic reenactment, autumn 1951 Korean War, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers.",
+  "summit_charge": "Autumn 1951, clearly East Asian Korean young men as South Korean soldiers in 1951 olive drab US-style fatigues and M1 steel helmets, absolutely no collar tabs, no patches, no red, no stars charging up the last rocky slope toward a white granite summit through drifting smoke after a bombing, rifles with bayonets, seen from behind and below, small figures, debris and dust in the air, cinematic photorealistic reenactment, autumn 1951 Korean War, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers.",
+  "smoke_horizon": "A thin line of black coal smoke rising from a tiny ship far away on the horizon of a dark grey sea at late dusk, wide calm water, seen from a small warship's deck rail, cinematic photorealistic reenactment, June 1950 Korea, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no hull numbers.",
+  "classroom_1950": "An empty 1950 Korean school classroom with old wooden desks and a blackboard, school caps and books left on the desks, afternoon light through tall windows, dust in the air, quiet and nostalgic, painterly realistic digital illustration, cinematic, desaturated palette, film grain, no text, no letters.",
+  "lighthouse_night": "Semi-realistic dramatic digital illustration in the style of polished history-YouTube countryball cartoons: a small white stone lighthouse on the summit of a dark rocky island off the west coast of Korea at midnight in September 1950, its lamp just switched on and sweeping a bright beam across a black sea, the silhouettes of a long column of warships following the beam through a narrow channel, a few Korean guerrillas whose heads are round balls painted as the taegukgi flag standing by the lighthouse door, leaving calm uncluttered dark background area in the upper right, absolutely no speech bubbles, no balloons, no text boxes, no captions, no text, no letters, no words, no signs."
  },
  "scenes": [
   {
@@ -414,7 +409,7 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "boats_dawn",
+    "img": "strait_night",
     "kb": "in",
     "lower": {
      "title": "새벽 바다를 가르는 보트들",
@@ -537,16 +532,6 @@
      }
     ]
    },
-   "hook": {
-    "hud": [
-     {
-      "big": "약 120명",
-      "sub": "상륙에 나선 수병",
-      "sub2": "캐나다 기록",
-      "on": "백이십"
-     }
-    ]
-   },
    "src": [
     1
    ],
@@ -559,10 +544,10 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "destroyer_fire",
+    "img": "naval_feint_dusk",
     "kb": "in",
     "lower": {
-     "title": "섬 마을을 향한 캐나다 구축함의 포격",
+     "title": "섬 마을을 향한 함포 사격",
      "sub": "재연"
     }
    },
@@ -1198,7 +1183,7 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "dark_beach",
+    "img": "beach_dawn",
     "kb": "in",
     "lower": {
      "title": "그 대가",
@@ -1215,7 +1200,7 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "lonely_island",
+    "img": "night_sea",
     "kb": "in",
     "lower": {
      "title": "두 섬에서 쓰러진 사람들",
@@ -1237,7 +1222,7 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "burned_village",
+    "img": "burnt_village",
     "kb": "in",
     "lower": {
      "title": "피를 흘린 섬 사람들",
@@ -2530,14 +2515,8 @@
     "org": "유엔군 사령부",
     "head": "작전계획 100-B · 크로마이트",
     "rows": [
-     {
-      "text": "상륙 지점 · 인천",
-      "at": 0.1
-     },
-     {
-      "text": "상륙 날짜 · 9월 15일",
-      "at": 0.4
-     }
+     "상륙 지점 · 인천",
+     "상륙 날짜 · 9월 15일"
     ],
     "stamp": "極 秘",
     "note": "재구성 · 내용 요약"
@@ -3125,7 +3104,7 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "island_lookout",
+    "img": "nk_observer",
     "kb": "in",
     "lower": {
      "title": "섬 꼭대기에서 내려다본 바다",
@@ -5126,16 +5105,56 @@
     "영국 순양함 케냐함에서 회의가 하나 열렸습니다."
    ],
    "visual": {
-    "type": "ai",
-    "img": "wardroom_meeting",
-    "kb": "in",
-    "lower": {
-     "title": "영국 순양함 케냐함의 회의",
-     "date": "1950. 8. 17",
-     "sub": "재연"
-    }
+    "type": "map",
+    "from": "gy",
+    "to": "gy",
+    "items": [
+     {
+      "k": "ship",
+      "path": [
+       [
+        125.95,
+        37.05
+       ]
+      ],
+      "dur": 3.0,
+      "size": 1.4,
+      "lc": "blue",
+      "heading": 100,
+      "at": 0,
+      "color": "#c4ccd6"
+     },
+     {
+      "k": "ship",
+      "path": [
+       [
+        126.02,
+        37.08
+       ]
+      ],
+      "dur": 3.0,
+      "size": 1.0,
+      "lc": "blue",
+      "heading": 100,
+      "at": 0,
+      "label": "금강산함",
+      "color": "#e3e9ef"
+     },
+     {
+      "k": "badge",
+      "p": [
+       125.95,
+       37.05
+      ],
+      "text": "케냐함 회의",
+      "color": "#2e66d8",
+      "dy": -80,
+      "at": 0.3
+     }
+    ],
+    "tilt": 18,
+    "demSea": true
    },
-   "label": "재연 일러스트",
    "src": [
     1
    ],
@@ -5789,7 +5808,7 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "sailors_rifles",
+    "img": "gun_crew_night",
     "kb": "in",
     "lower": {
      "title": "소총을 받아 든 수병들",
@@ -6151,7 +6170,7 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "night_deck",
+    "img": "signal_lamp",
     "kb": "in",
     "lower": {
      "title": "잠 못 드는 밤",
@@ -6711,12 +6730,12 @@
       "k": "shock",
       "pts": [
        [
-        126.095,
-        37.215
+        126.1,
+        37.224
        ],
        [
-        126.1,
-        37.218
+        126.105,
+        37.227
        ]
       ],
       "at": 0.2,
@@ -6824,16 +6843,16 @@
       "k": "shock",
       "pts": [
        [
-        126.095,
-        37.215
-       ],
-       [
         126.1,
-        37.212
+        37.224
        ],
        [
-        126.092,
-        37.22
+        126.105,
+        37.221
+       ],
+       [
+        126.097,
+        37.229
        ]
       ],
       "at": 0.1,
@@ -6866,7 +6885,7 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "destroyer_fire",
+    "img": "gun_fire_night",
     "kb": "in",
     "lower": {
      "title": "아흔네 발의 포탄",
@@ -6906,8 +6925,8 @@
       "k": "shock",
       "pts": [
        [
-        126.095,
-        37.215
+        126.1,
+        37.224
        ]
       ],
       "at": 0,
@@ -6973,7 +6992,7 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "boats_beach",
+    "img": "ship_leaves",
     "kb": "in",
     "lower": {
      "title": "덕적도 해안에 오른 수병들",
@@ -7172,7 +7191,7 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "ridge_chase",
+    "img": "marines_dawn_ridge",
     "kb": "in",
     "lower": {
      "title": "산으로 쫓아 올라간 1분대",
@@ -7408,15 +7427,50 @@
     "포격에 다친 섬 주민들이었죠."
    ],
    "visual": {
-    "type": "ai",
-    "img": "aid_deck",
-    "kb": "in",
-    "lower": {
-     "title": "구축함 위로 실려 온 섬 주민들",
-     "sub": "재연"
-    }
+    "type": "map",
+    "from": "dj",
+    "to": "dj",
+    "items": [
+     {
+      "k": "ship",
+      "path": [
+       [
+        126.07,
+        37.205
+       ]
+      ],
+      "dur": 3.0,
+      "size": 1.2,
+      "lc": "blue",
+      "heading": 100,
+      "at": 0.0,
+      "label": "애서배스칸",
+      "color": "#c4ccd6"
+     },
+     {
+      "k": "ship",
+      "path": [
+       [
+        126.14,
+        37.228
+       ],
+       [
+        126.075,
+        37.207
+       ]
+      ],
+      "dur": 3,
+      "size": 0.5,
+      "lc": "blue",
+      "heading": 100,
+      "at": 0.1,
+      "label": "다친 주민",
+      "color": "#d9d2b8"
+     }
+    ],
+    "tilt": 26,
+    "demSea": true
    },
-   "label": "재연 일러스트",
    "src": [
     1
    ],
@@ -7598,10 +7652,10 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "smg_training",
+    "img": "ammo_crates",
     "kb": "in",
     "lower": {
-     "title": "총 쓰는 법을 가르치는 캐나다 하사관",
+     "title": "빌려준 기관단총과 실탄",
      "sub": "재연"
     }
    },
@@ -8624,15 +8678,28 @@
     "분대는 산비탈에 숨은 적의 진지를 찾아냅니다."
    ],
    "visual": {
-    "type": "ai",
-    "img": "hillside_dugout",
-    "kb": "in",
-    "lower": {
-     "title": "산비탈에 숨은 적 진지",
-     "sub": "재연"
-    }
+    "type": "map",
+    "from": "yh",
+    "to": "yh",
+    "items": [
+     {
+      "k": "unit",
+      "p": "yhpeak",
+      "text": "적 진지",
+      "color": "red",
+      "at": 0,
+      "pulse": true
+     },
+     {
+      "k": "lock",
+      "p": "yhpeak",
+      "text": "산비탈의 적 진지",
+      "at": 0.2
+     }
+    ],
+    "tilt": 26,
+    "demSea": true
    },
-   "label": "재연 일러스트",
    "src": [
     3
    ],
@@ -8719,15 +8786,42 @@
     "그는 그렇게 말하고 수류탄을 쥐었을 겁니다."
    ],
    "visual": {
-    "type": "ai",
-    "img": "grenade_hand",
-    "kb": "in",
-    "lower": {
-     "title": "수류탄을 쥔 손",
-     "sub": "재연"
-    }
+    "type": "map",
+    "from": "yh",
+    "to": "yh",
+    "items": [
+     {
+      "k": "unit",
+      "p": "yhpeak",
+      "text": "적 진지",
+      "color": "red",
+      "at": 0
+     },
+     {
+      "k": "marker",
+      "p": [
+       126.456,
+       37.244
+      ],
+      "color": "blue",
+      "text": "박동진",
+      "at": 0.1
+     },
+     {
+      "k": "badge",
+      "p": [
+       126.456,
+       37.244
+      ],
+      "text": "수류탄",
+      "color": "#2e66d8",
+      "dy": -60,
+      "at": 0.3
+     }
+    ],
+    "tilt": 26,
+    "demSea": true
    },
-   "label": "재연 일러스트",
    "act": 5
   },
   {
@@ -8778,15 +8872,47 @@
     "첫 번째 수류탄이 날아갔습니다."
    ],
    "visual": {
-    "type": "ai",
-    "img": "grenade_run",
-    "kb": "in",
-    "lower": {
-     "title": "홀로 뛰어든 분대장",
-     "sub": "재연"
-    }
+    "type": "map",
+    "from": "yh",
+    "to": "yh",
+    "items": [
+     {
+      "k": "unit",
+      "p": "yhpeak",
+      "text": "적 진지",
+      "color": "red",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "path": [
+       [
+        126.456,
+        37.244
+       ],
+       [
+        126.459,
+        37.239
+       ]
+      ],
+      "color": "blue",
+      "width": 0.8,
+      "at": 0
+     },
+     {
+      "k": "clash",
+      "p": [
+       126.459,
+       37.239
+      ],
+      "period": 0.9,
+      "size": 1.0,
+      "at": 0.2
+     }
+    ],
+    "tilt": 26,
+    "demSea": true
    },
-   "label": "재연 일러스트",
    "src": [
     3
    ],
@@ -8835,8 +8961,8 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "hillside_dugout",
-    "kb": "out",
+    "img": "grenade_rocks",
+    "kb": "in",
     "lower": {
      "title": "두 번째 수류탄",
      "sub": "재연"
@@ -8970,7 +9096,7 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "squad_charge",
+    "img": "summit_charge",
     "kb": "in",
     "lower": {
      "title": "한꺼번에 돌격한 분대원들",
@@ -9300,10 +9426,10 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "fishing_boat_night",
+    "img": "smoke_horizon",
     "kb": "in",
     "lower": {
-     "title": "고깃배로 꾸민 첩보선",
+     "title": "고깃배로 떠난 첩보대",
      "sub": "재연"
     }
    },
@@ -9653,7 +9779,7 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "school_hq",
+    "img": "classroom_1950",
     "kb": "in",
     "lower": {
      "title": "섬 초등학교 교실의 첩보대 본부",
@@ -9924,15 +10050,48 @@
     "클라크는 섬 주민들의 도움을 받아 인천 앞바다의 물때와 갯벌을 하나하나 쟀습니다."
    ],
    "visual": {
-    "type": "ai",
-    "img": "tide_measure",
-    "kb": "in",
-    "lower": {
-     "title": "물때와 갯벌을 재는 사람들",
-     "sub": "재연"
-    }
+    "type": "map",
+    "from": "ic",
+    "to": "ic",
+    "items": [
+     {
+      "k": "marker",
+      "p": "wolmi",
+      "color": "red",
+      "at": 0
+     },
+     {
+      "k": "ring",
+      "p": "wolmi",
+      "km": 5,
+      "text": "물때·갯벌 측정",
+      "color": "#ffd400",
+      "at": 0.2
+     },
+     {
+      "k": "ship",
+      "path": [
+       [
+        126.5,
+        37.38
+       ],
+       [
+        126.56,
+        37.43
+       ]
+      ],
+      "dur": 4,
+      "size": 0.5,
+      "lc": "blue",
+      "heading": 100,
+      "at": 0.1,
+      "label": "클라크 일행",
+      "color": "#d9d2b8"
+     }
+    ],
+    "tilt": 20,
+    "demSea": true
    },
-   "label": "재연 일러스트",
    "src": [
     2
    ],
@@ -10265,15 +10424,73 @@
     "클라크와 섬 사람들은 고깃배를 몰고 나가 이들을 바다에서 막아 냈죠."
    ],
    "visual": {
-    "type": "ai",
-    "img": "junk_fight",
-    "kb": "in",
-    "lower": {
-     "title": "바다에서 막아 낸 고깃배들",
-     "sub": "재연"
-    }
+    "type": "map",
+    "from": "yh",
+    "to": "yh",
+    "items": [
+     {
+      "k": "ship",
+      "path": [
+       [
+        126.585,
+        37.268
+       ],
+       [
+        126.535,
+        37.272
+       ]
+      ],
+      "dur": 3,
+      "size": 0.5,
+      "lc": "red",
+      "heading": 100,
+      "at": 0,
+      "color": "#b0553a"
+     },
+     {
+      "k": "ship",
+      "path": [
+       [
+        126.525,
+        37.275
+       ],
+       [
+        126.49,
+        37.278
+       ]
+      ],
+      "dur": 3,
+      "size": 0.5,
+      "lc": "blue",
+      "heading": 100,
+      "at": 0,
+      "color": "#d9d2b8"
+     },
+     {
+      "k": "clash",
+      "p": [
+       126.53,
+       37.272
+      ],
+      "period": 0.9,
+      "size": 1.0,
+      "at": 0.4
+     },
+     {
+      "k": "badge",
+      "p": [
+       126.53,
+       37.272
+      ],
+      "text": "2척 나포 · 4척 격침",
+      "color": "#2e66d8",
+      "dy": -70,
+      "at": 0.6
+     }
+    ],
+    "tilt": 26,
+    "demSea": true
    },
-   "label": "재연 일러스트",
    "src": [
     2
    ],
@@ -10345,7 +10562,7 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "school_hq",
+    "img": "classroom_1950",
     "kb": "out",
     "lower": {
      "title": "철수 명령",
@@ -10637,7 +10854,7 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "lonely_island",
+    "img": "night_sea",
     "kb": "out",
     "lower": {
      "title": "적을 끌어들인 두 대원",
@@ -10792,7 +11009,7 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "burned_village",
+    "img": "burnt_village",
     "kb": "out",
     "lower": {
      "title": "섬에 남은 또 하나의 기록",
@@ -10853,14 +11070,8 @@
     "org": "진실·화해를위한과거사정리위원회",
     "head": "진실화해위원회 조사 보고서",
     "rows": [
-     {
-      "text": "덕적도 · 영흥도 · 1950. 8 ~ 9",
-      "at": 0.1
-     },
-     {
-      "text": "해군 육전대·첩보대에 의한 민간인 희생",
-      "at": 0.5
-     }
+     "덕적도 · 영흥도 · 1950. 8 ~ 9",
+     "해군 육전대·첩보대에 의한 민간인 희생"
     ],
     "stamp": "2010",
     "note": "2010. 6 · 내용 요약"
@@ -10959,7 +11170,7 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "dark_beach",
+    "img": "beach_dawn",
     "kb": "out",
     "lower": {
      "title": "영웅담 하나로 남길 수 없는 섬",
@@ -11348,7 +11559,7 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "sailors_rifles",
+    "img": "gun_crew_night",
     "kb": "out",
     "lower": {
      "title": "밧줄을 잡던 손",
@@ -12349,10 +12560,10 @@
    ],
    "visual": {
     "type": "ai",
-    "img": "lighthouse_dark",
+    "img": "lighthouse_night",
     "kb": "in",
     "lower": {
-     "title": "꺼져 있던 등대",
+     "title": "팔미도 등대",
      "sub": "재연"
     }
    },
