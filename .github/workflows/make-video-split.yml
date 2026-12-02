@@ -33,7 +33,7 @@ jobs:
   part:
     needs: pre
     # 미리보기를 안 돌렸으면(skipped) 바로, 돌렸으면 성공했을 때만
-    if: ${{ always() && !failure() && !cancelled() }}  # pre가 skipped(preview_first=false)여도 실행 — EP39 merge 건너뜀 수정
+    if: ${{ !failure() && !cancelled() }}
     strategy:
       fail-fast: false
       matrix:
@@ -47,6 +47,8 @@ jobs:
 
   merge:
     needs: part
+    # pre가 skipped(preview_first=false)면 그냥 needs: part만으로는 merge까지 건너뜀 (EP39) → always()로 실행, 토막 실패면 건너뜀
+    if: ${{ always() && needs.part.result == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
