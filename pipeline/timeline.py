@@ -511,7 +511,7 @@ def build(ep, mock=False, gap=None):
           "views": board["views"], "scenes": scenes_out, "music": music, "rasters": rasters, "sfx": sfx_avail,
           "sfxPolicy": policy,
           # 2026-11-24 화면 톤: look "archive"(명조 제목·종이 질감 카드) · sub_style "dark"(반투명 검정 자막) · map_tone "day"/"night"
-          "look": board.get("look"), "subStyle": board.get("sub_style"), "mapTone": board.get("map_tone"),
+          "look": board.get("look"), "subStyle": board.get("sub_style"), "mapTone": board.get("map_tone"), "rasterLod": board.get("raster_lod"),
           "hasWater": (ROOT / "public" / "geo" / "water.json").exists(),
           # 화면 업그레이드 2단계: 캐릭터 라이브러리에 있는 그림 목록 (없으면 stage 화면이 SVG 볼 캐릭터로 대체)
           "chars": sorted(p.stem for p in (ROOT / "public" / "chars").glob("*.png"))}

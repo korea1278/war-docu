@@ -36,11 +36,13 @@ export const F = {
 };
 
 /** 2026-11-24 '지도사' 레퍼런스 분석으로 추가한 화면 톤 (보드 look · sub_style · map_tone). 없으면 예전 그대로 */
-export const LOOK = { archive: false, sub: "classic" as "classic" | "dark", mapTone: "" as string };
+export const LOOK = { archive: false, sub: "classic" as "classic" | "dark", mapTone: "" as string, rasterLod: false };
 export const setLook = (tl: any) => {
   LOOK.archive = tl?.look === "archive";
   LOOK.sub = tl?.subStyle === "dark" ? "dark" : "classic";
   LOOK.mapTone = tl?.mapTone || "";
+  // 2026-12-03 EP41: 보드 raster_lod — 넓은 뷰에서 화면에 작게(가로 1500px 미만) 잡히는 근접 래스터는 그리지 않아 네모난 경계(EP40 경기만)를 없앰
+  LOOK.rasterLod = !!tl?.rasterLod;
   // archive: 제목·큰 숫자·카드 글꼴을 명조(Noto Serif KR)로 — 예능 자막 느낌 대신 기록물 느낌
   if (LOOK.archive && LANG === "ko") F.head = "'Noto Serif KR', 'Noto Sans KR', serif";
 };

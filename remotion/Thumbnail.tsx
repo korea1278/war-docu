@@ -1502,6 +1502,25 @@ export interface ThumbV2Props {
 }
 export type ThumbNote = { text: string; x: number; y: number; to: [number, number]; size?: number };
 export const PAROHO_V2: Record<string, ThumbV2Props> = {
+  // EP41 팔미도 등대와 켈로부대 — 배경: 재연 그림(Cloudflare 무료) fleet_beam(좁은 물길을 지나는 군함 대열과 섬 꼭대기 등대 불빛) 컬러 · v5 TV 우선 (episodes/ep41-palmido/thumb_plan.md)
+  //   숫자 출처: 함정 261척(위키백과 「Battle of Inchon」·국제항로표지협회) · 0시 50분(클라크 쪽 기록 · 위키백과 「Eugene F. Clark」) · 나사못 이야기 검증(주간경향 2021)
+  "ep41-palmido": {
+    bg: "ep/ep41-palmido/ai/fleet_beam.jpg",
+    bgPos: "50% 60%",
+    gray: false,
+    bgFilter: "contrast(1.15) saturate(1.25) brightness(1.35)",
+    tv: true,
+    tag: "인천상륙작전 전야 | 1950.9.15",
+    tagStyle: "black",
+    line1: "[261척] 함대를 이끈",
+    line2: "{등대 하나}의 불빛",
+    why: { q: "그 큰 함대가 작은 등대 하나에 기댄 이유는? 적의 바다에서 누가 불을 켰나?", e: "놀라움 · 궁금증" },
+    alts: [
+      { bg: "ep/ep41-palmido/ai/lamp_lit.jpg", bgPos: "50% 55%", tag: "팔미도 | 0시 50분", tagStyle: "red", line1: "적진 한복판의 등대", line2: "누가 {불}을 켰나?", box2: true },
+      { bg: "ep/ep41-palmido/ai/lamp_room_dark.jpg", bgPos: "50% 50%", tag: "켈로부대 | 나사못 이야기", tagStyle: "cream", line1: "유명한 [나사못] 이야기", line2: "{사실}이었을까?" },
+      { bg: "ep/ep41-palmido/ai/climb_night.jpg", bgPos: "50% 50%", tag: "트루디 잭슨 작전", tagStyle: "yellow", line1: "적의 바다에 숨어든", line2: "[이름 없는] 사람들의 밤" },
+    ],
+  }, // ALTS:ep41-palmido n=3
   // EP40 덕적도·영흥도 선제 작전 — 배경: 재연 그림(Cloudflare 무료) naval_feint_dusk(섬 마을을 포격하는 군함들 · EP27 재사용) 컬러 · v5 TV 우선 (episodes/ep40-deokjeok/thumb_plan.md)
   //   숫자 출처: 약 120명·8. 18 상륙(캐나다 공식사 1965) · 9. 15 상륙까지 약 한 달(작전계획 8. 12 하달 · 주간경향 2021) · 17명 첩보대(엑스레이 작전 기사)
   "ep40-deokjeok": {

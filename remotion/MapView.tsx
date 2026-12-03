@@ -278,7 +278,8 @@ export const MapView: React.FC<{ tl: Timeline }> = ({ tl }) => {
       const [x1, y1] = P([r.east, r.south]);
       return { ...r, x0, y0, w: x1 - x0, h: y1 - y0 };
     })
-    .filter((r) => r.w < 40000 && r.x0 < 2160 && r.x0 + r.w > -240 && r.y0 < 1320 && r.y0 + r.h > -240); // 틸트 여백까지 포함, 확대 시 넓은 래스터도 바탕으로 유지
+    .filter((r) => r.w < 40000 && r.x0 < 2160 && r.x0 + r.w > -240 && r.y0 < 1320 && r.y0 + r.h > -240) // 틸트 여백까지 포함, 확대 시 넓은 래스터도 바탕으로 유지
+    .filter((r) => !LOOK.rasterLod || r.name === "korea" || r.w >= 1500); // EP41 raster_lod: 작게 잡히는 래스터는 바탕 래스터에 맡김
 
   const landD = LAND.map((f) => path(f) || "").join(" ");
   const foreignD = FOREIGN.map((f) => path(f) || "").join(" ");
@@ -448,6 +449,48 @@ export const MapView: React.FC<{ tl: Timeline }> = ({ tl }) => {
         </g>
       );
       if (it.text) html.push(<Pill key={"h" + i} x={x} y={y - R - 34} text={it.text} bg="#111" s={clamp(since / 0.5)} anchor="center" size={30} />);
+    } else if (it.k === "beacon") {
+      // 2026-12-03 EP41 팔미도: 등대 — 작은 흰 탑 + (켜지면) 노란 불빛 핵과 천천히 도는 빛줄기 두 갈래
+      // {k:"beacon", p, at|on, dark(꺼진 등대), size, text, speed(도/초, 기본 36)} — frame 기반 결정론
+      const [x, y] = P(resolveP(tl, it.p));
+      const sz = it.size || 1;
+      const lit = !it.dark;
+      const s = popIn(since / 0.5);
+      const glow = lit ? clamp(since / 0.9) : 0;
+      const flick = lit ? 0.85 + 0.15 * Math.sin(since * 7.3) * Math.sin(since * 3.1) : 0;
+      const ang = ((since * (it.speed || 36)) % 360) * (Math.PI / 180);
+      const L = 620 * sz;
+      const gid = `beaconG${i}`;
+      const wedge = (a: number) => {
+        const w = 0.09;
+        return `M0,0 L${Math.cos(a - w) * L},${Math.sin(a - w) * L} L${Math.cos(a + w) * L},${Math.sin(a + w) * L} Z`;
+      };
+      svgItems.push(
+        <g key={i} transform={`translate(${x},${y})`}>
+          <defs>
+            <radialGradient id={gid} cx="0" cy="0" r={L} gradientUnits="userSpaceOnUse">
+              <stop offset="0" stopColor="#fffbe0" stopOpacity={0.95} />
+              <stop offset="0.35" stopColor="#ffd400" stopOpacity={0.5} />
+              <stop offset="1" stopColor="#ffd400" stopOpacity={0} />
+            </radialGradient>
+          </defs>
+          {lit && (
+            <g opacity={glow * flick}>
+              <path d={wedge(ang)} fill={`url(#${gid})`} />
+              <path d={wedge(ang + Math.PI)} fill={`url(#${gid})`} />
+              <circle r={95 * sz} fill="#ffe680" opacity={0.22} />
+              <circle r={52 * sz} fill="#ffe680" opacity={0.35} />
+              <circle r={26 * sz} fill="#fffbe0" opacity={0.85} />
+            </g>
+          )}
+          <g transform={`scale(${s * sz})`}>
+            <path d="M-9,26 L-6,-14 L6,-14 L9,26 Z" fill="#f4f1e8" stroke="#111" strokeWidth={3} />
+            <rect x={-9} y={-24} width={18} height={11} rx={2} fill={lit ? "#fff3a0" : "#5b5f66"} stroke="#111" strokeWidth={3} />
+            <path d="M-11,-24 L0,-33 L11,-24 Z" fill="#c9242c" stroke="#111" strokeWidth={2.5} />
+          </g>
+        </g>
+      );
+      if (it.text) html.push(<Pill key={"h" + i} x={x} y={y - 70 * sz} text={it.text} bg={lit ? "#7a5a00" : "#111"} s={clamp(since / 0.5)} anchor="center" size={30} />);
     } else if (it.k === "shock") {
       // EP17 금성: 연속 탄착 충격파 (Lottie hud_shockwave 대체) — 여러 점에서 엇갈려 반복
       const pts: LonLat[] = (it.pts || [it.p]).map((p: any) => resolveP(tl, p));
