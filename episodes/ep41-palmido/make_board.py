@@ -258,7 +258,8 @@ RETREAT = [[[128.3, 35.9], [127.9, 36.8]], [[128.2, 35.4], [127.6, 36.2]]]
 # 비어수로(서수도) — 팔미도 서쪽을 지나 월미도로 (개략) · 동수도는 참고용 개략
 CH = [[126.02, 37.12], [126.2, 37.2], [126.36, 37.27], [126.45, 37.315], [126.497, 37.352], [126.54, 37.405], [126.58, 37.448], [126.597, 37.47]]
 EAST = [[126.56, 37.17], [126.565, 37.25], [126.552, 37.32], [126.548, 37.39], [126.58, 37.448]]
-FLEET_S = [[125.9, 37.05], [126.2, 37.2], [126.36, 37.27], [126.45, 37.315]]
+FLEET_S = [[126.12, 37.16], [126.2, 37.2], [126.36, 37.27], [126.45, 37.315]]
+FLEET_IN = [[126.45, 37.318], [126.48, 37.34], [126.505, 37.365]]
 FLEET_PM = [[126.44, 37.31], [126.475, 37.335], [126.497, 37.352], [126.52, 37.38], [126.54, 37.405]]
 FLEET_UP = [[126.45, 37.315], [126.497, 37.352], [126.54, 37.405], [126.58, 37.448]]
 BOAT_PM = [[126.49, 37.278], [126.5, 37.31], [126.507, 37.345], [126.509, 37.354]]
@@ -405,11 +406,11 @@ IC = lambda *items, tilt=22, **kw: M("ic", *items, tilt=tilt, **kw)
 YH = lambda *items, tilt=24, **kw: M("yh", *items, tilt=tilt, **kw)
 
 KC = "#e3e9ef"   # 한국 군함
-UC = "#c4ccd6"   # 미·영 군함
+UC = "#eef3f8"   # 미·영 군함 (밤 지도에서도 보이게 밝게)
 BT = "#d9d2b8"   # 발동선·고깃배
 JK = "#b0553a"   # 북한군 고깃배
 K = lambda path, label=None, at=0.0, dur=3.0, **kw: ship(path, label, "blue", at, dur, color=KC, **kw)
-US = lambda path, label=None, at=0.0, dur=3.0, **kw: ship(path, label, "blue", at, dur, color=UC, size=1.1, **kw)
+US = lambda path, label=None, at=0.0, dur=3.0, size=1.45, **kw: ship(path, label, "blue", at, dur, color=UC, size=size, **kw)
 BO = lambda path, label=None, at=0.0, dur=3.0, **kw: ship(path, label, "blue", at, dur, color=BT, size=0.5, **kw)
 NJ = lambda path, label=None, at=0.0, dur=3.0, **kw: ship(path, label, "red", at, dur, color=JK, size=0.5, **kw)
 CHL = lambda at=0.1, on=None: line(CH, at, "#7fd3ff", on=on)
@@ -430,8 +431,9 @@ def BC(at=0.0, dark=False, text=None, on=None, size=1.0):
 
 
 def FLT(path=FLEET_PM, n=3, at=0.0, dur=5.0, step=0.5):
-    """불 끈 군함 대열 — 같은 길을 시간차로"""
-    return [US(path, None, at + step * i, dur) for i in range(n)]
+    """불 끈 군함 대열 — 첫 프레임부터 보이게 같은 길을 뒤로 조금씩 물려서 동시에 출발"""
+    sp = 0.03 * step / 0.5
+    return [US([[x - sp * i, y - sp * 0.8 * i] for x, y in path], None, 0.0, dur) for i in range(n)]
 
 
 def RS(n_on, on=None):
@@ -484,8 +486,8 @@ NIGHT = {"night": True}
 sc(1, CHV(CHL(0.1), BC(0, dark=True), **NIGHT), date="1950. 9. 15", clock="00:00 무렵", legend=LEG, src=SRC["field"],
    hook={"hud": [HUD("1950. 9. 15", "인천 앞바다", "자정 무렵", count=False)]}, sfx=WATER(0))
 sc(1, AI("strait_night", title="어둠 속을 나아가는 군함들", date="1950. 9. 15", sub="재연"), label=DRAMA)
-sc(1, CHV(CHL(0), BC(0, dark=True), *FLT(FLEET_S + [[126.497, 37.352]], 3, 0.1, 6), **NIGHT), src=SRC["field"])
-sc(1, CHV(CHL(0), BC(0, dark=True), *FLT(FLEET_S + [[126.497, 37.352]], 2, 0, 6), BO([[126.2, 37.2], [126.4, 37.29]], None, 0.6, 6), BO([[126.15, 37.18], [126.36, 37.27]], None, 0.9, 6), **NIGHT))
+sc(1, CHV(CHL(0), BC(0, dark=True), *FLT(FLEET_IN, 3, 0.1, 6), **NIGHT), src=SRC["field"])
+sc(1, CHV(CHL(0), BC(0, dark=True), *FLT(FLEET_IN, 2, 0, 6), BO([[126.2, 37.2], [126.4, 37.29]], None, 0.6, 6), BO([[126.15, 37.18], [126.36, 37.27]], None, 0.9, 6), **NIGHT))
 sc(1, CHV(CHL(0.1), BC(0, dark=True), LOCK("incheon", 0.5, "인천으로 가는 좁은 물길"), **NIGHT), src=SRC["field"])
 sc(1, AI("mudflat_vast", title="물이 빠지면 드러나는 갯벌과 물골", sub="재연"), label=DRAMA, hook={"hud": [HUD("약 7노트", "썰물 때 물살", "미 해군 공간사", on="물살", color=RED)]}, src=SRC["field"])
 sc(1, PM(BC(0, dark=True), LOCK("palmi", 0.3, "작은 섬 하나"), **NIGHT), sfx=WIND(0))
@@ -536,7 +538,7 @@ sc(1, CHV(CHL(0.1), mark([126.47, 37.31], "red", 0.3, "모래톱"), mark([126.53
 sc(1, CHV(CHL(0)), clip=clip("미군 참모의 말 (요지)", "날치처럼 [[날지 않으면]]\n지나가기 힘든 길", at=0.2), src=SRC["field"])
 sc(1, CHV(CHL(0), dash_r([[126.42, 37.3], [126.47, 37.33], [126.44, 37.36], [126.5, 37.38]], 0.2)))
 sc(1, CHV(CHL(0), *FLT(FLEET_PM, 2, 0.1, 6), **NIGHT), clock="밤")
-sc(1, CHV(CHL(0), *FLT(FLEET_S + [[126.497, 37.352]], 2, 0.1, 6), **NIGHT), clip=clip("9월 15일 시간표", "자정 무렵 물길 진입\n06:30 [[월미도 상륙]]", on="월미도를", recreated=False), src=SRC["field"])
+sc(1, CHV(CHL(0), *FLT(FLEET_IN, 2, 0.1, 6), **NIGHT), clip=clip("9월 15일 시간표", "자정 무렵 물길 진입\n06:30 [[월미도 상륙]]", on="월미도를", recreated=False), src=SRC["field"])
 sc(1, CHV(CHL(0), *FLT(FLEET_PM, 3, 0, 6, 0.7), badge([126.45, 37.31], "불빛 하나 없는 밤", "#111", 0.3, -60), **NIGHT))
 sc(1, stage([C("us_idle", 0.4, 500, at=0.05, face="worried+sweat", prop="glasses", anim="tilt")], [pop("bubble", 0.68, 0.3, "앞이 안 보여!", at=0.2), pop("label", 0.68, 0.62, "전조등 끄고 산길 운전", at=0.5)]))
 sc(1, AI("helm_hands", title="뱃사람이 가장 먼저 찾는 것", sub="재연"), label=DRAMA)
@@ -548,7 +550,7 @@ sc(1, punch("이 등대는 어떤 등대였을까?"))
 next_act()
 
 # ===== 제2막 마흔일곱 살 등대 =====
-sc(1, CHV(mark("incheon", "blue", 0), dash_b([[126.62, 37.47], [126.512, 37.358]], 0.3), BC(0.2, dark=True)), chapter={"num": "제2막", "title": "마흔일곱 살 등대"},
+sc(1, CHV(mark("incheon", "blue", 0), dash_b([[126.62, 37.47], [126.512, 37.358]], 0.3), BC(0.2, dark=True)), chapter={"num": "제2막", "title": "마흔일곱 살 등대"}, date="1903 → 1950",
    hook={"hud": [HUD("약 16km", "인천항 ↔ 팔미도", "국가기록원", on="십육 킬로미터")]}, src=SRC["arch"])
 sc(1, PM(LOCK("palmi", 0.2, "섬 두 개가 이어진 모양")), src=SRC["aks"])
 sc(1, PM(BC(on="유월 일일", text="1903. 6. 1 첫 점등")), date="1903. 6. 1", src=SRC["aks"])
@@ -576,7 +578,7 @@ sc(1, PM(BC(0, dark=True, text="불 꺼진 탑"), **NIGHT), date="1950 여름")
 sc(1, GY(CHL(0.1), BC(0.3, dark=True, size=0.8), LOCK("incheon", 0.5, "9월 15일 상륙")), clip=clip("사령부의 셈법", "꺼진 등대가\n[[다시 필요하다]]", at=0.8), date="1950. 8. 12")
 sc(1, CHV(CHL(0.1), BC(0, dark=True), LOCK("palmi", 0.4, "다시 필요해진 등대")))
 sc(2, stage([C("us_point", 0.62, 520, at=0.05, face="worried", prop="officer", flip=True, anim="tilt")], [pop("q", 0.32, 0.28, at=0.1), pop("bubble", 0.3, 0.55, "그날 밤에만 딱 맞춰?", at=0.3)]))
-sc(2, CHV(CHL(0), BC(0, dark=True), *FLT(FLEET_S + [[126.497, 37.352]], 2, 0.1, 6), **NIGHT), clip=clip("점등 시각의 딜레마", "너무 일찍 → 적이 눈치\n너무 늦게 → [[길을 잃는다]]", at=0.3))
+sc(2, CHV(CHL(0), BC(0, dark=True), *FLT(FLEET_IN, 2, 0.1, 6), **NIGHT), clip=clip("점등 시각의 딜레마", "너무 일찍 → 적이 눈치\n너무 늦게 → [[길을 잃는다]]", at=0.3))
 sc(1, CHV(CHL(0), BC(0, dark=True), dash_b([[126.47, 37.25], [126.509, 37.354]], 0.2), LOCK("palmi", 0.6, "정해진 시각에 불을"), **NIGHT))
 sc(1, CHV(CHL(0), BC(0, dark=True), BO([[126.47, 37.26], [126.5, 37.31], [126.509, 37.354]], None, 0.2, 5), **NIGHT))
 next_act()
@@ -602,7 +604,7 @@ sc(1, flat([134, 34], 22, pins=[fpin([139.69, 35.69], "도쿄 · 맥아더 사�
 sc(1, text("유진 클라크 대위", "dark", "미 해군 · 맥아더 사령부 지리 부서"), src=SRC["clark"])
 sc(1, TL([{"date": "수병", "text": "이등 수병으로 입대", "at": 0.1}, {"date": "부사관", "text": "서기 부사관", "at": 0.6}, {"date": "2차 대전", "text": "장교 임관", "on": "장교까지"}], "클라크의 길"), src=SRC["clark"])
 sc(1, flat([130, 30], 22, pins=[fpin([127.68, 26.21], "오키나와 상륙", on="오키나와", side="below")], title="태평양 전쟁"), src=SRC["clark"])
-sc(1, AI("tide_chart", title="비밀 임무", date="1950. 8 말", sub="재연"), label=DRAMA, src=SRC["clark"])
+sc(1, GY(CHL(0.1), mark("incheon", "red", 0.2)), clip=clip("8월 말 · 클라크에게", "상륙 전 인천 앞바다로\n[[비밀 임무]]", at=0.3), date="1950. 8 말", src=SRC["clark"])
 sc(1, GY(dash_b([[125.8, 37.05], [126.465, 37.255]], 0.2), LOCK("incheon", 0.5, "직접 들어가 살펴라")))
 sc(1, GY(CHL(0.1), LOCK("incheon", 0.2, "인천 앞바다")), clip=clip("작전 이름", "[[트루디 잭슨]]\n상륙 전 비밀 정찰", at=0.4), src=SRC["trudy"])
 sc(2, stage([C("us_salute", 0.22, 470, at=0.05, face="determined", prop="officer"), C("kr_point", 0.52, 450, at=0.3, prop="glasses"), C("kr_idle", 0.8, 450, at=0.5, flip=True, face="determined")],
@@ -640,7 +642,7 @@ sc(3, stage([C("kr_point", 0.32, 480, at=0.05, face="sparkle", prop="glasses", a
             [pop("bubble", 0.32, 0.22, "이거면 된다!", at=0.05), pop("bubble", 0.7, 0.22, "그날 밤 켤 수 있어", on="그날 밤")]), src=SRC["field"])
 sc(1, GY(unit("simnipo", "클라크 일행", "blue", 0), dash_b([[126.49, 37.28], [127.1, 37.0]], 0.2), badge([126.9, 37.05], "도쿄로 보고", "#2e66d8", 0.5, -40)), src=SRC["wk"])
 sc(2, doc("팔미도 등대 점등", ["9월 15일 0시", "팔미도 등대를 켜라"], stamp="極 秘", org="유엔군 사령부", note="재구성 · 요지 (주간경향 2021)"), src=SRC["wk"])
-sc(1, CHV(CHL(0), BC(0, dark=True), *FLT(FLEET_S + [[126.497, 37.352]], 2, 0.1, 6), **NIGHT), clock="00:00", src=SRC["wk"])
+sc(1, CHV(CHL(0), BC(0, dark=True), *FLT(FLEET_IN, 2, 0.1, 6), **NIGHT), clock="00:00", src=SRC["wk"])
 sc(1, phl("toledo", "1950. 9", "인천을 포격하는 미 순양함"))
 sc(1, phl("wolmi_bombard", "1950. 9. 13", "월미도를 포격하는 미 구축함들"), date="1950. 9. 13", src=SRC["nhhc"])
 sc(1, phl("wolmi_pre", "1950. 9. 13", "포격을 받는 월미도"), src=SRC["nhhc"])
@@ -675,7 +677,7 @@ sc(1, PM(BC(0, dark=True), **NIGHT), clock="23:50 무렵", hook={"hud": [HUD("0�
 sc(1, GY(CHL(0), BC(0, dark=True, size=0.7), *FLT(FLEET_S, 3, 0.1, 6), **NIGHT), src=SRC["field"])
 sc(1, GY(CHL(0), *FLT(FLEET_S, 4, 0, 6, 0.4), **NIGHT), hook={"hud": [HUD("10척", "화력 지원 전대", "구축함 6 · 순양함 4", on="구축함", color=YEL)]}, src=SRC["field"])
 sc(1, phl("rowan", "1950. 9. 14", "인천으로 가는 함대를 호위하는 미 구축함"), src=SRC["field"])
-sc(1, PM(BC(on="불이 들어옵니다", text="팔미도 등대"), **NIGHT), clock="00:50 무렵", sfx=PING(0.9), src=SRC["clark"])
+sc(1, PM(BC(on="불이 들어옵니다", text="팔미도 등대"), **NIGHT), date="1950. 9. 15", clock="00:50 무렵", sfx=PING(0.9), src=SRC["clark"])
 sc(1, PM(BC(0), **NIGHT), hook={"hud": [HUD("0시 50분", "점등 · 클라크 쪽 기록", on="영시 오십 분", color=YEL)]}, src=SRC["clark"])
 sc(1, PM(BC(0), **NIGHT), clip=clip("점등 시각 · 다른 기록", "0시 30분\n혹은 [[자정]]", on="영시 삼십 분", recreated=False), src=SRC["time"])
 sc(1, CHV(CHL(0), BC(0), *FLT(FLEET_PM, 3, 0.1, 6), **NIGHT), src=SRC["field"])
@@ -748,7 +750,7 @@ sc(1, PM(BC(0, dark=True)), clip=clip("사령부의 계획", "등대를 믿고\n
 sc(1, CHV(CHL(0), BC(0, dark=True), dash_r([[126.42, 37.3], [126.47, 37.33], [126.44, 37.36]], 0.2), **NIGHT))
 sc(1, RS(3, "물때에"))
 sc(1, TL([{"date": "자정 무렵", "text": "물길 진입", "at": 0.1}, {"date": "06:33", "text": "월미도 상륙", "on": "월미도에"}], "시간표"), src=SRC["field"])
-sc(1, CHV(CHL(0), BC(on="시각을", size=0.9), *FLT(FLEET_S + [[126.497, 37.352]], 2, 0.1, 6), **NIGHT), clock="00:00 무렵")
+sc(1, CHV(CHL(0), BC(on="시각을", size=0.9), *FLT(FLEET_IN, 2, 0.1, 6), **NIGHT), clock="00:00 무렵")
 sc(1, PM(BC(on="불이 들어온"), **NIGHT))
 sc(1, RS(4, "이름 없는"))
 sc(1, troops(12, side="kr", cols=6, title="클라크의 눈과 귀와 손", labels=[{"x": 0.5, "y": 0.82, "text": "켈로 대원 · 섬 청년 · 섬 주민", "on": "켈로 대원과", "color": "blue"}]))
@@ -761,7 +763,7 @@ sc(1, phl("rowan", "1950. 9. 14", "어둠을 향해 나아가는 함대 (호위 
 SOMBER = nid()
 sc(2, CHV(CHL(0), BC(0), K(FLEET_UP, None, 0.5, 7, size=0.7)), hook={"hud": [HUD("53년", "1950 → 2003", "그 뒤로도 밝힌 세월", on="쉰세 해", color=YEL)]})
 sc(1, AI("palmi_dusk", title="100년 만의 퇴역", date="2003", sub="재연"), label=DRAMA, src=SRC["arch"])
-sc(1, AI("two_lighthouses", title="옛 등대와 새 등대", sub="재연"), label=DRAMA, src=SRC["iala"])
+sc(1, PM(BC(0), badge([126.514, 37.354], "옆에 세운 새 등대 · 2003~", "#2e66d8", 0.4, 90)), src=SRC["iala"])
 sc(1, PM(BC(0), badge("palmi", "국가 사적 제557호", "#7a5a00", 0.3, -110)), date="2020. 9. 15", src=SRC["aks"])
 sc(1, PM(BC(0), badge("palmi", "기록마다 다른 이야기", "#111", 0.3, -110)))
 sc(1, PM(BC(0), **NIGHT))
@@ -793,12 +795,12 @@ NEW = {
     "fleet_beam": "Night at sea in September 1950, a long column of dark grey 1945 warship silhouettes of destroyers and cruisers moving slowly through a narrow channel between small dark islands, on the summit of one small island a tiny lighthouse shines a pale beam of light across the water, calm sea, stars",
     "junk_night": f"Night in September 1950, an old wooden Korean fishing junk with patched brown sails and {MEN} aboard, sailing quietly near a dark island shore with no lights, calm sea",
     "evac_junks": "Early grey morning in September 1950, many old wooden Korean fishing boats crowded with Korean villagers in plain white cotton clothes leaving a small island harbor, mist on the water, green hills behind, sad quiet mood",
-    "tide_chart": "Close-up of an old 1950 nautical chart of a coast with islands and channels, all writing blurred and unreadable, a small worn tide table booklet, a brass compass, dividers and a pencil on a wooden table under a kerosene lamp at night",
+    "_tide_chart": "Close-up of an old 1950 nautical chart of a coast with islands and channels, all writing blurred and unreadable, a small worn tide table booklet, a brass compass, dividers and a pencil on a wooden table under a kerosene lamp at night",
     "mudflat_vast": "A vast grey tidal mudflat at low tide stretching to the horizon on the west coast of Korea in 1950, a few small wooden fishing boats lying stranded on the mud, narrow water channels winding through, overcast sky, wide shot",
     "memoir_book": "An old hardcover book lying open on a wooden desk beside reading glasses and an old black-and-white photograph turned face down, warm desk lamp light, pages blurred and unreadable, quiet study room",
 }
-NEW = {k: v + TAIL for k, v in NEW.items()}
-NEW["two_lighthouses"] = ("Bright day today, on the green summit of a small island off Korea two lighthouses stand side by side, a very small old white cylindrical lighthouse about eight meters tall "
+NEW = {k: v + TAIL for k, v in NEW.items() if not k.startswith("_")}
+_TWO = ("Bright day today, on the green summit of a small island off Korea two lighthouses stand side by side, a very small old white cylindrical lighthouse about eight meters tall "
                           "and a taller modern white lighthouse tower next to it, blue sky, calm blue sea, a ferry far away, photorealistic, absolutely no text, no letters, no signs, no flags.")
 AIMG = {}
 AIDIR = ROOT / "public" / "ep" / EP / "ai"

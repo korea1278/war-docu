@@ -217,10 +217,8 @@
   "fleet_beam": "Night at sea in September 1950, a long column of dark grey 1945 warship silhouettes of destroyers and cruisers moving slowly through a narrow channel between small dark islands, on the summit of one small island a tiny lighthouse shines a pale beam of light across the water, calm sea, stars, cinematic photorealistic reenactment, September 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no signs, no hull numbers, no modern buildings, no modern boats.",
   "junk_night": "Night in September 1950, an old wooden Korean fishing junk with patched brown sails and dark silhouettes of a few Korean men in plain 1950 civilian work clothes and soft caps, no uniforms, no insignia aboard, sailing quietly near a dark island shore with no lights, calm sea, cinematic photorealistic reenactment, September 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no signs, no hull numbers, no modern buildings, no modern boats.",
   "evac_junks": "Early grey morning in September 1950, many old wooden Korean fishing boats crowded with Korean villagers in plain white cotton clothes leaving a small island harbor, mist on the water, green hills behind, sad quiet mood, cinematic photorealistic reenactment, September 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no signs, no hull numbers, no modern buildings, no modern boats.",
-  "tide_chart": "Close-up of an old 1950 nautical chart of a coast with islands and channels, all writing blurred and unreadable, a small worn tide table booklet, a brass compass, dividers and a pencil on a wooden table under a kerosene lamp at night, cinematic photorealistic reenactment, September 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no signs, no hull numbers, no modern buildings, no modern boats.",
   "mudflat_vast": "A vast grey tidal mudflat at low tide stretching to the horizon on the west coast of Korea in 1950, a few small wooden fishing boats lying stranded on the mud, narrow water channels winding through, overcast sky, wide shot, cinematic photorealistic reenactment, September 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no signs, no hull numbers, no modern buildings, no modern boats.",
-  "memoir_book": "An old hardcover book lying open on a wooden desk beside reading glasses and an old black-and-white photograph turned face down, warm desk lamp light, pages blurred and unreadable, quiet study room, cinematic photorealistic reenactment, September 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no signs, no hull numbers, no modern buildings, no modern boats.",
-  "two_lighthouses": "Bright day today, on the green summit of a small island off Korea two lighthouses stand side by side, a very small old white cylindrical lighthouse about eight meters tall and a taller modern white lighthouse tower next to it, blue sky, calm blue sea, a ferry far away, photorealistic, absolutely no text, no letters, no signs, no flags."
+  "memoir_book": "An old hardcover book lying open on a wooden desk beside reading glasses and an old black-and-white photograph turned face down, warm desk lamp light, pages blurred and unreadable, quiet study room, cinematic photorealistic reenactment, September 1950 Korea west coast islands, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no signs, no hull numbers, no modern buildings, no modern boats."
  },
  "scenes": [
   {
@@ -405,94 +403,70 @@
       "k": "ship",
       "path": [
        [
-        125.9,
-        37.05
-       ],
-       [
-        126.2,
-        37.2
-       ],
-       [
-        126.36,
-        37.27
-       ],
-       [
         126.45,
-        37.315
+        37.318
        ],
        [
-        126.497,
-        37.352
+        126.48,
+        37.34
+       ],
+       [
+        126.505,
+        37.365
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.1,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        125.9,
-        37.05
-       ],
-       [
-        126.2,
-        37.2
-       ],
-       [
-        126.36,
-        37.27
+        126.42,
+        37.294
        ],
        [
         126.45,
-        37.315
+        37.316
        ],
        [
-        126.497,
-        37.352
+        126.475,
+        37.341
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.6,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        125.9,
-        37.05
+        126.39,
+        37.269999999999996
        ],
        [
-        126.2,
-        37.2
+        126.42,
+        37.292
        ],
        [
-        126.36,
-        37.27
-       ],
-       [
-        126.45,
-        37.315
-       ],
-       [
-        126.497,
-        37.352
+        126.445,
+        37.317
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 1.1,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      }
     ],
     "tilt": 22,
@@ -565,63 +539,47 @@
       "k": "ship",
       "path": [
        [
-        125.9,
-        37.05
-       ],
-       [
-        126.2,
-        37.2
-       ],
-       [
-        126.36,
-        37.27
-       ],
-       [
         126.45,
-        37.315
+        37.318
        ],
        [
-        126.497,
-        37.352
+        126.48,
+        37.34
+       ],
+       [
+        126.505,
+        37.365
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
       "at": 0.0,
-      "color": "#c4ccd6"
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        125.9,
-        37.05
-       ],
-       [
-        126.2,
-        37.2
-       ],
-       [
-        126.36,
-        37.27
+        126.42,
+        37.294
        ],
        [
         126.45,
-        37.315
+        37.316
        ],
        [
-        126.497,
-        37.352
+        126.475,
+        37.341
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.5,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
@@ -1065,42 +1023,42 @@
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.2,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        126.44,
-        37.31
+        126.41,
+        37.286
        ],
        [
-        126.475,
-        37.335
+        126.445,
+        37.311
        ],
        [
-        126.497,
-        37.352
+        126.467,
+        37.327999999999996
        ],
        [
-        126.52,
-        37.38
+        126.49,
+        37.356
        ],
        [
-        126.54,
-        37.405
+        126.51,
+        37.381
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.7,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      }
     ],
     "tilt": 26,
@@ -2223,11 +2181,11 @@
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.2,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      }
     ],
     "tilt": 22,
@@ -2349,12 +2307,12 @@
        ]
       ],
       "dur": 4,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
       "at": 0.1,
       "label": "큰 배도 밀려난다",
-      "color": "#c4ccd6"
+      "color": "#eef3f8"
      },
      {
       "k": "arrow",
@@ -2957,42 +2915,42 @@
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.1,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        126.44,
-        37.31
+        126.41,
+        37.286
        ],
        [
-        126.475,
-        37.335
+        126.445,
+        37.311
        ],
        [
-        126.497,
-        37.352
+        126.467,
+        37.327999999999996
        ],
        [
-        126.52,
-        37.38
+        126.49,
+        37.356
        ],
        [
-        126.54,
-        37.405
+        126.51,
+        37.381
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.6,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      }
     ],
     "tilt": 22,
@@ -3056,63 +3014,47 @@
       "k": "ship",
       "path": [
        [
-        125.9,
-        37.05
-       ],
-       [
-        126.2,
-        37.2
-       ],
-       [
-        126.36,
-        37.27
-       ],
-       [
         126.45,
-        37.315
+        37.318
        ],
        [
-        126.497,
-        37.352
+        126.48,
+        37.34
+       ],
+       [
+        126.505,
+        37.365
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.1,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        125.9,
-        37.05
-       ],
-       [
-        126.2,
-        37.2
-       ],
-       [
-        126.36,
-        37.27
+        126.42,
+        37.294
        ],
        [
         126.45,
-        37.315
+        37.316
        ],
        [
-        126.497,
-        37.352
+        126.475,
+        37.341
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.6,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      }
     ],
     "tilt": 22,
@@ -3204,73 +3146,73 @@
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
       "at": 0.0,
-      "color": "#c4ccd6"
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        126.44,
-        37.31
+        126.398,
+        37.2764
        ],
        [
-        126.475,
-        37.335
+        126.43299999999999,
+        37.3014
        ],
        [
-        126.497,
-        37.352
+        126.455,
+        37.3184
        ],
        [
-        126.52,
-        37.38
+        126.478,
+        37.3464
        ],
        [
-        126.54,
-        37.405
+        126.498,
+        37.3714
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.7,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        126.44,
-        37.31
+        126.356,
+        37.2428
        ],
        [
-        126.475,
-        37.335
+        126.39099999999999,
+        37.2678
        ],
        [
-        126.497,
-        37.352
+        126.413,
+        37.2848
        ],
        [
-        126.52,
-        37.38
+        126.43599999999999,
+        37.3128
        ],
        [
-        126.54,
-        37.405
+        126.456,
+        37.3378
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 1.4,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "badge",
@@ -3597,6 +3539,7 @@
     "num": "제2막",
     "title": "마흔일곱 살 등대"
    },
+   "date": "1903 → 1950",
    "hook": {
     "hud": [
      {
@@ -4438,11 +4381,11 @@
        ]
       ],
       "dur": 4,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
       "at": 0.2,
-      "color": "#c4ccd6"
+      "color": "#eef3f8"
      }
     ],
     "tilt": 22,
@@ -4481,12 +4424,12 @@
        ]
       ],
       "dur": 4,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
       "at": 0,
       "label": "애서배스칸 · 캐나다 구축함",
-      "color": "#c4ccd6"
+      "color": "#eef3f8"
      }
     ],
     "tilt": 22,
@@ -4904,63 +4847,47 @@
       "k": "ship",
       "path": [
        [
-        125.9,
-        37.05
-       ],
-       [
-        126.2,
-        37.2
-       ],
-       [
-        126.36,
-        37.27
-       ],
-       [
         126.45,
-        37.315
+        37.318
        ],
        [
-        126.497,
-        37.352
+        126.48,
+        37.34
+       ],
+       [
+        126.505,
+        37.365
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.1,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        125.9,
-        37.05
-       ],
-       [
-        126.2,
-        37.2
-       ],
-       [
-        126.36,
-        37.27
+        126.42,
+        37.294
        ],
        [
         126.45,
-        37.315
+        37.316
        ],
        [
-        126.497,
-        37.352
+        126.475,
+        37.341
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.6,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      }
     ],
     "tilt": 22,
@@ -6045,16 +5972,67 @@
     }
    ],
    "visual": {
-    "type": "ai",
-    "img": "tide_chart",
-    "kb": "in",
-    "lower": {
-     "title": "비밀 임무",
-     "date": "1950. 8 말",
-     "sub": "재연"
-    }
+    "type": "map",
+    "from": "gy",
+    "to": "gy",
+    "items": [
+     {
+      "k": "line",
+      "path": [
+       [
+        126.02,
+        37.12
+       ],
+       [
+        126.2,
+        37.2
+       ],
+       [
+        126.36,
+        37.27
+       ],
+       [
+        126.45,
+        37.315
+       ],
+       [
+        126.497,
+        37.352
+       ],
+       [
+        126.54,
+        37.405
+       ],
+       [
+        126.58,
+        37.448
+       ],
+       [
+        126.597,
+        37.47
+       ]
+      ],
+      "color": "#7fd3ff",
+      "glow": true,
+      "at": 0.1
+     },
+     {
+      "k": "marker",
+      "p": "incheon",
+      "color": "red",
+      "at": 0.2
+     }
+    ],
+    "tilt": 18,
+    "demSea": true
    },
-   "label": "재연 일러스트",
+   "clip": {
+    "source": "8월 말 · 클라크에게",
+    "text": "상륙 전 인천 앞바다로\n[[비밀 임무]]",
+    "at": 0.3,
+    "recreated": true
+   },
+   "date": "1950. 8 말",
    "src": [
     2
    ],
@@ -6583,12 +6561,12 @@
        ]
       ],
       "dur": 4,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
       "at": 0.1,
       "label": "영국 군함",
-      "color": "#c4ccd6"
+      "color": "#eef3f8"
      }
     ],
     "tilt": 18,
@@ -7566,63 +7544,47 @@
       "k": "ship",
       "path": [
        [
-        125.9,
-        37.05
-       ],
-       [
-        126.2,
-        37.2
-       ],
-       [
-        126.36,
-        37.27
-       ],
-       [
         126.45,
-        37.315
+        37.318
        ],
        [
-        126.497,
-        37.352
+        126.48,
+        37.34
+       ],
+       [
+        126.505,
+        37.365
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.1,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        125.9,
-        37.05
-       ],
-       [
-        126.2,
-        37.2
-       ],
-       [
-        126.36,
-        37.27
+        126.42,
+        37.294
        ],
        [
         126.45,
-        37.315
+        37.316
        ],
        [
-        126.497,
-        37.352
+        126.475,
+        37.341
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.6,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      }
     ],
     "tilt": 22,
@@ -8669,8 +8631,8 @@
       "k": "ship",
       "path": [
        [
-        125.9,
-        37.05
+        126.12,
+        37.16
        ],
        [
         126.2,
@@ -8686,65 +8648,65 @@
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.1,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        125.9,
-        37.05
+        126.09,
+        37.135999999999996
        ],
        [
-        126.2,
-        37.2
+        126.17,
+        37.176
        ],
        [
-        126.36,
-        37.27
+        126.33,
+        37.246
        ],
        [
-        126.45,
-        37.315
+        126.42,
+        37.291
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.6,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        125.9,
-        37.05
+        126.06,
+        37.111999999999995
        ],
        [
-        126.2,
-        37.2
+        126.14,
+        37.152
        ],
        [
-        126.36,
-        37.27
+        126.3,
+        37.222
        ],
        [
-        126.45,
-        37.315
+        126.39,
+        37.266999999999996
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 1.1,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      }
     ],
     "tilt": 18,
@@ -8813,8 +8775,8 @@
       "k": "ship",
       "path": [
        [
-        125.9,
-        37.05
+        126.12,
+        37.16
        ],
        [
         126.2,
@@ -8830,92 +8792,92 @@
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
       "at": 0.0,
-      "color": "#c4ccd6"
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        125.9,
-        37.05
+        126.096,
+        37.1408
        ],
        [
-        126.2,
-        37.2
+        126.176,
+        37.180800000000005
        ],
        [
-        126.36,
-        37.27
+        126.336,
+        37.250800000000005
        ],
        [
-        126.45,
-        37.315
+        126.426,
+        37.2958
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.4,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        125.9,
-        37.05
+        126.072,
+        37.121599999999994
        ],
        [
-        126.2,
-        37.2
+        126.152,
+        37.1616
        ],
        [
-        126.36,
-        37.27
+        126.312,
+        37.2316
        ],
        [
-        126.45,
-        37.315
+        126.402,
+        37.276599999999995
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.8,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        125.9,
-        37.05
+        126.048,
+        37.102399999999996
        ],
        [
-        126.2,
-        37.2
+        126.128,
+        37.1424
        ],
        [
-        126.36,
-        37.27
+        126.288,
+        37.2124
        ],
        [
-        126.45,
-        37.315
+        126.378,
+        37.2574
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 1.2000000000000002,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      }
     ],
     "tilt": 18,
@@ -8980,6 +8942,7 @@
     "demSea": true,
     "tone": "night"
    },
+   "date": "1950. 9. 15",
    "clock": "00:50 무렵",
    "sfx": [
     {
@@ -9148,73 +9111,73 @@
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.1,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        126.44,
-        37.31
+        126.41,
+        37.286
        ],
        [
-        126.475,
-        37.335
+        126.445,
+        37.311
        ],
        [
-        126.497,
-        37.352
+        126.467,
+        37.327999999999996
        ],
        [
-        126.52,
-        37.38
+        126.49,
+        37.356
        ],
        [
-        126.54,
-        37.405
+        126.51,
+        37.381
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.6,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        126.44,
-        37.31
+        126.38,
+        37.262
        ],
        [
-        126.475,
-        37.335
+        126.41499999999999,
+        37.287
        ],
        [
-        126.497,
-        37.352
+        126.437,
+        37.303999999999995
        ],
        [
-        126.52,
-        37.38
+        126.46,
+        37.332
        ],
        [
-        126.54,
-        37.405
+        126.48,
+        37.357
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 1.1,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      }
     ],
     "tilt": 22,
@@ -9345,65 +9308,65 @@
        ]
       ],
       "dur": 7,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.1,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        126.45,
-        37.315
+        126.42,
+        37.291
        ],
        [
-        126.497,
-        37.352
+        126.467,
+        37.327999999999996
        ],
        [
-        126.54,
-        37.405
+        126.51,
+        37.381
        ],
        [
-        126.58,
-        37.448
+        126.55,
+        37.424
        ]
       ],
       "dur": 7,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.6,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        126.45,
-        37.315
+        126.39,
+        37.266999999999996
        ],
        [
-        126.497,
-        37.352
+        126.437,
+        37.303999999999995
        ],
        [
-        126.54,
-        37.405
+        126.48,
+        37.357
        ],
        [
-        126.58,
-        37.448
+        126.52,
+        37.4
        ]
       ],
       "dur": 7,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 1.1,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      }
     ],
     "tilt": 22,
@@ -9456,73 +9419,73 @@
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
       "at": 0.0,
-      "color": "#c4ccd6"
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        126.44,
-        37.31
+        126.392,
+        37.2716
        ],
        [
-        126.475,
-        37.335
+        126.42699999999999,
+        37.2966
        ],
        [
-        126.497,
-        37.352
+        126.449,
+        37.313599999999994
        ],
        [
-        126.52,
-        37.38
+        126.472,
+        37.3416
        ],
        [
-        126.54,
-        37.405
+        126.492,
+        37.3666
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.8,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        126.44,
-        37.31
+        126.344,
+        37.233200000000004
        ],
        [
-        126.475,
-        37.335
+        126.37899999999999,
+        37.2582
        ],
        [
-        126.497,
-        37.352
+        126.401,
+        37.2752
        ],
        [
-        126.52,
-        37.38
+        126.42399999999999,
+        37.303200000000004
        ],
        [
-        126.54,
-        37.405
+        126.444,
+        37.3282
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 1.6,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      }
     ],
     "tilt": 26,
@@ -9608,92 +9571,92 @@
        ]
       ],
       "dur": 7,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
       "at": 0.0,
-      "color": "#c4ccd6"
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        126.45,
-        37.315
+        126.414,
+        37.2862
        ],
        [
-        126.497,
-        37.352
+        126.461,
+        37.3232
        ],
        [
-        126.54,
-        37.405
+        126.504,
+        37.376200000000004
        ],
        [
-        126.58,
-        37.448
+        126.544,
+        37.419200000000004
        ]
       ],
       "dur": 7,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.6,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        126.45,
-        37.315
+        126.378,
+        37.2574
        ],
        [
-        126.497,
-        37.352
+        126.425,
+        37.294399999999996
        ],
        [
-        126.54,
-        37.405
+        126.468,
+        37.3474
        ],
        [
-        126.58,
-        37.448
+        126.508,
+        37.3904
        ]
       ],
       "dur": 7,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 1.2,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        126.45,
-        37.315
+        126.342,
+        37.2286
        ],
        [
-        126.497,
-        37.352
+        126.389,
+        37.2656
        ],
        [
-        126.54,
-        37.405
+        126.432,
+        37.3186
        ],
        [
-        126.58,
-        37.448
+        126.472,
+        37.3616
        ]
       ],
       "dur": 7,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 1.7999999999999998,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      }
     ],
     "tilt": 22,
@@ -9734,11 +9697,11 @@
        ]
       ],
       "dur": 4,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
       "at": 0.0,
-      "color": "#c4ccd6"
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
@@ -9753,11 +9716,11 @@
        ]
       ],
       "dur": 4,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
       "at": 0.2,
-      "color": "#c4ccd6"
+      "color": "#eef3f8"
      }
     ],
     "tilt": 22,
@@ -11592,63 +11555,47 @@
       "k": "ship",
       "path": [
        [
-        125.9,
-        37.05
-       ],
-       [
-        126.2,
-        37.2
-       ],
-       [
-        126.36,
-        37.27
-       ],
-       [
         126.45,
-        37.315
+        37.318
        ],
        [
-        126.497,
-        37.352
+        126.48,
+        37.34
+       ],
+       [
+        126.505,
+        37.365
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.1,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        125.9,
-        37.05
-       ],
-       [
-        126.2,
-        37.2
-       ],
-       [
-        126.36,
-        37.27
+        126.42,
+        37.294
        ],
        [
         126.45,
-        37.315
+        37.316
        ],
        [
-        126.497,
-        37.352
+        126.475,
+        37.341
        ]
       ],
       "dur": 6,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.6,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      }
     ],
     "tilt": 22,
@@ -12007,38 +11954,38 @@
        ]
       ],
       "dur": 7,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.1,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      },
      {
       "k": "ship",
       "path": [
        [
-        126.45,
-        37.315
+        126.42,
+        37.291
        ],
        [
-        126.497,
-        37.352
+        126.467,
+        37.327999999999996
        ],
        [
-        126.54,
-        37.405
+        126.51,
+        37.381
        ],
        [
-        126.58,
-        37.448
+        126.55,
+        37.424
        ]
       ],
       "dur": 7,
-      "size": 1.1,
+      "size": 1.45,
       "lc": "blue",
       "heading": 100,
-      "at": 0.6,
-      "color": "#c4ccd6"
+      "at": 0.0,
+      "color": "#eef3f8"
      }
     ],
     "tilt": 22,
@@ -12201,15 +12148,31 @@
     "지금은 바로 옆에 세운 새 등대가 그 일을 이어받고 있습니다."
    ],
    "visual": {
-    "type": "ai",
-    "img": "two_lighthouses",
-    "kb": "in",
-    "lower": {
-     "title": "옛 등대와 새 등대",
-     "sub": "재연"
-    }
+    "type": "map",
+    "from": "pm",
+    "to": "pm",
+    "items": [
+     {
+      "k": "beacon",
+      "p": "palmi",
+      "size": 1.0,
+      "at": 0
+     },
+     {
+      "k": "badge",
+      "p": [
+       126.514,
+       37.354
+      ],
+      "text": "옆에 세운 새 등대 · 2003~",
+      "color": "#2e66d8",
+      "dy": 90,
+      "at": 0.4
+     }
+    ],
+    "tilt": 26,
+    "demSea": true
    },
-   "label": "재연 일러스트",
    "src": [
     5
    ],
