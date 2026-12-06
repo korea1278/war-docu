@@ -28,58 +28,58 @@
  ],
  "places": {
   "wonsan": [
-   127.446,
-   39.15,
+   127.44,
+   39.155,
    "원산"
   ],
   "kalma": [
-   127.515,
+   127.478,
    39.2,
    "갈마반도"
   ],
   "kalmab": [
-   127.49,
+   127.47,
    39.172,
    "갈마반도 밑동"
   ],
   "hodo": [
-   127.6,
-   39.268,
+   127.543,
+   39.3,
    "호도반도"
   ],
   "yodo": [
-   127.624,
-   39.233,
+   127.625,
+   39.232,
    "여도"
   ],
   "sindo": [
-   127.57,
-   39.212,
+   127.53,
+   39.22,
    "신도"
   ],
   "daedo": [
-   127.537,
+   127.505,
    39.219,
    "대도"
   ],
   "sodo": [
-   127.588,
-   39.2,
+   127.512,
+   39.207,
    "소도"
   ],
   "hwangto": [
    127.53,
-   39.19,
+   39.172,
    "황토도"
   ],
   "ungdo": [
-   127.553,
-   39.243,
+   127.559,
+   39.267,
    "웅도"
   ],
   "inner": [
-   127.5,
-   39.245,
+   127.514,
+   39.268,
    "만 안쪽 섬"
   ],
   "hungnam": [
@@ -150,8 +150,8 @@
   },
   "bay": {
    "center": [
-    127.56,
-    39.212
+    127.55,
+    39.225
    ],
    "span": 0.42
   },
@@ -164,8 +164,8 @@
   },
   "wc": {
    "center": [
-    127.49,
-    39.182
+    127.47,
+    39.185
    ],
    "span": 0.2
   }
@@ -218,13 +218,10 @@
   "island_snow_marines": "February 1951, clearly East Asian Korean young men as South Korean marines in 1951 olive drab US-style field jackets and M1 steel helmets, absolutely no collar tabs, no patches, no red, no stars gathered around a small campfire on a snow-covered rocky beach of a small island, grey calm sea, snowy pine trees, distant mountains, quiet cold morning, cinematic photorealistic reenactment, Korean War 1951 to 1953 east coast of North Korea, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no signs, no hull numbers, no insignia, no stars, no modern buildings, no modern boats.",
   "minefield_sweep": "October 1950, a line of small wooden grey minesweepers sweeping a calm grey bay surrounded by mountains, a black spiked round naval contact mine floating cut loose at the water surface in the foreground, a tall white water column explosion in the distance, cinematic photorealistic reenactment, Korean War 1951 to 1953 east coast of North Korea, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no signs, no hull numbers, no insignia, no stars, no modern buildings, no modern boats.",
   "shore_battery": "A hidden coastal artillery gun inside a dark cave mouth on a steep rocky mountainside overlooking a wide bay with small islands, camouflage branches, a puff of white muzzle smoke, no people visible, dusk light, cinematic photorealistic reenactment, Korean War 1951 to 1953 east coast of North Korea, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no signs, no hull numbers, no insignia, no stars, no modern buildings, no modern boats.",
-  "destroyer_splashes": "July 1951, a grey 1945 American destroyer steaming fast through a mountainous bay, many tall white water columns from enemy shells splashing all around it, smoke from its own forward guns firing toward the shore, wide shot, cinematic photorealistic reenactment, Korean War 1951 to 1953 east coast of North Korea, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no signs, no hull numbers, no insignia, no stars, no modern buildings, no modern boats.",
   "airstrip_build": "June 1952, construction of a narrow dirt airstrip along the saddle between two low hills of a small rocky island, two yellow bulldozers and workers in olive fatigues and helmets, a white shell splash on the sea in the distance, mountains across the water, cinematic photorealistic reenactment, Korean War 1951 to 1953 east coast of North Korea, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no signs, no hull numbers, no insignia, no stars, no modern buildings, no modern boats.",
   "corsair_landing": "July 1952, a dark blue single-engine 1950 propeller fighter plane with gull wings landing on a short dusty dirt airstrip on a small rocky island, dust trailing, a few small figures watching beside the strip, sea and mountains behind, plain unmarked plane, cinematic photorealistic reenactment, Korean War 1951 to 1953 east coast of North Korea, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no signs, no hull numbers, no insignia, no stars, no modern buildings, no modern boats.",
   "crosses_hill": "Fourteen plain white wooden crosses on a windswept grassy hillside of a small island above a grey sea, overcast sky, distant mountains across the water, quiet and sad, no people, cinematic photorealistic reenactment, Korean War 1951 to 1953 east coast of North Korea, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no signs, no hull numbers, no insignia, no stars, no modern buildings, no modern boats.",
-  "anchor_chain": "Close-up of a heavy iron anchor chain running out through the hawse pipe on the steel forecastle deck of a 1945 destroyer, a young sailor's hands with a cutting tool, sparks, a shell splash rising beside the ship, tense, cinematic photorealistic reenactment, Korean War 1951 to 1953 east coast of North Korea, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no signs, no hull numbers, no insignia, no stars, no modern buildings, no modern boats.",
-  "cork_bay": "Aerial view of a horseshoe-shaped bay with a harbor town at the far inner corner and several small rocky islands lying across the bay entrance like a stopper, grey warships waiting outside, mountains around, clear morning, cinematic photorealistic reenactment, Korean War 1951 to 1953 east coast of North Korea, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no signs, no hull numbers, no insignia, no stars, no modern buildings, no modern boats.",
-  "evac_island": "August 1953 at dusk, a small grey landing craft pulling away from the beach of a small rocky island carrying tired soldiers sitting with their gear, the island and its low hills behind in soft evening light, calm sea, cinematic photorealistic reenactment, Korean War 1951 to 1953 east coast of North Korea, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no signs, no hull numbers, no insignia, no stars, no modern buildings, no modern boats."
+  "cork_bay": "Aerial view of a horseshoe-shaped bay with a harbor town at the far inner corner and several small rocky islands lying across the bay entrance like a stopper, grey warships waiting outside, mountains around, clear morning, cinematic photorealistic reenactment, Korean War 1951 to 1953 east coast of North Korea, muted desaturated film color, 35mm documentary still, film grain, faces not identifiable, absolutely no flags, no banners, no text, no letters, no numbers, no signs, no hull numbers, no insignia, no stars, no modern buildings, no modern boats."
  },
  "scenes": [
   {
@@ -438,7 +435,7 @@
       "k": "shock",
       "pts": [
        [
-        127.515,
+        127.478,
         39.2
        ]
       ],
@@ -2285,8 +2282,7 @@
       "label": "낡은 배",
       "sub": "기뢰를 뿌린 배"
      }
-    ],
-    "title": "발이 묶인 함대"
+    ]
    },
    "act": 1
   },
@@ -3357,8 +3353,8 @@
       "k": "shock",
       "pts": [
        [
-        127.446,
-        39.15
+        127.44,
+        39.155
        ]
       ],
       "at": 2.5,
@@ -3542,8 +3538,8 @@
       "k": "arrow",
       "path": [
        [
-        127.57,
-        39.212
+        127.53,
+        39.22
        ],
        [
         127.6,
@@ -3626,8 +3622,8 @@
       "k": "shock",
       "pts": [
        [
-        127.57,
-        39.212
+        127.53,
+        39.22
        ]
       ],
       "at": 0.3,
@@ -3945,8 +3941,8 @@
       "k": "shock",
       "pts": [
        [
-        127.57,
-        39.212
+        127.53,
+        39.22
        ]
       ],
       "at": 0.1,
@@ -4720,12 +4716,12 @@
       "k": "arrow",
       "path": [
        [
-        127.624,
-        39.233
+        127.625,
+        39.232
        ],
        [
-        127.446,
-        39.15
+        127.44,
+        39.155
        ]
       ],
       "color": "blue",
@@ -4829,12 +4825,12 @@
       "k": "arrow",
       "path": [
        [
-        127.6,
-        39.268
+        127.543,
+        39.3
        ],
        [
-        127.624,
-        39.233
+        127.625,
+        39.232
        ]
       ],
       "color": "red",
@@ -4845,12 +4841,12 @@
       "k": "arrow",
       "path": [
        [
-        127.515,
+        127.478,
         39.2
        ],
        [
-        127.624,
-        39.233
+        127.625,
+        39.232
        ]
       ],
       "color": "red",
@@ -4975,16 +4971,16 @@
       "k": "ship",
       "path": [
        [
+        127.478,
+        39.198
+       ],
+       [
         127.49,
-        39.2
+        39.21
        ],
        [
-        127.515,
-        39.212
-       ],
-       [
-        127.533,
-        39.218
+        127.502,
+        39.217
        ]
       ],
       "dur": 5,
@@ -5025,16 +5021,16 @@
       "k": "ship",
       "path": [
        [
+        127.478,
+        39.198
+       ],
+       [
         127.49,
-        39.2
+        39.21
        ],
        [
-        127.515,
-        39.212
-       ],
-       [
-        127.533,
-        39.218
+        127.502,
+        39.217
        ]
       ],
       "dur": 4,
@@ -5333,11 +5329,11 @@
       "k": "shock",
       "pts": [
        [
-        127.446,
-        39.15
+        127.44,
+        39.155
        ],
        [
-        127.49,
+        127.47,
         39.172
        ]
       ],
@@ -5713,15 +5709,60 @@
     "닻을 올릴 틈이 없자 젊은 장교 한 명이 닻줄을 끊어 배를 빼냈습니다."
    ],
    "visual": {
-    "type": "ai",
-    "img": "anchor_chain",
-    "kb": "in",
-    "lower": {
-     "title": "닻줄을 끊어라",
-     "sub": "재연"
-    }
+    "type": "map",
+    "from": "bay",
+    "to": "bay",
+    "items": [
+     {
+      "k": "ship",
+      "path": [
+       [
+        127.6,
+        39.205
+       ],
+       [
+        127.68,
+        39.2
+       ],
+       [
+        127.76,
+        39.195
+       ]
+      ],
+      "dur": 5,
+      "size": 1.2,
+      "lc": "blue",
+      "heading": 100,
+      "at": 0.1,
+      "label": "오즈번함",
+      "color": "#eef3f8"
+     },
+     {
+      "k": "shock",
+      "pts": [
+       [
+        127.6,
+        39.205
+       ]
+      ],
+      "at": 0.0,
+      "period": 0.8
+     },
+     {
+      "k": "badge",
+      "p": [
+       127.68,
+       39.18
+      ],
+      "text": "닻줄을 끊고 탈출",
+      "color": "#2e66d8",
+      "dy": -40,
+      "at": 0.4
+     }
+    ],
+    "tilt": 18,
+    "demSea": true
    },
-   "label": "재연 일러스트",
    "src": [
     1
    ],
@@ -5838,8 +5879,7 @@
       "label": "군함",
       "sub": "바다 위에 훤히"
      }
-    ],
-    "title": "누가 더 맞히기 쉬울까?"
+    ]
    },
    "act": 3
   },
@@ -5912,8 +5952,7 @@
       "at": 0.2,
       "dur": 1.2
      }
-    ],
-    "title": "드러난 표적"
+    ]
    },
    "act": 3
   },
@@ -5954,7 +5993,7 @@
       "k": "arrow",
       "path": [
        [
-        127.515,
+        127.478,
         39.2
        ],
        [
@@ -6361,8 +6400,8 @@
       "k": "shock",
       "pts": [
        [
-        127.446,
-        39.15
+        127.44,
+        39.155
        ]
       ],
       "at": 1.5,
@@ -6637,16 +6676,16 @@
       "k": "shock",
       "pts": [
        [
-        127.6,
-        39.268
+        127.543,
+        39.3
        ],
        [
-        127.515,
+        127.478,
         39.2
        ],
        [
-        127.5,
-        39.245
+        127.514,
+        39.268
        ]
       ],
       "at": 0.1,
@@ -6656,8 +6695,8 @@
       "k": "arrow",
       "path": [
        [
-        127.6,
-        39.268
+        127.543,
+        39.3
        ],
        [
         127.6,
@@ -6672,7 +6711,7 @@
       "k": "arrow",
       "path": [
        [
-        127.515,
+        127.478,
         39.2
        ],
        [
@@ -6688,8 +6727,8 @@
       "k": "arrow",
       "path": [
        [
-        127.5,
-        39.245
+        127.514,
+        39.268
        ],
        [
         127.6,
@@ -6959,7 +6998,7 @@
       "k": "shock",
       "pts": [
        [
-        127.49,
+        127.47,
         39.172
        ]
       ],
@@ -6981,15 +7020,145 @@
     "마치 사방에서 톱날이 돌아가는 것 같았던 거죠."
    ],
    "visual": {
-    "type": "ai",
-    "img": "destroyer_splashes",
-    "kb": "in",
-    "lower": {
-     "title": "사방에서 날아오는 포탄",
-     "sub": "재연"
-    }
+    "type": "map",
+    "from": "bay",
+    "to": "bay",
+    "items": [
+     {
+      "k": "ship",
+      "path": [
+       [
+        127.82,
+        39.2
+       ],
+       [
+        127.7,
+        39.205
+       ],
+       [
+        127.63,
+        39.205
+       ],
+       [
+        127.56,
+        39.192
+       ],
+       [
+        127.5,
+        39.185
+       ]
+      ],
+      "dur": 6,
+      "size": 1.2,
+      "lc": "blue",
+      "heading": 100,
+      "at": 0,
+      "color": "#eef3f8"
+     },
+     {
+      "k": "ship",
+      "path": [
+       [
+        127.845,
+        39.198
+       ],
+       [
+        127.72500000000001,
+        39.202999999999996
+       ],
+       [
+        127.655,
+        39.202999999999996
+       ],
+       [
+        127.58500000000001,
+        39.19
+       ],
+       [
+        127.525,
+        39.183
+       ]
+      ],
+      "dur": 6,
+      "size": 1.2,
+      "lc": "blue",
+      "heading": 100,
+      "at": 0,
+      "color": "#eef3f8"
+     },
+     {
+      "k": "ship",
+      "path": [
+       [
+        127.86999999999999,
+        39.196000000000005
+       ],
+       [
+        127.75,
+        39.201
+       ],
+       [
+        127.67999999999999,
+        39.201
+       ],
+       [
+        127.61,
+        39.188
+       ],
+       [
+        127.55,
+        39.181000000000004
+       ]
+      ],
+      "dur": 6,
+      "size": 1.2,
+      "lc": "blue",
+      "heading": 100,
+      "at": 0,
+      "color": "#eef3f8"
+     },
+     {
+      "k": "shock",
+      "pts": [
+       [
+        127.56,
+        39.195
+       ],
+       [
+        127.58,
+        39.2
+       ],
+       [
+        127.6,
+        39.19
+       ]
+      ],
+      "at": 0.1,
+      "period": 0.6
+     },
+     {
+      "k": "shock",
+      "pts": [
+       [
+        127.543,
+        39.3
+       ],
+       [
+        127.478,
+        39.2
+       ],
+       [
+        127.514,
+        39.268
+       ]
+      ],
+      "at": 0.3,
+      "period": 0.8
+     }
+    ],
+    "tilt": 18,
+    "demSea": true
    },
-   "label": "재연 일러스트",
    "act": 4
   },
   {
@@ -7527,11 +7696,11 @@
       "k": "shock",
       "pts": [
        [
-        127.6,
-        39.268
+        127.543,
+        39.3
        ],
        [
-        127.515,
+        127.478,
         39.2
        ]
       ],
@@ -8541,16 +8710,16 @@
       "k": "shock",
       "pts": [
        [
-        127.6,
-        39.268
+        127.543,
+        39.3
        ],
        [
-        127.515,
+        127.478,
         39.2
        ],
        [
-        127.5,
-        39.245
+        127.514,
+        39.268
        ]
       ],
       "at": 0.2,
@@ -8836,7 +9005,7 @@
     "img": "crosses_hill",
     "kb": "in",
     "lower": {
-     "title": "섬 언덕의 십자가 14개",
+     "title": "섬 언덕의 십자가",
      "sub": "재연"
     }
    },
@@ -9039,12 +9208,12 @@
       "k": "arrow",
       "path": [
        [
-        127.6,
-        39.268
+        127.543,
+        39.3
        ],
        [
-        127.624,
-        39.233
+        127.625,
+        39.232
        ]
       ],
       "color": "red",
@@ -9055,8 +9224,8 @@
       "k": "shock",
       "pts": [
        [
-        127.624,
-        39.233
+        127.625,
+        39.232
        ]
       ],
       "at": 0.6,
@@ -10021,16 +10190,16 @@
       "k": "shock",
       "pts": [
        [
-        127.6,
-        39.268
+        127.543,
+        39.3
        ],
        [
-        127.515,
+        127.478,
         39.2
        ],
        [
-        127.5,
-        39.245
+        127.514,
+        39.268
        ]
       ],
       "at": 0.3,
@@ -10167,7 +10336,7 @@
       "k": "arrow",
       "path": [
        [
-        127.515,
+        127.478,
         39.2
        ],
        [
@@ -10355,16 +10524,16 @@
       "k": "shock",
       "pts": [
        [
-        127.6,
-        39.268
+        127.543,
+        39.3
        ],
        [
-        127.515,
+        127.478,
         39.2
        ],
        [
-        127.5,
-        39.245
+        127.514,
+        39.268
        ]
       ],
       "at": 0.2,
@@ -10427,12 +10596,12 @@
       "k": "arrow",
       "path": [
        [
-        127.6,
-        39.268
+        127.543,
+        39.3
        ],
        [
-        127.624,
-        39.233
+        127.625,
+        39.232
        ]
       ],
       "color": "red",
@@ -10443,11 +10612,11 @@
       "k": "arrow",
       "path": [
        [
-        127.515,
+        127.478,
         39.2
        ],
        [
-        127.537,
+        127.505,
         39.219
        ]
       ],
@@ -10459,12 +10628,12 @@
       "k": "arrow",
       "path": [
        [
-        127.5,
-        39.245
+        127.514,
+        39.268
        ],
        [
-        127.57,
-        39.212
+        127.53,
+        39.22
        ]
       ],
       "color": "red",
@@ -10475,12 +10644,12 @@
       "k": "arrow",
       "path": [
        [
-        127.49,
+        127.47,
         39.172
        ],
        [
         127.53,
-        39.19
+        39.172
        ]
       ],
       "color": "red",
@@ -10575,15 +10744,15 @@
       "k": "shock",
       "pts": [
        [
-        127.624,
-        39.233
+        127.625,
+        39.232
        ],
        [
-        127.57,
-        39.212
+        127.53,
+        39.22
        ],
        [
-        127.537,
+        127.505,
         39.219
        ]
       ],
@@ -11032,16 +11201,16 @@
       "k": "shock",
       "pts": [
        [
-        127.6,
-        39.268
+        127.543,
+        39.3
        ],
        [
-        127.515,
+        127.478,
         39.2
        ],
        [
-        127.5,
-        39.245
+        127.514,
+        39.268
        ]
       ],
       "at": 0.1,
@@ -11139,7 +11308,7 @@
       "k": "shock",
       "pts": [
        [
-        127.537,
+        127.505,
         39.219
        ]
       ],
@@ -11912,7 +12081,7 @@
       "k": "shock",
       "pts": [
        [
-        127.515,
+        127.478,
         39.2
        ]
       ],
@@ -12197,16 +12366,51 @@
     "해병들은 그렇게 지켜 낸 섬을 떠나야 했죠."
    ],
    "visual": {
-    "type": "ai",
-    "img": "evac_island",
-    "kb": "in",
-    "lower": {
-     "title": "지켜 낸 섬을 떠나는 해병들",
-     "date": "1953. 8",
-     "sub": "재연"
-    }
+    "type": "map",
+    "from": "bay",
+    "to": "bay",
+    "items": [
+     {
+      "k": "unit",
+      "p": "yodo",
+      "text": "여도",
+      "color": "blue",
+      "at": 0.0
+     },
+     {
+      "k": "unit",
+      "p": "sindo",
+      "text": "신도",
+      "color": "blue",
+      "at": 0.08
+     },
+     {
+      "k": "unit",
+      "p": "daedo",
+      "text": "대도",
+      "color": "blue",
+      "at": 0.16
+     },
+     {
+      "k": "unit",
+      "p": "hwangto",
+      "text": "황토도",
+      "color": "blue",
+      "at": 0.24
+     },
+     {
+      "k": "badge",
+      "p": "yodo",
+      "text": "지켜 낸 섬을 떠나야",
+      "color": "#c9242c",
+      "dy": -60,
+      "at": 0.3
+     }
+    ],
+    "tilt": 18,
+    "demSea": true
    },
-   "label": "재연 일러스트",
+   "date": "1953. 8",
    "act": 6
   },
   {

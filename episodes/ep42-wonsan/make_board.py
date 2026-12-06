@@ -247,15 +247,15 @@ DRAMA = "재연 일러스트"
 
 # 좌표는 개략 (여도는 위키백과 브리스코 비행장 좌표 · 다른 섬·반도·포대는 지도 위치 근사 — research.md '확인 못 한 것')
 P = {
-    "wonsan": [127.446, 39.15, "원산"], "kalma": [127.515, 39.2, "갈마반도"], "kalmab": [127.49, 39.172, "갈마반도 밑동"], "hodo": [127.6, 39.268, "호도반도"],
-    "yodo": [127.624, 39.233, "여도"], "sindo": [127.57, 39.212, "신도"], "daedo": [127.537, 39.219, "대도"], "sodo": [127.588, 39.2, "소도"], "hwangto": [127.53, 39.19, "황토도"],
-    "ungdo": [127.553, 39.243, "웅도"], "inner": [127.5, 39.245, "만 안쪽 섬"], "hungnam": [127.62, 39.83, "흥남"], "hamhung": [127.53, 39.92, "함흥"],
+    "wonsan": [127.44, 39.155, "원산"], "kalma": [127.478, 39.2, "갈마반도"], "kalmab": [127.47, 39.172, "갈마반도 밑동"], "hodo": [127.543, 39.3, "호도반도"],
+    "yodo": [127.625, 39.232, "여도"], "sindo": [127.53, 39.22, "신도"], "daedo": [127.505, 39.219, "대도"], "sodo": [127.512, 39.207, "소도"], "hwangto": [127.53, 39.172, "황토도"],
+    "ungdo": [127.559, 39.267, "웅도"], "inner": [127.514, 39.268, "만 안쪽 섬"], "hungnam": [127.62, 39.83, "흥남"], "hamhung": [127.53, 39.92, "함흥"],
     "pyongyang": [125.75, 39.03, "평양"], "seoul": [126.978, 37.566, "서울"], "pyeongtaek": [127.11, 36.99, "평택"], "kaesong": [126.55, 37.97, "개성"],
     "panmun": [126.677, 37.956, "판문점"], "yangdo": [129.38, 40.7, "양도"], "songjin": [129.2, 40.67, "성진"], "sea": [127.78, 39.2, "동해"],
 }
 V = {
-    "kor": {"center": [127.7, 38.25], "span": 6.0}, "east": {"center": [127.85, 39.32], "span": 2.4}, "bay": {"center": [127.56, 39.212], "span": 0.42},
-    "yo": {"center": [127.598, 39.23], "span": 0.18}, "wc": {"center": [127.49, 39.182], "span": 0.2},
+    "kor": {"center": [127.7, 38.25], "span": 6.0}, "east": {"center": [127.85, 39.32], "span": 2.4}, "bay": {"center": [127.55, 39.225], "span": 0.42},
+    "yo": {"center": [127.598, 39.23], "span": 0.18}, "wc": {"center": [127.47, 39.185], "span": 0.2},
 }
 P38 = [[124.8, 38.0], [125.8, 38.0], [126.6, 38.0], [127.4, 38.0], [128.2, 38.0], [128.65, 38.0]]
 LINE51 = [[126.75, 37.0], [127.2, 37.05], [127.8, 37.15], [128.5, 37.3], [129.25, 37.4]]
@@ -264,7 +264,7 @@ RAIL = [[[127.446, 39.15], [126.6, 39.1], [125.75, 39.03]], [[127.446, 39.15], [
 ENTRY = [[127.82, 39.2], [127.7, 39.205], [127.63, 39.205], [127.56, 39.192], [127.5, 39.185]]
 ENTRY2 = [[127.82, 39.19], [127.7, 39.195], [127.62, 39.2], [127.55, 39.2]]
 PATROL = [[127.72, 39.215], [127.66, 39.212], [127.62, 39.205], [127.66, 39.198], [127.72, 39.2]]
-SAMPAN = [[127.49, 39.2], [127.515, 39.212], [127.533, 39.218]]
+SAMPAN = [[127.478, 39.198], [127.49, 39.21], [127.502, 39.217]]
 EVAC = [[127.624, 39.228], [127.66, 39.215], [127.75, 39.2], [127.85, 39.18]]
 SWEEP = [[127.8, 39.19], [127.7, 39.2], [127.64, 39.205]]
 CHINA_IN = [[[126.6, 40.6], [127.0, 39.9]], [[127.3, 40.6], [127.45, 39.95]], [[125.9, 40.5], [126.3, 39.8]]]
@@ -486,7 +486,7 @@ sc(1, BAY(ship([127.68, 39.195], None, "blue", 0, 2, color=UC, size=0.6, sink=0.
 sc(1, AI("sea_flowers", title="돌아오지 못한 수병들", sub="재연"), label=DRAMA, src=[3, 4])
 sc(1, phl("smith", "1950", "제95 기동부대 사령관 앨런 스미스 소장 (왼쪽)"), src=SRC["hgram"])
 sc(1, black(" "), clip=clip("스미스 소장의 전보 (요지)", "해군도 없는 나라에\n[[바다의 주도권]]을 빼앗겼다", at=0.1), src=SRC["hgram"])
-sc(1, W([{"kind": "ship", "x": 0.3, "y": 0.5, "w": 520, "label": "강철 군함"}, {"kind": "galley", "x": 0.76, "y": 0.66, "w": 280, "label": "낡은 배", "sub": "기뢰를 뿌린 배"}], bg="sea", title="발이 묶인 함대"))
+sc(1, W([{"kind": "ship", "x": 0.3, "y": 0.5, "w": 520, "label": "강철 군함"}, {"kind": "galley", "x": 0.76, "y": 0.66, "w": 280, "label": "낡은 배", "sub": "기뢰를 뿌린 배"}], bg="sea"))
 sc(1, phl("yms516", "1950. 10. 18", "자기 기뢰에 맞아 가라앉는 한국 해군 소해정 516정"), src=SRC["photo"])
 sc(1, BAY(ship([127.66, 39.2], "516정", "blue", 0, 2, color=KC, size=0.5, sink=0.6), clash([127.66, 39.2], 0.5, 0.7)), date="1950. 10. 18")
 sc(1, TL([{"date": "10. 20", "text": "상륙 예정", "at": 0.1}, {"date": "10. 25~26", "text": "실제 상륙", "on": "늦어졌습니다"}], "늦어진 상륙"), src=SRC["dtic"])
@@ -562,13 +562,13 @@ sc(1, BAY(*DD(2, 0, 6, PATROL), badge("wonsan", "금세 기록 경신", RED, 0.3
 sc(2, TL([{"date": "1863", "text": "빅스버그 42일", "at": 0.1}, {"date": "1951", "text": "원산", "on": "팔십팔"}], "88년 만의 기록"), src=SRC["kinney"])
 sc(1, BAY(*DD(2, 0, 6, PATROL), badge([127.7, 39.17], "바다의 대가", RED, 0.3, -40)))
 sc(1, BAY(US([127.6, 39.205], "오즈번함", 0), shock([[127.6, 39.205]], 0.4, 0.9)), src=SRC["kinney"])
-sc(1, AI("anchor_chain", title="닻줄을 끊어라", sub="재연"), label=DRAMA, src=SRC["kinney"])
+sc(1, BAY(US([[127.6, 39.205], [127.68, 39.2], [127.76, 39.195]], "오즈번함", 0.1, 5), shock([[127.6, 39.205]], 0.0, 0.8), badge([127.68, 39.18], "닻줄을 끊고 탈출", "#2e66d8", 0.4, -40)), src=SRC["kinney"])
 sc(1, phl("hyman_guns", "1952. 2", "한국 해안을 겨눈 구축함의 5인치 포 (다른 구축함)"))
 sc(1, phl("nj_salvo", "1951", "9문 일제사격을 하는 전함 뉴저지"), date="1951. 5. 20", src=SRC["wiki"])
 sc(1, BAY(US([127.64, 39.19], "뉴저지함", 0, size=1.6), clash([127.64, 39.19], 0.6, 0.7)), src=SRC["wiki"])
-sc(1, W([{"kind": "cannon", "x": 0.25, "y": 0.62, "w": 260, "label": "해안포", "sub": "산속 굴"}, {"kind": "ship", "x": 0.72, "y": 0.55, "w": 560, "label": "군함", "sub": "바다 위에 훤히"}], bg="sea", title="누가 더 맞히기 쉬울까?"))
+sc(1, W([{"kind": "cannon", "x": 0.25, "y": 0.62, "w": 260, "label": "해안포", "sub": "산속 굴"}, {"kind": "ship", "x": 0.72, "y": 0.55, "w": 560, "label": "군함", "sub": "바다 위에 훤히"}], bg="sea"))
 sc(1, WC(BAT("kalma", 0.1, "굴 속 대포"), BAT("kalmab", 0.3, "굴 속 대포"), radar("kalma", 0.4, 0.5, "red")))
-sc(1, W([{"kind": "ship", "x": 0.6, "y": 0.55, "w": 600, "label": "군함"}], shots=[{"from": [0.1, 0.4], "to": [0.6, 0.55], "n": 3, "kind": "shell", "at": 0.2, "dur": 1.2}], bg="sea", title="드러난 표적"))
+sc(1, W([{"kind": "ship", "x": 0.6, "y": 0.55, "w": 600, "label": "군함"}], shots=[{"from": [0.1, 0.4], "to": [0.6, 0.55], "n": 3, "kind": "shell", "at": 0.2, "dur": 1.2}], bg="sea"))
 sc(1, BAY(US([127.6, 39.205], "드러난 배", 0), BAT("kalma", 0), dash_r([P["kalma"][:2], [127.6, 39.205]], 0.2)), stamp={"text": "표적", "on": "배였던", "x": 0.5, "y": 0.42})
 sc(1, phl("rocketmen", "1951", "원산항에 로켓을 쏘는 미 해군 로켓 사수들"))
 sc(1, AI("rocket_ships", title="로켓함의 일제 발사", sub="재연"), label=DRAMA, hook={"hud": [HUD("4,900발+", "로켓 · 이틀", "미 해군 기록 (다른 기록 약 7,700발)", on="사천구백", color=YEL)]}, src=[2, 3])
@@ -586,7 +586,7 @@ sc(1, BAY(*DD(3, 0.1, 6), BAT("wonsan", 0.2, "원산항")), date="1951. 7. 17", 
 sc(1, BAY(*DD(3, 0, 6), FIRE3(0.1), dash_r([P["hodo"][:2], [127.6, 39.205]], 0.2), dash_r([P["kalma"][:2], [127.58, 39.195]], 0.3), dash_r([P["inner"][:2], [127.6, 39.205]], 0.4)), sfx=FAR(0.1))
 sc(1, BAY(BAT("hodo", 0.1, "호도반도"), BAT("kalma", 0.3, "갈마반도 끝"), BAT("inner", 0.5, "만 안쪽 섬"), *DD(3, 0, 6)), src=SRC["field12"])
 sc(1, BAY(*DD(3, 0, 6), BAT("kalmab", 0.3, "새 포대!"), shock([P["kalmab"][:2]], 0.4, 0.8)), src=SRC["field12"])
-sc(1, AI("destroyer_splashes", title="사방에서 날아오는 포탄", sub="재연"), label=DRAMA)
+sc(1, BAY(*DD(3, 0, 6), shock([[127.56, 39.195], [127.58, 39.2], [127.6, 39.19]], 0.1, 0.6), FIRE3(0.3)))
 sc(1, punch("둥근 톱 전투", "Battle of the Buzz Saw · 1951. 7. 17"), src=SRC["field12"])
 sc(1, BAY(*DD(3, 0, 6), *[mark([127.57 + 0.012 * (i % 6), 39.19 + 0.008 * (i // 6)], "red", 0.03 * i) for i in range(18)]), hook={"hud": [HUD("500+", "물기둥", on="오백", color=RED)]}, src=SRC["field12"])
 sc(1, BAY(*DD(3, 0, 6), badge([127.7, 39.17], "결과는?", "#111", 0.3, -40)))
@@ -621,7 +621,7 @@ sc(1, EA(*[line(r, 0.1, "#ffd400") for r in RAIL]), chapter={"num": "제5막", "
 sc(1, EA(*[line(r, 0, "#ffd400") for r in RAIL], plane([[128.6, 39.6], [127.5, 39.4]], 4, 3, 0.2)), src=SRC["field12"])
 sc(1, phl("corsairs_flight", "1952 무렵", "편대 비행하는 코르세어 전투기들"))
 sc(1, EA(mark("yodo", "blue", 0.1, "여도"), ring("yodo", 30, None, CYA, 0.3), badge("yodo", "적진 안쪽 약 120km의 피난처", "#2e66d8", 0.5, -60)), src=SRC["wright"])
-sc(1, AI("crosses_hill", title="섬 언덕의 십자가 14개", sub="재연"), label=DRAMA, src=SRC["wright"])
+sc(1, AI("crosses_hill", title="섬 언덕의 십자가", sub="재연"), label=DRAMA, src=SRC["wright"])
 sc(1, YO(mark("yodo", "blue", 0), badge("yodo", "비상 활주로가 있었다면", "#111", 0.3, -80)))
 sc(1, YO(mark("yodo", "blue", 0), LOCK("yodo", 0.3, "비상 활주로를 만들자")), src=SRC["field12"])
 sc(1, YO(K([[127.68, 39.22], [127.63, 39.23]], "미 해군 건설대", 0.1, 4)), date="1952. 6. 9", hook={"hud": [HUD("약 75명", "건설대", "장교 3·사병 75 (공간사)", on="칠십여", color=CYA)]}, src=SRC["field12"])
@@ -691,7 +691,7 @@ sc(1, stage([C("us_idle", 0.62, 500, at=0.05, face="worried", prop="cap", flip=T
 sc(1, BAY(*ISL(0), badge([127.7, 39.17], "또 하나의 결말", "#111", 0.3, -40)))
 sc(1, doc("정전협정 (요지)", ["서해 5개 섬 · 유엔군 관할 유지", "그 밖의 북쪽 섬 · 유엔군 철수"], stamp="停 戰", org="1953. 7. 27", note="재구성 · 내용 요약"))
 sc(1, BAY(unit("yodo", "여도", "blue", 0.1), unit("sindo", "신도", "blue", 0.3), badge("yodo", "861일 지킨 섬", "#2e66d8", 0.5, -60)))
-sc(1, AI("evac_island", title="지켜 낸 섬을 떠나는 해병들", date="1953. 8", sub="재연"), label=DRAMA)
+sc(1, BAY(*ISL(0), badge("yodo", "지켜 낸 섬을 떠나야", RED, 0.3, -60)), date="1953. 8")
 sc(1, YO(K(EVAC, "철수", 0.1, 6), mark("yodo", "red", 1.5)), date="1953. 8. 1", clock="저녁", src=SRC["ryodo"])
 next_act()
 
@@ -748,13 +748,10 @@ NEW = {
     "island_snow_marines": f"February 1951, {KMC} gathered around a small campfire on a snow-covered rocky beach of a small island, grey calm sea, snowy pine trees, distant mountains, quiet cold morning",
     "minefield_sweep": "October 1950, a line of small wooden grey minesweepers sweeping a calm grey bay surrounded by mountains, a black spiked round naval contact mine floating cut loose at the water surface in the foreground, a tall white water column explosion in the distance",
     "shore_battery": "A hidden coastal artillery gun inside a dark cave mouth on a steep rocky mountainside overlooking a wide bay with small islands, camouflage branches, a puff of white muzzle smoke, no people visible, dusk light",
-    "destroyer_splashes": "July 1951, a grey 1945 American destroyer steaming fast through a mountainous bay, many tall white water columns from enemy shells splashing all around it, smoke from its own forward guns firing toward the shore, wide shot",
     "airstrip_build": "June 1952, construction of a narrow dirt airstrip along the saddle between two low hills of a small rocky island, two yellow bulldozers and workers in olive fatigues and helmets, a white shell splash on the sea in the distance, mountains across the water",
     "corsair_landing": "July 1952, a dark blue single-engine 1950 propeller fighter plane with gull wings landing on a short dusty dirt airstrip on a small rocky island, dust trailing, a few small figures watching beside the strip, sea and mountains behind, plain unmarked plane",
     "crosses_hill": "Fourteen plain white wooden crosses on a windswept grassy hillside of a small island above a grey sea, overcast sky, distant mountains across the water, quiet and sad, no people",
-    "anchor_chain": "Close-up of a heavy iron anchor chain running out through the hawse pipe on the steel forecastle deck of a 1945 destroyer, a young sailor's hands with a cutting tool, sparks, a shell splash rising beside the ship, tense",
     "cork_bay": "Aerial view of a horseshoe-shaped bay with a harbor town at the far inner corner and several small rocky islands lying across the bay entrance like a stopper, grey warships waiting outside, mountains around, clear morning",
-    "evac_island": "August 1953 at dusk, a small grey landing craft pulling away from the beach of a small rocky island carrying tired soldiers sitting with their gear, the island and its low hills behind in soft evening light, calm sea",
 }
 NEW = {k: v + TAIL for k, v in NEW.items() if not k.startswith("_")}
 AIMG = {}
