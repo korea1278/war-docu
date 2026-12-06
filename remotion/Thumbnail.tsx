@@ -1502,11 +1502,11 @@ export interface ThumbV2Props {
 }
 export type ThumbNote = { text: string; x: number; y: number; to: [number, number]; size?: number };
 export const PAROHO_V2: Record<string, ThumbV2Props> = {
-  // EP42 원산만 861일 해상 봉쇄 — 배경: 사료 사진 s207(북한 해안포 물기둥 속 순양함 브레머턴 · 1953) 흑백 · A4 재연 그림 컬러 · v5 TV 우선 (episodes/ep42-wonsan/thumb_plan.md)
+  // EP42 원산만 861일 해상 봉쇄 — 배경: 사료 사진 s108(원산 일대를 포격하는 순양함 톨레도 일제사격 · 1952) · A3 s086(세인트폴함 포탄이 터지는 원산 해안 · 1951) 흑백 · A4 재연 그림 컬러 · v5 TV 우선 (episodes/ep42-wonsan/thumb_plan.md)
   //   숫자 출처: 861일(Kinney 1954 · 미 해군 공간사) · 21:59 마지막 포격(NHHC 80-G-625880 설명) · 묶인 적 3만~8만(Kinney·공간사 — 기록마다)
   "ep42-wonsan": {
-    bg: "ep/ep42-wonsan/photos/s207_photo_0.jpg",
-    bgPos: "50% 62%",
+    bg: "ep/ep42-wonsan/photos/s108_photo_0.jpg",
+    bgPos: "50% 60%",
     bgFilter: "contrast(1.2) brightness(1.1)",
     tv: true,
     tag: "원산만 해상 봉쇄 | 1951~1953",
@@ -1516,7 +1516,7 @@ export const PAROHO_V2: Record<string, ThumbV2Props> = {
     why: { q: "상륙도 안 했는데 어떻게 항구를 2년 넘게 막았지?", e: "놀라움 · 궁금증" },
     alts: [
       { bg: "ep/ep42-wonsan/photos/s228_photo_0.jpg", bgPos: "50% 55%", tag: "1953.7.27 | 21시 59분", tagStyle: "red", line1: "정전 [1분 전]", line2: "{마지막} 한 발", box2: true },
-      { bg: "ep/ep42-wonsan/photos/s223_photo_0.jpg", bgPos: "50% 55%", tag: "여도·신도 | 한국 해병대", tagStyle: "cream", line1: "섬 위의 [해병 한 줌]이", line2: "적 {수만 명}을 묶은 비밀" },
+      { bg: "ep/ep42-wonsan/photos/s086_photo_0.jpg", bgPos: "50% 62%", bgFilter: "contrast(1.25) brightness(1.1)", tag: "여도·신도 | 한국 해병대", tagStyle: "cream", line1: "섬 위의 [해병 한 줌]이", line2: "적 {수만 명}을 묶은 비밀" },
       { bg: "ep/ep42-wonsan/ai/island_trench.jpg", bgPos: "50% 60%", gray: false, bgFilter: "brightness(1.4) contrast(1.1) saturate(1.1)", tag: "원산 봉쇄 861일", tagStyle: "yellow", line1: "정말 [남는 장사]였을까?", line2: "{가장 긴} 해상 봉쇄" },
     ],
   }, // ALTS:ep42-wonsan n=3
