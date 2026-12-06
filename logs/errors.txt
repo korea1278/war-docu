@@ -222,3 +222,4 @@
 2026-12-03 16:43:35 ep41-palmido: 목소리↔대본 대조 — 빠짐·덧붙음 20곳 (logs/asr_check_ep41-palmido.txt 확인)
 2026-12-06 08:02:53 ep42-wonsan: 새 그림 11장 (cloudflare) · 약 638뉴런 사용 (하루 무료 1만, 두 저장소 공용)
 2026-12-06 08:20:46 ep42-wonsan: 목소리↔대본 대조 — 빠짐·덧붙음 1곳 (logs/asr_check_ep42-wonsan.txt 확인)
+2026-12-06 10:46:02 ep42-wonsan: 목소리↔대본 대조 — 빠짐·덧붙음 1곳 (logs/asr_check_ep42-wonsan.txt 확인)
